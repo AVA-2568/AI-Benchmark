@@ -813,6 +813,26 @@
       "vision": true,
       "auto_added": "2026-11-22",
       "openrouter": "qwen/qwen4-max"
+    },
+    {
+      "slug": "inkling-2-mini",
+      "creator": "Thinking Machines",
+      "aa": "inkling-2-mini",
+      "livebench": "inkling-2-mini",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-02",
+      "openrouter": "thinkingmachines/inkling-2-mini"
+    },
+    {
+      "slug": "inkling-2-small",
+      "creator": "Thinking Machines",
+      "aa": "inkling-2-small",
+      "livebench": "inkling-2-small",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-02",
+      "openrouter": "thinkingmachines/inkling-2-small"
     }
   ]
 }
