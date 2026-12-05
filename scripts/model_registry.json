@@ -833,6 +833,36 @@
       "vision": true,
       "auto_added": "2026-12-02",
       "openrouter": "thinkingmachines/inkling-2-small"
+    },
+    {
+      "slug": "glm-5.4",
+      "creator": "Z.AI",
+      "aa": "glm-5-4",
+      "livebench": "glm-5.4",
+      "eqbench": "glm-5.4",
+      "vision": true,
+      "auto_added": "2026-12-05",
+      "openrouter": "z-ai/glm-5.4"
+    },
+    {
+      "slug": "minimax-m4",
+      "creator": "MiniMax",
+      "aa": "minimax-m4",
+      "livebench": "minimax-m4",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-05",
+      "openrouter": "minimax/minimax-m4"
+    },
+    {
+      "slug": "qwen4-35b-a3b",
+      "creator": "Alibaba",
+      "aa": "qwen4-35b-a3b",
+      "livebench": "qwen4-35b-a3b",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-05",
+      "openrouter": "qwen/qwen4-35b-a3b"
     }
   ]
 }
