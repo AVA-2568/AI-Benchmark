@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-07T10:39:45.181719+00:00",
+  "run_date": "2026-12-14T16:29:38.521005+00:00",
   "max_age_days": 21,
   "online": true,
   "summary": {
@@ -4014,7 +4014,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "ChatGPT Pro 200: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "ChatGPT Pro 200: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4023,7 +4023,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "ChatGPT Pro 100: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "ChatGPT Pro 100: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4032,7 +4032,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "ChatGPT Plus: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "ChatGPT Plus: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4041,7 +4041,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Claude Ultra: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Claude Ultra: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4050,7 +4050,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Claude Max: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Claude Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4059,7 +4059,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Claude Pro: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Claude Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4068,7 +4068,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiniMax Max Token Plan: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "MiniMax Max Token Plan: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4077,7 +4077,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiniMax Ultra Token Plan: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "MiniMax Ultra Token Plan: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4086,7 +4086,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiniMax Plus Token Plan: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "MiniMax Plus Token Plan: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4095,7 +4095,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi 会员 Allegretto: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Kimi 会员 Allegretto: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4104,7 +4104,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "SuperGrok Heavy: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "SuperGrok Heavy: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4113,7 +4113,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "SuperGrok: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "SuperGrok: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4122,7 +4122,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GitHub Copilot Max: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "GitHub Copilot Max: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4131,7 +4131,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GitHub Copilot Pro+: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "GitHub Copilot Pro+: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4140,7 +4140,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GitHub Copilot Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "GitHub Copilot Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4149,7 +4149,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GLM Coding Plan Lite: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "GLM Coding Plan Lite: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4158,7 +4158,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GLM Coding Plan Pro: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "GLM Coding Plan Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4167,7 +4167,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GLM Coding Plan Max: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "GLM Coding Plan Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4176,7 +4176,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Lite: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Hy Token Plan Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4185,7 +4185,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Max: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Hy Token Plan Max: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4194,7 +4194,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Lite: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "MiMo Token Plan Lite: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4203,7 +4203,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Max: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "MiMo Token Plan Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4212,7 +4212,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Qwen Token Plan Lite: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Qwen Token Plan Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4221,7 +4221,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Qwen Token Plan Standard: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Qwen Token Plan Standard: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4230,7 +4230,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Qwen Token Plan Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Qwen Token Plan Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4239,7 +4239,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "WorkBuddy 高级版: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "WorkBuddy 高级版: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4248,7 +4248,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "WorkBuddy 标准版: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "WorkBuddy 标准版: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4257,7 +4257,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "WorkBuddy 旗舰版: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "WorkBuddy 旗舰版: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4266,7 +4266,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Standard: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Hy Token Plan Standard: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4275,7 +4275,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Hy Token Plan Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4284,7 +4284,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "OpenCode Go: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "OpenCode Go: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4293,7 +4293,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi Andante: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Kimi Andante: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4302,7 +4302,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Factory Droid Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Factory Droid Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4311,7 +4311,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Trae Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Trae Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4320,7 +4320,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Cursor Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Cursor Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4329,7 +4329,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi Moderato: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Kimi Moderato: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4338,7 +4338,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi Allegro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Kimi Allegro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4347,7 +4347,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Standard: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "MiMo Token Plan Standard: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4356,7 +4356,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Pro: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "MiMo Token Plan Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4365,7 +4365,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Cursor Pro+: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Cursor Pro+: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4374,7 +4374,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Cursor Ultra: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Cursor Ultra: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4383,7 +4383,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Windsurf Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Windsurf Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4392,7 +4392,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Ollama Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Ollama Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4401,7 +4401,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "火山方舟 Coding Plan Lite: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "火山方舟 Coding Plan Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4410,7 +4410,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "火山方舟 Coding Plan Pro: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "火山方舟 Coding Plan Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4419,7 +4419,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Command Code GOAT: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Command Code GOAT: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4428,7 +4428,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "R4 Coder Code Lite: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "R4 Coder Code Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4437,7 +4437,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Poe Premium: 最近核验日期 2026-11-02 距今 35 天（>21），待复核"
+        "Poe Premium: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4446,7 +4446,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Mini: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Step Plan Mini: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4455,7 +4455,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Plus: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Step Plan Plus: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4464,7 +4464,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Pro: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Step Plan Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4473,7 +4473,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Max: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Step Plan Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4482,7 +4482,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Mistral Pro: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Mistral Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4491,7 +4491,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Plus: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Google AI Plus: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4500,7 +4500,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Pro: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Google AI Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4509,7 +4509,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Ultra 5x: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Google AI Ultra 5x: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4518,7 +4518,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Ultra 20x: 最近核验日期 2026-11-12 距今 25 天（>21），待复核"
+        "Google AI Ultra 20x: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
       ],
       "url_status": 200
     }
