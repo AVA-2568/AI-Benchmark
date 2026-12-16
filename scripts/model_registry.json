@@ -863,6 +863,46 @@
       "vision": true,
       "auto_added": "2026-12-05",
       "openrouter": "qwen/qwen4-35b-a3b"
+    },
+    {
+      "slug": "deepseek-v4.1-flash-1214",
+      "creator": "DeepSeek",
+      "aa": "deepseek-v4-1-flash",
+      "livebench": "deepseek-v4.1-flash-1214",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-16",
+      "openrouter": "deepseek/deepseek-v4.1-flash-1214"
+    },
+    {
+      "slug": "ergo-1.0",
+      "creator": "Amazon",
+      "aa": "amazon-ergo",
+      "livebench": "ergo-1.0",
+      "eqbench": "Amazon-FMR/Ergo",
+      "vision": false,
+      "auto_added": "2026-12-16",
+      "openrouter": "amazon/ergo-1.0"
+    },
+    {
+      "slug": "gpt-6.3-astra",
+      "creator": "OpenAI",
+      "aa": "gpt-6-3-astra",
+      "livebench": "gpt-6.3-astra",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-16",
+      "openrouter": "openai/gpt-6.3-astra"
+    },
+    {
+      "slug": "muse-ember-1.1",
+      "creator": "Meta",
+      "aa": "muse-ember-1-1",
+      "livebench": "muse-ember-1.1",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-16",
+      "openrouter": "meta/muse-ember-1.1"
     }
   ]
 }

@@ -1,7 +1,6 @@
 {
   "new_models": {
     "livebench.csv": [
-      "ergo-1.0",
       "smaug-nemotron-3.5-nvfp4"
     ]
   },
@@ -13,15 +12,6 @@
     "livebench": []
   },
   "deferred": [
-    {
-      "name": "ergo-1.0",
-      "slug": "ergo-1.0",
-      "reason": "insufficient_confirmation",
-      "sources": {
-        "livebench": true,
-        "aa": false
-      }
-    },
     {
       "name": "smaug-nemotron-3.5-nvfp4",
       "slug": "smaug-nemotron-3.5",
