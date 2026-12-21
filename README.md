@@ -111,17 +111,17 @@
 | # | Model | Creator | Vision | Score | API $/1M | 套餐 | 月费 | 倍率 | 套餐内 $/1M | 套餐内 ¥/1M | Value |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | gpt-6.3-astra | OpenAI | 👁️ | 82.9 | 6.986 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.1 | 0.67 | 828.9 |
-| 2 | claude-fable-5.2 | Anthropic | 👁️ | 82.7 | 6.833 | API 按量 | - | 1× | 6.833 | 45.773 | 12.1 |
+| 2 | claude-fable-5.2 | Anthropic | 👁️ | 82.7 | 6.833 | [Claude Max](https://claude.com/pricing) | $100 | 16.6× | 0.823 | 5.513 | 100.5 |
 | 3 | gemini-4-neon | Google | 👁️ | 78.4 | 2.62 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.152 | 1.018 | 515.94 |
-| 4 | claude-opus-5.5 | Anthropic | 👁️ | 75.2 | 3.493 | [Claude Ultra](https://claude.com/pricing) | $200 | 33× | 0.106 | 0.71 | 709.17 |
+| 4 | claude-opus-5.5 | Anthropic | 👁️ | 75.2 | 3.493 | [Claude Max](https://claude.com/pricing) | $100 | 16.6× | 0.21 | 1.407 | 357.96 |
 | 5 | gemini-helium | Google | 👁️ | 72.9 | 1.31 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.076 | 0.509 | 959.5 |
 | 6 | gemini-4-carbon | Google | 👁️ | 72.8 | 3.493 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.203 | 1.36 | 358.4 |
 | 7 | gpt-6.2-sol | OpenAI | 👁️ | 72.0 | 3.493 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.05 | 0.335 | 1440.4 |
-| 8 | claude-sonnet-5.5 | Anthropic | 👁️ | 69.3 | 1.746 | [Claude Ultra](https://claude.com/pricing) | $200 | 33× | 0.053 | 0.355 | 1306.68 |
+| 8 | claude-sonnet-5.5 | Anthropic | 👁️ | 69.3 | 1.746 | [Claude Max](https://claude.com/pricing) | $100 | 16.6× | 0.105 | 0.703 | 659.56 |
 | 9 | gemini-4-hydrogen | Google | 👁️ | 67.0 | 1.31 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.076 | 0.509 | 882.15 |
 | 10 | gpt-6.1-terra | OpenAI | 👁️ | 66.7 | 0.873 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.012 | 0.08 | 5557.41 |
 | 11 | minimax-m4 | MiniMax | 👁️ | 54.6 | 0.571 | [MiniMax Max Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $16.5 | 66.3× | 0.009 | 0.06 | 6067.39 |
-| 12 | kimi-k3.1-pro | Moonshot AI | 👁️ | 51.5 | 3.493 | [Kimi Allegro](https://www.kimi.com/membership/pricing) | $97.08 | 10.4× | 0.336 | 2.251 | 153.15 |
+| 12 | kimi-k3.1-pro | Moonshot AI | 👁️ | 51.5 | 3.493 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | 10× | 0.349 | 2.338 | 147.45 |
 | 13 | deepseek-v4.1-flash | DeepSeek | 👁️ | 51.1 | 0.21 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | 10× | 0.021 | 0.141 | 2433.38 |
 | 14 | muse-wonder-1.0 | Meta | 👁️ | 50.9 | 3.493 | API 按量 | - | 1× | 3.493 | 23.399 | 14.58 |
 | 15 | mistral-5-flash | Mistral | 👁️ | 50.2 | 0.127 | [Mistral Pro](https://mistral.ai/pricing) | $14.99 | 1.7× | 0.075 | 0.502 | 669.73 |
@@ -140,17 +140,17 @@ Imputed 列：`-` 表示全部真实值，`指标(reg)` 是岭回归填补，`�
 - 倍率 = 每 1 元月费换到的 API 等价额度；折扣 = 套餐内单价 ÷ 官方单价
 - ≈Token/月：官方公布了 token 池的直接引用（MiniMax、GLM、混元、MiMo、StepFun）；没公布的按「API 等价价值 ÷ 最强模型官方混合价」估算，即额度全部用于该模型时的量，实际用便宜模型能换到更多
 
-数据来源与时点：ChatGPT / Claude 倍率来自 SemiAnalysis 2026-06 实测——Claude 三档已按 2026-10 官方「50% 临时提额结束、改永久 +25% 基线」公告比例等比下调 implied_value（2026-11-12 重算，非新实测），ChatGPT 档位名已对齐官方现名 Pro 100 / Pro 200；MiMo、GLM、Kimi 于 2026-11-12 按官方页复核（MiMo 额度改用官方 Credits 口径）；Mistral Pro 与 StepFun Step Plan 四档为 2026-11-12 新增（前者官方直给 $25.5/月 API 额度，后者按官方 $1 ≈ 7M Credits 换算，均不取限时促销、以月付常规价为准）；Google AI 四档与 Meta Muse 两档同为 2026-11-12 新增，官方未公布 token 口径，按同价位实测下限锚定（见下文「纳入标准」一段）；Copilot 是 GitHub 官方额度；Grok 为 agentplans.fyi 2026-06 估算；国内各家与聚合/Coding Plan 类（火山方舟、Ollama Pro、Command Code、R4 Coder、OpenCode Go、Windsurf、Cursor 等）按 2026-11 官方常规长期标价（不计限时活动）核验。倍率一律按用满额度上限计算，轻度用户实际拿不到这么多。国内套餐月费按固定 ÷7.2 口径折成美元入库，展示的 ¥/月 再乘当期汇率，因此与官网页挂牌价存在约 5~8% 偏差（以官方页为准）。
+数据来源与时点：ChatGPT / Claude 倍率来自 SemiAnalysis 2026-06 实测——Claude 三档已按 2026-10 官方「50% 临时提额结束、改永久 +25% 基线」公告比例等比下调 implied_value（2026-11-12 重算，非新实测）；2026-12-21 复核再把 Ultra 由更名前的 20× 口径纠正为官方现名 10× Pro 周额度（$330×10 = $3,300，等比推算，非新实测），并把 Fable 纳入 Max/Ultra（最多占周额度 50%，分模型 scale ×2；Pro 档 Fable 需额外 usage credits，继续排除）；ChatGPT 档位名已对齐官方现名 Pro 100 / Pro 200（2026-12-21 复核 Pro 500 与新增 Go 档均无可用额度依据，不纳入）；GLM 于 2026-12-21 按新旗舰 GLM-5.4 的官方积分系数（4.6/1.1/16，约 GLM-5.3 的 2/3）与官方「可用额度参考」重算基准（旧值为 GLM-5.3 基准，非新实测）；MiMo、WorkBuddy 2026-12-21 复核一致（MiMo 额度用官方 Credits 口径）；OpenCode Go 2026-12-21 按官方模型清单 API 重建白名单与月限额分档（$200/$100/$60/$30/$20/$15）；GitHub Copilot 是 GitHub 官方额度（2026-12-21 按官方模型清单更新：纳入 Opus 5.5/4.8、Fable 5/5.1/5.2、Gemini 4 Carbon/Hydrogen/Neon/Helium 与 3.8 Flash、Grok 4.5/4.6/4.7、Kimi K3.1 Pro，移出已下线的 GPT-5.4/5.5、Gemini 3.1 Pro）；原 SuperGrok / SuperGrok Heavy 与 Cursor Pro/Pro+/Ultra 已被 The X Subscription（Plus $8 / Premium $30 / Super $100 / Ultra $200）取代，旧计划转 legacy 不再可购；Mistral Pro 与 StepFun Step Plan 四档为 2026-11-12 新增（前者官方直给 $25.5/月 API 额度，后者按官方 $1 ≈ 7M Credits 换算，均不取限时促销、以月付常规价为准）；Google AI 四档与 Meta Muse 两档同为 2026-11-12 新增，官方未公布 token 口径，按同价位实测下限锚定（见下文「纳入标准」一段）；火山方舟、Ollama Pro、Command Code、R4 Coder、Windsurf、Trae、Factory、Poe 等按 2026-11 官方常规长期标价（不计限时活动）核验，其中火山方舟 2026-12-21 仅复核模型清单。倍率一律按用满额度上限计算，轻度用户实际拿不到这么多。国内套餐月费按固定 ÷7.2 口径折成美元入库，展示的 ¥/月 再乘当期汇率，因此与官网页挂牌价存在约 5~8% 偏差（以官方页为准）。
 
-积分制套餐没有倍率。千问 Token Plan、Poe 和 WorkBuddy 官方都没公布 Credits 换 token 的系数，社区两套口径相差 5 到 10 倍，给数字等于编数，所以只列官方积分额度；WorkBuddy 的 token 量按社区实测「1 积分 ≈ 4,100 token」折了个大概，仅供参考。
+积分制套餐没有倍率。千问 Token Plan、Poe、WorkBuddy、Kimi 新会员体系（Go/Plus/Pro/Max/Ultra）与腾讯 Hy Token Plan 官方都没公布可用的 Credits 换 token 系数，社区两套口径相差 5 到 10 倍，给数字等于编数，所以只列官方积分额度；WorkBuddy 的 token 量按社区实测「1 积分 ≈ 4,100 token」折了个大概，仅供参考。腾讯积分为 20 积分 = 1 元面值、按 Hy4 刊例价（120/360/6 积分每 M token）抵扣，常规即 1:1、仅限时 5 折活动期间约 2×，故按积分制仅展示。The X Subscription 只公布相对周池倍数（1×/4×/15×/50×）与自有模型名单（Grok 4.5/4.6/4.7、Composer 2.5），同样无绝对额度，仅展示不折算。
 
 纳入标准是「订阅里能不能用上这个模型」，不要求套餐给 API 额度；但**额度必须有实测或官方硬口径才能折算，没有就如实标 API 按量**。
 
-Google 这一档有社区实测：官方承认 Gemini app 额度「按 API 定价扣减」，社区用单日 45 次调用 4.83M token、对上 API 账单 $2.99、恰好消耗掉 Ultra 5x 的 5 小时额度 6%，反推出 $50/5h，周额度 = 5h × 4；据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，折月得 $65 / $860 / $3,440。所以 Google 四档能算：$4.99 的 AI Plus 就能用 Gemini 4 Argon，$19.99 的 AI Pro 起能用 Gemini 4 Carbon。
+Google 这一档有社区实测：官方承认 Gemini app 额度「按 API 定价扣减」，社区用单日 45 次调用 4.83M token、对上 API 账单 $2.99、恰好消耗掉 Ultra 5x 的 5 小时额度 6%，反推出 $50/5h，周额度 = 5h × 4；据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，折月得 $65 / $860 / $3,440。所以 Google 四档能算：$4.99 的 AI Plus 就能用 Gemini 4 Hydrogen（2026-12-21 官方页口径），$19.99 的 AI Pro 起能用 Gemini 4 Neon / Carbon。
 
 Meta 反而算不了：官方公布了 Power 500M / Maximum 3B「Muse tokens/周」，但明确不解释 Muse tokens 与 API token 的换算（agent 一步任务算多少 token 官方不给），任何折算都是编数。所以 muse-wonder 仍按 API 原价计。
 
-现在剩 7 个模型按 API 原价计费：muse-wonder、muse-spark-open、Gemma 4 31B 属没有可折算口径或为开源权重；Nemotron（NVIDIA）与 Inkling（Thinking Machines）没有面向消费者的订阅；Claude Fable 与 Haiku 被有意排除——前者不在任何 Claude 订阅内，后者是 API 专用轻量档，套几十倍杠杆会算出虚高 Value。DeepSeek 没有自有订阅制，由火山方舟 Coding Plan 等第三方聚合池提供折扣（详见 FAQ）。
+现在剩 16 个模型按 API 原价计费：muse-wonder、muse-spark-open、muse-spark-1.1/1.2/1.3 与 Gemma 4 31B 属没有可折算口径或为开源权重；Nemotron（NVIDIA）、Inkling（Thinking Machines）与 Ergo（Amazon）没有面向消费者的订阅；GPT-5.4 Nano、GPT-5.2 Codex 是 API 端专用档；Grok Build 0.1 不在 The X Subscription 周池内。另有 grok-4.3、qwen3.6-plus、qwen4-35b-a3b、hy3 只落到积分制/展示型套餐（名义原价、1×，不折算折扣）。Claude Fable 已随 2026-12 官方改版纳入 Max/Ultra（最多占周额度 50%，有效折扣 ×2），Pro 档需额外 credits 仍不折算；Haiku 5.5 仅由 OpenCode Go $15 档覆盖。DeepSeek 没有自有订阅制，由火山方舟 Coding Plan 等第三方聚合池及 OpenCode Go 提供折扣（详见 FAQ）。
 
 <!--PLANS_GUIDE_START-->
 | # | 套餐 | 月费 | ¥/月 | 倍率 | 折扣 | ≈Token/月 | 最强模型（通用榜） | 模型分 | 套餐内 $/1M | Value |
@@ -158,52 +158,54 @@ Meta 反而算不了：官方公布了 Power 500M / Maximum 3B「Muse tokens/周
 | 1 | [MiniMax Max Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $16.5 | ¥111 | 66.3× | 1.5% | 18亿+ | minimax-m4 (#11) | 54.6 | 0.009 | 6332.6 |
 | 2 | [MiniMax Ultra Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $65.1 | ¥436 | 66.3× | 1.5% | 71亿+ | minimax-m4 (#11) | 54.6 | 0.009 | 6332.6 |
 | 3 | [MiniMax Plus Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $6.8 | ¥46 | 53.7× | 1.9% | 6亿+ | minimax-m4 (#11) | 54.6 | 0.011 | 5141.0 |
-| 4 | [GLM Coding Plan Max](https://bigmodel.cn/glm-coding) | $149.7 | ¥1003 | 34.4× | 2.9% | ≈29.3~58.6亿/月 | glm-5.4 (#19) | 48.4 | 0.028 | 1706.5 |
-| 5 | [GLM Coding Plan Pro](https://bigmodel.cn/glm-coding) | $74.7 | ¥500 | 29.6× | 3.4% | ≈12.6~25.1亿/月 | glm-5.4 (#19) | 48.4 | 0.033 | 1455.6 |
-| 6 | [GLM Coding Plan Lite](https://bigmodel.cn/glm-coding) | $16.4 | ¥110 | 22.4× | 4.5% | ≈2.1~4.2亿/月 | glm-5.4 (#19) | 48.4 | 0.044 | 1099.8 |
+| 4 | [GLM Coding Plan Max](https://bigmodel.cn/glm-coding) | $149.7 | ¥1003 | 57.4× | 1.7% | ≈43.9~87.9亿/月 | glm-5.4 (#19) | 48.4 | 0.017 | 2844.2 |
+| 5 | [GLM Coding Plan Pro](https://bigmodel.cn/glm-coding) | $74.7 | ¥500 | 49.4× | 2.0% | ≈19.1~37.7亿/月 | glm-5.4 (#19) | 48.4 | 0.02 | 2437.9 |
+| 6 | [GLM Coding Plan Lite](https://bigmodel.cn/glm-coding) | $16.4 | ¥110 | 37.7× | 2.6% | ≈3.1~6.3亿/月 | glm-5.4 (#19) | 48.4 | 0.026 | 1867.5 |
 | 7 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | ¥1340 | 70× | 1.4% | ≈20亿 | gpt-6.3-astra (#1) | 82.9 | 0.1 | 829.8 |
 | 8 | [Ollama Pro](https://ollama.com) | $20 | ¥134 | 3× | 33.3% | $60/月 API 用量 | deepseek-v4.1-flash (#13) | 51.1 | 0.07 | 730.1 |
-| 9 | [Claude Ultra](https://claude.com/pricing) | $200 | ¥1340 | 33× | 3.0% | ≈19亿 | claude-opus-5.5 (#4) | 75.2 | 0.106 | 710.5 |
-| 10 | [Mistral Pro](https://mistral.ai/pricing) | $14.99 | ¥100 | 1.7× | 58.8% | ≈2亿 | mistral-5-flash (#15) | 50.2 | 0.075 | 672.5 |
-| 11 | [Command Code GOAT](https://commandcode.ai) | $10 | ¥67 | 7× | 14.3% | $70/月 API 用量 | minimax-m4 (#11) | 54.6 | 0.082 | 669.2 |
-| 12 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | ¥1340 | 17.2× | 5.8% | ≈13亿 | gemini-4-neon (#3) | 78.4 | 0.152 | 515.0 |
-| 13 | [ChatGPT Pro 100](https://chatgpt.com/pricing) | $100 | ¥670 | 35× | 2.9% | ≈5亿 | gpt-6.3-astra (#1) | 82.9 | 0.2 | 414.9 |
-| 14 | [ChatGPT Plus](https://chatgpt.com/pricing) | $20 | ¥134 | 35× | 2.9% | ≈1亿 | gpt-6.3-astra (#1) | 82.9 | 0.2 | 414.9 |
-| 15 | [Claude Max](https://claude.com/pricing) | $100 | ¥670 | 16.6× | 6.0% | ≈5亿 | claude-opus-5.5 (#4) | 75.2 | 0.21 | 357.6 |
-| 16 | [Claude Pro](https://claude.com/pricing) | $20 | ¥134 | 16.5× | 6.1% | ≈0.9亿 | claude-opus-5.5 (#4) | 75.2 | 0.212 | 355.3 |
-| 17 | [MiMo Token Plan Max](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $100 | ¥670 | 1.3× | 79.0% | 820亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.134 | 282.9 |
-| 18 | [MiMo Token Plan Pro](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $50 | ¥335 | 1.2× | 82.6% | 380亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.14 | 270.5 |
-| 19 | [Google AI Ultra 5x](https://gemini.google/subscriptions/) | $99.99 | ¥670 | 8.6× | 11.6% | ≈3亿 | gemini-4-neon (#3) | 78.4 | 0.305 | 257.3 |
-| 20 | [MiMo Token Plan Standard](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $16 | ¥107 | 1.1× | 91.4% | 110亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.155 | 244.5 |
-| 21 | [MiMo Token Plan Lite](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $6 | ¥40 | 1.1× | 94.0% | 41亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.16 | 237.8 |
-| 22 | [Kimi Allegro](https://www.kimi.com/membership/pricing) | $97.08 | ¥650 | 10.4× | 9.6% | 周240M uncached in/out | kimi-k3.1-pro (#12) | 51.5 | 0.336 | 153.1 |
-| 23 | [SuperGrok Heavy](https://x.ai/pricing) | $300 | ¥2010 | 5.3× | 18.8% | ≈11亿 | grok-4.7 (#22) | 41.3 | 0.272 | 151.7 |
-| 24 | [SuperGrok](https://x.ai/pricing) | $30 | ¥201 | 5.3× | 18.8% | ≈1亿 | grok-4.7 (#22) | 41.3 | 0.272 | 151.7 |
-| 25 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | ¥186 | 10× | 10.0% | 每月最高 90,000 次请求 | kimi-k3.1-pro (#12) | 51.5 | 0.349 | 147.6 |
-| 26 | [火山方舟 Coding Plan Lite](https://www.volcengine.com) | $5.56 | ¥37 | 10× | 10.0% | 每月最高 18,000 次请求 | kimi-k3.1-pro (#12) | 51.5 | 0.349 | 147.4 |
-| 27 | [OpenCode Go](https://opencode.ai/go) | $10 | ¥67 | 1.5× | 66.8% | $60/月（$60 档模型） | minimax-m4 (#11) | 54.6 | 0.381 | 143.1 |
-| 28 | [Google AI Pro](https://gemini.google/subscriptions/) | $19.99 | ¥134 | 3.3× | 30.8% | ≈0.2亿 | gemini-4-neon (#3) | 78.4 | 0.806 | 97.3 |
-| 29 | [R4 Coder Code Lite](https://r4.codes) | $10 | ¥67 | 6× | 16.7% | $60/月 API 用量 | kimi-k3.1-pro (#12) | 51.5 | 0.582 | 88.4 |
-| 30 | [Kimi Moderato](https://www.kimi.com/membership/pricing) | $13.75 | ¥92 | 4.9× | 20.5% | 周16M uncached in/out | kimi-k3.1-pro (#12) | 51.5 | 0.715 | 72.1 |
-| 31 | [Kimi 会员 Allegretto](https://www.kimi.com/membership/pricing) | $27.6 | ¥185 | 4.5× | 22.0% | ≈0.4亿 | kimi-k3.1-pro (#12) | 51.5 | 0.768 | 67.0 |
-| 32 | [Kimi Andante](https://www.kimi.com/membership/pricing) | $6.8 | ¥46 | 2.5× | 40.5% | 周4M uncached in/out | kimi-k3.1-pro (#12) | 51.5 | 1.415 | 36.4 |
-| 33 | [Factory Droid Pro](https://factory.ai) | $20 | ¥134 | 2.4× | 41.7% | 2000万标准token | gpt-6.3-astra (#1) | 82.9 | 2.913 | 28.5 |
-| 34 | [GitHub Copilot Max](https://github.com/features/copilot/plans) | $100 | ¥670 | 2× | 50.0% | ≈0.3亿 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
-| 35 | [Trae Pro](https://www.trae.ai) | $10 | ¥67 | 2× | 50.0% | $20 基础用量 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
-| 36 | [Cursor Ultra](https://cursor.com/pricing) | $200 | ¥1340 | 2× | 50.0% | $400 API 用量 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
-| 37 | [GitHub Copilot Pro+](https://github.com/features/copilot/plans) | $39 | ¥261 | 1.8× | 55.7% | ≈0.1亿 | gpt-6.3-astra (#1) | 82.9 | 3.891 | 21.3 |
-| 38 | [Windsurf Pro](https://codeium.com/windsurf) | $15 | ¥100 | 1.7× | 60.0% | 500 prompt credits/月 | gpt-6.3-astra (#1) | 82.9 | 4.192 | 19.8 |
-| 39 | [GitHub Copilot Pro](https://github.com/features/copilot/plans) | $10 | ¥67 | 1.5× | 66.7% | ≈2M | gpt-6.3-astra (#1) | 82.9 | 4.66 | 17.8 |
-| 40 | [Cursor Pro+](https://cursor.com/pricing) | $60 | ¥402 | 1.2× | 85.7% | $70 API 用量 | gpt-6.3-astra (#1) | 82.9 | 5.988 | 13.8 |
+| 9 | [Mistral Pro](https://mistral.ai/pricing) | $14.99 | ¥100 | 1.7× | 58.8% | ≈2亿 | mistral-5-flash (#15) | 50.2 | 0.075 | 672.5 |
+| 10 | [Command Code GOAT](https://commandcode.ai) | $10 | ¥67 | 7× | 14.3% | $70/月 API 用量 | minimax-m4 (#11) | 54.6 | 0.082 | 669.2 |
+| 11 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | ¥1340 | 17.2× | 5.8% | ≈13亿 | gemini-4-neon (#3) | 78.4 | 0.152 | 515.0 |
+| 12 | [ChatGPT Pro 100](https://chatgpt.com/pricing) | $100 | ¥670 | 35× | 2.9% | ≈5亿 | gpt-6.3-astra (#1) | 82.9 | 0.2 | 414.9 |
+| 13 | [ChatGPT Plus](https://chatgpt.com/pricing) | $20 | ¥134 | 35× | 2.9% | ≈1亿 | gpt-6.3-astra (#1) | 82.9 | 0.2 | 414.9 |
+| 14 | [Claude Pro](https://claude.com/pricing) | $20 | ¥134 | 16.5× | 6.1% | ≈0.9亿 | claude-opus-5.5 (#4) | 75.2 | 0.212 | 355.3 |
+| 15 | [Google AI Plus](https://gemini.google/subscriptions/) | $4.99 | ¥33 | 6.5× | 15.3% | ≈0.2亿 | gemini-4-hydrogen (#9) | 67.0 | 0.201 | 333.2 |
+| 16 | [MiMo Token Plan Max](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $100 | ¥670 | 1.3× | 79.0% | 820亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.134 | 282.9 |
+| 17 | [MiMo Token Plan Pro](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $50 | ¥335 | 1.2× | 82.6% | 380亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.14 | 270.5 |
+| 18 | [Google AI Ultra 5x](https://gemini.google/subscriptions/) | $99.99 | ¥670 | 8.6× | 11.6% | ≈3亿 | gemini-4-neon (#3) | 78.4 | 0.305 | 257.3 |
+| 19 | [MiMo Token Plan Standard](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $16 | ¥107 | 1.1× | 91.4% | 110亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.155 | 244.5 |
+| 20 | [MiMo Token Plan Lite](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $6 | ¥40 | 1.1× | 94.0% | 41亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.16 | 237.8 |
+| 21 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | ¥186 | 10× | 10.0% | 每月最高 90,000 次请求 | kimi-k3.1-pro (#12) | 51.5 | 0.349 | 147.6 |
+| 22 | [火山方舟 Coding Plan Lite](https://www.volcengine.com) | $5.56 | ¥37 | 10× | 10.0% | 每月最高 18,000 次请求 | kimi-k3.1-pro (#12) | 51.5 | 0.349 | 147.4 |
+| 23 | [OpenCode Go](https://opencode.ai/go) | $10 | ¥67 | 1.5× | 66.8% | 月限额 $15~$200（按模型分档） | minimax-m4 (#11) | 54.6 | 0.381 | 143.1 |
+| 24 | [Claude Max](https://claude.com/pricing) | $100 | ¥670 | 8.3× | 12.0% | ≈2亿 | claude-fable-5.2 (#2) | 82.7 | 0.823 | 100.5 |
+| 25 | [Claude Ultra](https://claude.com/pricing) | $200 | ¥1340 | 8.3× | 12.1% | ≈5亿 | claude-fable-5.2 (#2) | 82.7 | 0.828 | 99.9 |
+| 26 | [Google AI Pro](https://gemini.google/subscriptions/) | $19.99 | ¥134 | 3.3× | 30.8% | ≈0.2亿 | gemini-4-neon (#3) | 78.4 | 0.806 | 97.3 |
+| 27 | [R4 Coder Code Lite](https://r4.codes) | $10 | ¥67 | 6× | 16.7% | $60/月 API 用量 | kimi-k3.1-pro (#12) | 51.5 | 0.582 | 88.4 |
+| 28 | [Factory Droid Pro](https://factory.ai) | $20 | ¥134 | 2.4× | 41.7% | 2000万标准token | gpt-6.3-astra (#1) | 82.9 | 2.913 | 28.5 |
+| 29 | [GitHub Copilot Max](https://github.com/features/copilot/plans) | $100 | ¥670 | 2× | 50.0% | ≈0.3亿 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
+| 30 | [Trae Pro](https://www.trae.ai) | $10 | ¥67 | 2× | 50.0% | $20 基础用量 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
+| 31 | [GitHub Copilot Pro+](https://github.com/features/copilot/plans) | $39 | ¥261 | 1.8× | 55.7% | ≈0.1亿 | gpt-6.3-astra (#1) | 82.9 | 3.891 | 21.3 |
+| 32 | [Windsurf Pro](https://codeium.com/windsurf) | $15 | ¥100 | 1.7× | 60.0% | 500 prompt credits/月 | gpt-6.3-astra (#1) | 82.9 | 4.192 | 19.8 |
+| 33 | [GitHub Copilot Pro](https://github.com/features/copilot/plans) | $10 | ¥67 | 1.5× | 66.7% | ≈2M | gpt-6.3-astra (#1) | 82.9 | 4.66 | 17.8 |
 | | *—— 以下为积分/任务制套餐（官方未公布 Credits→token 换算，不参与倍率排序）——* | | | | | | | | | |
-| 41 | [Qwen Token Plan Lite](https://platform.qianwenai.com/pricing/token-plan) | $5.4 | ¥36 | - | - | 2,500 Credits/7天 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
-| 42 | [WorkBuddy 标准版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $13.8 | ¥92 | - | - | ≈1600万/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
-| 43 | [Qwen Token Plan Standard](https://platform.qianwenai.com/pricing/token-plan) | $19.3 | ¥129 | - | - | 10,000 Credits/7天 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
-| 44 | [Poe Premium](https://poe.com) | $19.99 | ¥134 | - | - | 660,000 计算积分/月 | gpt-6.3-astra (#1) | 82.9 | 6.986 | 11.9 |
-| 45 | [Cursor Pro](https://cursor.com/pricing) | $20 | ¥134 | - | - | $20 API 用量 | gpt-6.3-astra (#1) | 82.9 | 6.986 | 11.9 |
-| 46 | [WorkBuddy 高级版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $27.6 | ¥185 | - | - | ≈3700万/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
-| 47 | [Qwen Token Plan Pro](https://platform.qianwenai.com/pricing/token-plan) | $69.3 | ¥464 | - | - | 40,000 Credits/7天 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 34 | [Qwen Token Plan Lite](https://platform.qianwenai.com/pricing/token-plan) | $5.4 | ¥36 | - | - | 20,000 Credits/月 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 35 | [Kimi Go](https://www.kimi.com/membership/pricing) | $6.8 | ¥46 | - | - | 共享积分池（Agent 额度 1×） | kimi-k3.1-pro (#12) | 51.5 | 3.493 | 14.7 |
+| 36 | [X Subscription Plus](https://grok.com/pricing) | $8 | ¥54 | - | - | 周用量池 1× Plus | grok-4.7 (#22) | 41.3 | 1.452 | 28.4 |
+| 37 | [Qwen Token Plan Essential](https://platform.qianwenai.com/pricing/token-plan) | $11 | ¥74 | - | - | 45,000 Credits/月 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 38 | [Kimi Plus](https://www.kimi.com/membership/pricing) | $13.75 | ¥92 | - | - | 共享积分池（Agent 额度 2×） | kimi-k3.1-pro (#12) | 51.5 | 3.493 | 14.7 |
+| 39 | [WorkBuddy 标准版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $13.8 | ¥92 | - | - | ≈1600万/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
+| 40 | [Qwen Token Plan Standard](https://platform.qianwenai.com/pricing/token-plan) | $19.3 | ¥129 | - | - | 80,000 Credits/月 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 41 | [Poe Premium](https://poe.com) | $19.99 | ¥134 | - | - | 660,000 计算积分/月 | gpt-6.3-astra (#1) | 82.9 | 6.986 | 11.9 |
+| 42 | [Kimi Pro](https://www.kimi.com/membership/pricing) | $27.6 | ¥185 | - | - | 共享积分池（Agent 额度 4×） | kimi-k3.1-pro (#12) | 51.5 | 3.493 | 14.7 |
+| 43 | [WorkBuddy 高级版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $27.6 | ¥185 | - | - | ≈3700万/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
+| 44 | [X Subscription Premium](https://grok.com/pricing) | $30 | ¥201 | - | - | 周用量池 4× Plus | grok-4.7 (#22) | 41.3 | 1.452 | 28.4 |
+| 45 | [Qwen Token Plan Pro](https://platform.qianwenai.com/pricing/token-plan) | $43.33 | ¥290 | - | - | 200,000 Credits/月 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 46 | [Kimi Max](https://www.kimi.com/membership/pricing) | $97.08 | ¥650 | - | - | 共享积分池（Agent 额度 14×） | kimi-k3.1-pro (#12) | 51.5 | 3.493 | 14.7 |
+| 47 | [X Subscription Super](https://grok.com/pricing) | $100 | ¥670 | - | - | 周用量池 15× Plus | grok-4.7 (#22) | 41.3 | 1.452 | 28.4 |
 | 48 | [WorkBuddy 旗舰版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $138.8 | ¥930 | - | - | ≈2亿/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
+| 49 | [Kimi Ultra](https://www.kimi.com/membership/pricing) | $194.3 | ¥1302 | - | - | 共享积分池（Agent 额度 28×） | kimi-k3.1-pro (#12) | 51.5 | 3.493 | 14.7 |
+| 50 | [X Subscription Ultra](https://grok.com/pricing) | $200 | ¥1340 | - | - | 周用量池 50× Plus | grok-4.7 (#22) | 41.3 | 1.452 | 28.4 |
 <!--PLANS_GUIDE_END-->
 
 ---
@@ -236,7 +238,7 @@ Meta 反而算不了：官方公布了 Power 500M / Maximum 3B「Muse tokens/周
 
 **写代码、干复杂任务选 Claude、GPT 还是 Gemini？**
 
-看通用榜 Top 15 的 `Score` 与 `Bottleneck` 两列，再对照性价比榜的实际套餐折算价：极致单点能力可按 API 按量调用无订阅旗舰（如 Claude Fable 系列）；日常高频工程开发则优先选订阅覆盖的旗舰档（ChatGPT Pro 200、Claude Ultra、Google AI Ultra 20x），直接看性价比榜「套餐内 $/1M」即可对比真实到手成本。
+看通用榜 Top 15 的 `Score` 与 `Bottleneck` 两列，再对照性价比榜的实际套餐折算价：极致单点能力优先用订阅覆盖的旗舰（Claude Max 的 Fable / Opus、ChatGPT Pro 200 的 GPT-6.3 Astra），无订阅覆盖的模型再按 API 按量调用；日常高频工程开发则优先选订阅覆盖的旗舰档（ChatGPT Pro 200、Claude Max / Ultra、Google AI Ultra 20x、Copilot Max），直接看性价比榜「套餐内 $/1M」即可对比真实到手成本。
 
 **国产模型（DeepSeek、Kimi、GLM、Qwen、MiniMax）现在什么水平？**
 
@@ -244,7 +246,7 @@ Meta 反而算不了：官方公布了 Power 500M / Maximum 3B「Muse tokens/周
 
 **套餐“倍率”是什么意思？我怎么拿到这个折扣？**
 
-倍率是“每花 1 元月费能换到的官方 API 等价额度”。例如 ChatGPT Pro 200 倍率 70×，等于用满额度相当于 1.4 折；GLM Coding Plan Max 倍率 34.4× 相当于 2.9 折。注意这是按用满额度上限测算，轻度偶尔使用的用户实际折扣会更低。
+倍率是“每花 1 元月费能换到的官方 API 等价额度”。例如 ChatGPT Pro 200 倍率 70×，等于用满额度相当于 1.4 折；GLM Coding Plan Max 倍率约 57× 相当于 1.7 折。注意这是按用满额度上限测算，轻度偶尔使用的用户实际折扣会更低。
 
 **为什么很多免费小模型或旧模型不在榜单里？**
 

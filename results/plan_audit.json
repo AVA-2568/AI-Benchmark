@@ -1,11 +1,11 @@
 {
-  "run_date": "2026-12-21T11:03:03.734107+00:00",
+  "run_date": "2026-12-21T11:18:18.546168+00:00",
   "max_age_days": 21,
   "online": false,
   "summary": {
-    "plans": 57,
-    "pass": 0,
-    "warn": 57,
+    "plans": 58,
+    "pass": 44,
+    "warn": 14,
     "fail": 0
   },
   "coverage": {
@@ -20,8 +20,24 @@
         "name": "GitHub Copilot Max",
         "monthly": 100,
         "discount": 0.5,
-        "hit_count": 21,
+        "hit_count": 28,
         "hits": [
+          {
+            "slug": "claude-fable-5",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "claude-opus-4.8",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
           {
             "slug": "claude-sonnet-5",
             "creator": "Anthropic",
@@ -63,48 +79,24 @@
             "fallback": false
           },
           {
-            "slug": "gpt-5.5",
-            "creator": "OpenAI",
+            "slug": "grok-4.6",
+            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
             "fallback": false
           },
           {
-            "slug": "gpt-5.4",
-            "creator": "OpenAI",
+            "slug": "grok-4.5",
+            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
             "fallback": false
           },
           {
-            "slug": "gemini-3.1-pro",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
+            "slug": "claude-fable-5.1",
+            "creator": "Anthropic",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
@@ -121,6 +113,14 @@
           {
             "slug": "gpt-6-astra",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "claude-opus-5.5",
+            "creator": "Anthropic",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
@@ -159,8 +159,56 @@
             "fallback": false
           },
           {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
             "slug": "gpt-6.1-terra",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "kimi-k3.1-pro",
+            "creator": "Moonshot AI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "claude-fable-5.2",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-carbon",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-hydrogen",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-neon",
+            "creator": "Google",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
@@ -177,6 +225,14 @@
           {
             "slug": "gpt-6.2-sol",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-helium",
+            "creator": "Google",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
@@ -196,8 +252,24 @@
         "name": "GitHub Copilot Pro+",
         "monthly": 39,
         "discount": 0.557,
-        "hit_count": 21,
+        "hit_count": 28,
         "hits": [
+          {
+            "slug": "claude-fable-5",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "claude-opus-4.8",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
           {
             "slug": "claude-sonnet-5",
             "creator": "Anthropic",
@@ -239,48 +311,24 @@
             "fallback": false
           },
           {
-            "slug": "gpt-5.5",
-            "creator": "OpenAI",
+            "slug": "grok-4.6",
+            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.557,
             "multiplier": 1.8,
             "fallback": false
           },
           {
-            "slug": "gpt-5.4",
-            "creator": "OpenAI",
+            "slug": "grok-4.5",
+            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.557,
             "multiplier": 1.8,
             "fallback": false
           },
           {
-            "slug": "gemini-3.1-pro",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.557,
-            "multiplier": 1.8,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.557,
-            "multiplier": 1.8,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.557,
-            "multiplier": 1.8,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
+            "slug": "claude-fable-5.1",
+            "creator": "Anthropic",
             "scale": 1.0,
             "effective_discount": 0.557,
             "multiplier": 1.8,
@@ -297,6 +345,14 @@
           {
             "slug": "gpt-6-astra",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "claude-opus-5.5",
+            "creator": "Anthropic",
             "scale": 1.0,
             "effective_discount": 0.557,
             "multiplier": 1.8,
@@ -335,8 +391,56 @@
             "fallback": false
           },
           {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
             "slug": "gpt-6.1-terra",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "kimi-k3.1-pro",
+            "creator": "Moonshot AI",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "claude-fable-5.2",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-carbon",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-hydrogen",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-neon",
+            "creator": "Google",
             "scale": 1.0,
             "effective_discount": 0.557,
             "multiplier": 1.8,
@@ -353,6 +457,14 @@
           {
             "slug": "gpt-6.2-sol",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-helium",
+            "creator": "Google",
             "scale": 1.0,
             "effective_discount": 0.557,
             "multiplier": 1.8,
@@ -372,8 +484,24 @@
         "name": "GitHub Copilot Pro",
         "monthly": 10,
         "discount": 0.667,
-        "hit_count": 21,
+        "hit_count": 28,
         "hits": [
+          {
+            "slug": "claude-fable-5",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "claude-opus-4.8",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
           {
             "slug": "claude-sonnet-5",
             "creator": "Anthropic",
@@ -415,48 +543,24 @@
             "fallback": false
           },
           {
-            "slug": "gpt-5.5",
-            "creator": "OpenAI",
+            "slug": "grok-4.6",
+            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.667,
             "multiplier": 1.5,
             "fallback": false
           },
           {
-            "slug": "gpt-5.4",
-            "creator": "OpenAI",
+            "slug": "grok-4.5",
+            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.667,
             "multiplier": 1.5,
             "fallback": false
           },
           {
-            "slug": "gemini-3.1-pro",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.667,
-            "multiplier": 1.5,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.667,
-            "multiplier": 1.5,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.667,
-            "multiplier": 1.5,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
+            "slug": "claude-fable-5.1",
+            "creator": "Anthropic",
             "scale": 1.0,
             "effective_discount": 0.667,
             "multiplier": 1.5,
@@ -473,6 +577,14 @@
           {
             "slug": "gpt-6-astra",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "claude-opus-5.5",
+            "creator": "Anthropic",
             "scale": 1.0,
             "effective_discount": 0.667,
             "multiplier": 1.5,
@@ -511,8 +623,56 @@
             "fallback": false
           },
           {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
             "slug": "gpt-6.1-terra",
             "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "kimi-k3.1-pro",
+            "creator": "Moonshot AI",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "claude-fable-5.2",
+            "creator": "Anthropic",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-carbon",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-hydrogen",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-neon",
+            "creator": "Google",
             "scale": 1.0,
             "effective_discount": 0.667,
             "multiplier": 1.5,
@@ -535,6 +695,14 @@
             "fallback": false
           },
           {
+            "slug": "gemini-helium",
+            "creator": "Google",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
             "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
@@ -547,15 +715,15 @@
       {
         "name": "Hy Token Plan Lite",
         "monthly": 3.9,
-        "discount": 0.81,
+        "discount": 1.0,
         "hit_count": 1,
         "hits": [
           {
             "slug": "hy3",
             "creator": "Tencent",
             "scale": 1.0,
-            "effective_discount": 0.81,
-            "multiplier": 1.23,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
             "fallback": false
           }
         ]
@@ -563,15 +731,15 @@
       {
         "name": "Hy Token Plan Max",
         "monthly": 65.0,
-        "discount": 0.735,
+        "discount": 1.0,
         "hit_count": 1,
         "hits": [
           {
             "slug": "hy3",
             "creator": "Tencent",
             "scale": 1.0,
-            "effective_discount": 0.735,
-            "multiplier": 1.36,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
             "fallback": false
           }
         ]
@@ -1011,15 +1179,15 @@
       {
         "name": "Hy Token Plan Standard",
         "monthly": 10.83,
-        "discount": 0.79,
+        "discount": 1.0,
         "hit_count": 1,
         "hits": [
           {
             "slug": "hy3",
             "creator": "Tencent",
             "scale": 1.0,
-            "effective_discount": 0.79,
-            "multiplier": 1.27,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
             "fallback": false
           }
         ]
@@ -1027,15 +1195,15 @@
       {
         "name": "Hy Token Plan Pro",
         "monthly": 33.06,
-        "discount": 0.76,
+        "discount": 1.0,
         "hit_count": 1,
         "hits": [
           {
             "slug": "hy3",
             "creator": "Tencent",
             "scale": 1.0,
-            "effective_discount": 0.76,
-            "multiplier": 1.32,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
             "fallback": false
           }
         ]
@@ -1044,14 +1212,14 @@
         "name": "OpenCode Go",
         "monthly": 10.0,
         "discount": 0.167,
-        "hit_count": 25,
+        "hit_count": 20,
         "hits": [
           {
-            "slug": "muse-spark-1.2",
-            "creator": "Meta",
-            "scale": 1.0,
-            "effective_discount": 0.167,
-            "multiplier": 5.99,
+            "slug": "gpt-5.6-luna",
+            "creator": "OpenAI",
+            "scale": 4.0,
+            "effective_discount": 0.668,
+            "multiplier": 1.5,
             "fallback": false
           },
           {
@@ -1063,36 +1231,12 @@
             "fallback": false
           },
           {
-            "slug": "deepseek-v4-flash",
-            "creator": "DeepSeek",
-            "scale": 2.0,
-            "effective_discount": 0.334,
-            "multiplier": 2.99,
-            "fallback": false
-          },
-          {
             "slug": "kimi-k3",
             "creator": "Moonshot AI",
             "scale": 4.0,
             "effective_discount": 0.668,
             "multiplier": 1.5,
             "fallback": false
-          },
-          {
-            "slug": "kimi-k2.6",
-            "creator": "Moonshot AI",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": true
-          },
-          {
-            "slug": "kimi-k2.7-code",
-            "creator": "Moonshot AI",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": true
           },
           {
             "slug": "qwen3.8-max",
@@ -1103,48 +1247,8 @@
             "fallback": false
           },
           {
-            "slug": "qwen3.7-max",
-            "creator": "Alibaba",
-            "scale": 2.0,
-            "effective_discount": 0.334,
-            "multiplier": 2.99,
-            "fallback": false
-          },
-          {
-            "slug": "qwen3.6-plus",
-            "creator": "Alibaba",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": true
-          },
-          {
-            "slug": "glm-5.2",
-            "creator": "Z.AI",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": true
-          },
-          {
             "slug": "minimax-m3",
             "creator": "MiniMax",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": true
-          },
-          {
-            "slug": "mimo-v2.5-pro",
-            "creator": "Xiaomi",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": false
-          },
-          {
-            "slug": "hy3",
-            "creator": "Tencent",
             "scale": 1.0,
             "effective_discount": 0.167,
             "multiplier": 5.99,
@@ -1153,54 +1257,54 @@
           {
             "slug": "glm-5.3",
             "creator": "Z.AI",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
+            "scale": 0.3,
+            "effective_discount": 0.0501,
+            "multiplier": 19.96,
             "fallback": false
           },
           {
             "slug": "glm-5.3-flash",
             "creator": "Z.AI",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
-            "fallback": false
-          },
-          {
-            "slug": "qwen3.8-flash-next",
-            "creator": "Alibaba",
-            "scale": 2.0,
-            "effective_discount": 0.334,
-            "multiplier": 2.99,
-            "fallback": false
-          },
-          {
-            "slug": "muse-spark-1.3",
-            "creator": "Meta",
             "scale": 1.0,
             "effective_discount": 0.167,
             "multiplier": 5.99,
             "fallback": false
           },
           {
-            "slug": "deepseek-v4-flash-vision-exp",
+            "slug": "deepseek-v4.1-flash",
             "creator": "DeepSeek",
+            "scale": 0.6,
+            "effective_discount": 0.1002,
+            "multiplier": 9.98,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6-luna",
+            "creator": "OpenAI",
             "scale": 4.0,
             "effective_discount": 0.668,
             "multiplier": 1.5,
             "fallback": false
           },
           {
-            "slug": "deepseek-v4.1-flash",
-            "creator": "DeepSeek",
-            "scale": 2.0,
-            "effective_discount": 0.334,
-            "multiplier": 2.99,
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 4.0,
+            "effective_discount": 0.668,
+            "multiplier": 1.5,
             "fallback": false
           },
           {
-            "slug": "deepseek-v4-flash-vision",
-            "creator": "DeepSeek",
+            "slug": "claude-haiku-5.5",
+            "creator": "Anthropic",
+            "scale": 4.0,
+            "effective_discount": 0.668,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "gemini-4-argon",
+            "creator": "Google",
             "scale": 4.0,
             "effective_discount": 0.668,
             "multiplier": 1.5,
@@ -1217,17 +1321,33 @@
           {
             "slug": "kimi-k3.1-pro",
             "creator": "Moonshot AI",
-            "scale": 4.0,
-            "effective_discount": 0.668,
-            "multiplier": 1.5,
+            "scale": 1.0,
+            "effective_discount": 0.167,
+            "multiplier": 5.99,
             "fallback": false
           },
           {
             "slug": "minimax-m3.1-flash",
             "creator": "MiniMax",
-            "scale": 2.0,
-            "effective_discount": 0.334,
-            "multiplier": 2.99,
+            "scale": 3.0,
+            "effective_discount": 0.501,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "step-5-preview",
+            "creator": "StepFun",
+            "scale": 1.0,
+            "effective_discount": 0.167,
+            "multiplier": 5.99,
+            "fallback": false
+          },
+          {
+            "slug": "qwen4-max",
+            "creator": "Alibaba",
+            "scale": 4.0,
+            "effective_discount": 0.668,
+            "multiplier": 1.5,
             "fallback": false
           },
           {
@@ -1236,7 +1356,7 @@
             "scale": 4.0,
             "effective_discount": 0.668,
             "multiplier": 1.5,
-            "fallback": true
+            "fallback": false
           },
           {
             "slug": "minimax-m4",
@@ -1244,7 +1364,15 @@
             "scale": 4.0,
             "effective_discount": 0.668,
             "multiplier": 1.5,
-            "fallback": true
+            "fallback": false
+          },
+          {
+            "slug": "muse-ember-1.1",
+            "creator": "Meta",
+            "scale": 1.0,
+            "effective_discount": 0.167,
+            "multiplier": 5.99,
+            "fallback": false
           }
         ]
       },
@@ -1529,774 +1657,6 @@
           {
             "slug": "gpt-6.1-sol",
             "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.1-terra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.2-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.2-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.3-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          }
-        ]
-      },
-      {
-        "name": "Cursor Pro",
-        "monthly": 20.0,
-        "discount": 1.0,
-        "hit_count": 31,
-        "hits": [
-          {
-            "slug": "claude-opus-5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.8",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.7",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.6",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-4.6",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-terra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-luna",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.5",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.4",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.1-pro",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.6",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.5",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.3",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.8-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-5.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-5.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-luna",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.1-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.7",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.1-terra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.2-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.2-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.3-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 1.0,
-            "multiplier": 1.0,
-            "fallback": false
-          }
-        ]
-      },
-      {
-        "name": "Cursor Pro+",
-        "monthly": 60.0,
-        "discount": 0.8571,
-        "hit_count": 31,
-        "hits": [
-          {
-            "slug": "claude-opus-5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.8",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.7",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.6",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-4.6",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-terra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-luna",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.5",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.4",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.1-pro",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.6",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.5",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.3",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.8-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-5.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-5.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-luna",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.1-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.7",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.1-terra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.2-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.2-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.3-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.8571,
-            "multiplier": 1.17,
-            "fallback": false
-          }
-        ]
-      },
-      {
-        "name": "Cursor Ultra",
-        "monthly": 200.0,
-        "discount": 0.5,
-        "hit_count": 31,
-        "hits": [
-          {
-            "slug": "claude-opus-5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.8",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.7",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.6",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-4.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-4.6",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-terra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.6-luna",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.5",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-5.4",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.1-pro",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.6",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.5",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.3",
-            "creator": "xAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.8-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-astra",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-opus-5.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "claude-sonnet-5.5",
-            "creator": "Anthropic",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-luna",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "gpt-6.1-sol",
-            "creator": "OpenAI",
-            "scale": 1.0,
-            "effective_discount": 0.5,
-            "multiplier": 2.0,
-            "fallback": false
-          },
-          {
-            "slug": "grok-4.7",
-            "creator": "xAI",
             "scale": 1.0,
             "effective_discount": 0.5,
             "multiplier": 2.0,
@@ -3356,42 +2716,10 @@
         "name": "Google AI Plus",
         "monthly": 4.99,
         "discount": 0.1535,
-        "hit_count": 5,
+        "hit_count": 1,
         "hits": [
           {
-            "slug": "gemini-3.5-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.1535,
-            "multiplier": 6.51,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.6-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.1535,
-            "multiplier": 6.51,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.7-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.1535,
-            "multiplier": 6.51,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-3.8-flash",
-            "creator": "Google",
-            "scale": 1.0,
-            "effective_discount": 0.1535,
-            "multiplier": 6.51,
-            "fallback": false
-          },
-          {
-            "slug": "gemini-4-argon",
+            "slug": "gemini-4-hydrogen",
             "creator": "Google",
             "scale": 1.0,
             "effective_discount": 0.1535,
@@ -3399,18 +2727,138 @@
             "fallback": false
           }
         ]
+      },
+      {
+        "name": "X Subscription Plus",
+        "monthly": 8,
+        "discount": 1.0,
+        "hit_count": 3,
+        "hits": [
+          {
+            "slug": "grok-4.6",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.5",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          }
+        ]
+      },
+      {
+        "name": "X Subscription Premium",
+        "monthly": 30,
+        "discount": 1.0,
+        "hit_count": 3,
+        "hits": [
+          {
+            "slug": "grok-4.6",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.5",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          }
+        ]
+      },
+      {
+        "name": "X Subscription Super",
+        "monthly": 100,
+        "discount": 1.0,
+        "hit_count": 3,
+        "hits": [
+          {
+            "slug": "grok-4.6",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.5",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          }
+        ]
+      },
+      {
+        "name": "X Subscription Ultra",
+        "monthly": 200,
+        "discount": 1.0,
+        "hit_count": 3,
+        "hits": [
+          {
+            "slug": "grok-4.6",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.5",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "grok-4.7",
+            "creator": "xAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          }
+        ]
       }
     ],
     "reverse": {
       "uncovered": [
-        {
-          "slug": "claude-fable-5",
-          "creator": "Anthropic",
-          "status": "API 按量",
-          "plan_name": null,
-          "discount": 1.0,
-          "multiplier": 1.0
-        },
         {
           "slug": "gpt-5.4-nano",
           "creator": "OpenAI",
@@ -3422,6 +2870,30 @@
         {
           "slug": "gpt-5.2-codex",
           "creator": "OpenAI",
+          "status": "API 按量",
+          "plan_name": null,
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "grok-4.3",
+          "creator": "xAI",
+          "status": "名义原价 (Poe Premium)",
+          "plan_name": "Poe Premium",
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "grok-build-0.1",
+          "creator": "xAI",
+          "status": "API 按量",
+          "plan_name": null,
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "muse-spark-1.2",
+          "creator": "Meta",
           "status": "API 按量",
           "plan_name": null,
           "discount": 1.0,
@@ -3444,8 +2916,24 @@
           "multiplier": 1.0
         },
         {
-          "slug": "claude-fable-5.1",
-          "creator": "Anthropic",
+          "slug": "qwen3.6-plus",
+          "creator": "Alibaba",
+          "status": "名义原价 (Qwen Token Plan Lite)",
+          "plan_name": "Qwen Token Plan Lite",
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "hy3",
+          "creator": "Tencent",
+          "status": "名义原价 (Hy Token Plan Lite)",
+          "plan_name": "Hy Token Plan Lite",
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "muse-spark-1.3",
+          "creator": "Meta",
           "status": "API 按量",
           "plan_name": null,
           "discount": 1.0,
@@ -3454,14 +2942,6 @@
         {
           "slug": "gemma-4-31b",
           "creator": "Google",
-          "status": "API 按量",
-          "plan_name": null,
-          "discount": 1.0,
-          "multiplier": 1.0
-        },
-        {
-          "slug": "claude-haiku-5.5",
-          "creator": "Anthropic",
           "status": "API 按量",
           "plan_name": null,
           "discount": 1.0,
@@ -3508,22 +2988,6 @@
           "multiplier": 1.0
         },
         {
-          "slug": "claude-fable-5.2",
-          "creator": "Anthropic",
-          "status": "API 按量",
-          "plan_name": null,
-          "discount": 1.0,
-          "multiplier": 1.0
-        },
-        {
-          "slug": "qwen4-max",
-          "creator": "Alibaba",
-          "status": "名义原价 (Qwen Token Plan Lite)",
-          "plan_name": "Qwen Token Plan Lite",
-          "discount": 1.0,
-          "multiplier": 1.0
-        },
-        {
           "slug": "inkling-2-mini",
           "creator": "Thinking Machines",
           "status": "API 按量",
@@ -3534,14 +2998,6 @@
         {
           "slug": "inkling-2-small",
           "creator": "Thinking Machines",
-          "status": "API 按量",
-          "plan_name": null,
-          "discount": 1.0,
-          "multiplier": 1.0
-        },
-        {
-          "slug": "muse-ember-1.1",
-          "creator": "Meta",
           "status": "API 按量",
           "plan_name": null,
           "discount": 1.0,
@@ -3566,60 +3022,68 @@
       ],
       "covered": [
         {
+          "slug": "claude-fable-5",
+          "creator": "Anthropic",
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.1204,
+          "multiplier": 8.31
+        },
+        {
           "slug": "claude-opus-5",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-opus-4.8",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-opus-4.7",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-opus-4.6",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-opus-4.5",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-sonnet-5",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-sonnet-4.6",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "gpt-5.6-sol",
@@ -3720,42 +3184,18 @@
         {
           "slug": "grok-4.6",
           "creator": "xAI",
-          "plan_name": "SuperGrok Heavy",
-          "monthly": 300,
-          "discount": 0.1875,
-          "multiplier": 5.33
+          "plan_name": "GitHub Copilot Max",
+          "monthly": 100,
+          "discount": 0.5,
+          "multiplier": 2.0
         },
         {
           "slug": "grok-4.5",
           "creator": "xAI",
-          "plan_name": "SuperGrok Heavy",
-          "monthly": 300,
-          "discount": 0.1875,
-          "multiplier": 5.33
-        },
-        {
-          "slug": "grok-4.3",
-          "creator": "xAI",
-          "plan_name": "SuperGrok Heavy",
-          "monthly": 300,
-          "discount": 0.1875,
-          "multiplier": 5.33
-        },
-        {
-          "slug": "grok-build-0.1",
-          "creator": "xAI",
-          "plan_name": "SuperGrok Heavy",
-          "monthly": 300,
-          "discount": 0.1875,
-          "multiplier": 5.33
-        },
-        {
-          "slug": "muse-spark-1.2",
-          "creator": "Meta",
-          "plan_name": "OpenCode Go",
-          "monthly": 10.0,
-          "discount": 0.167,
-          "multiplier": 5.99
+          "plan_name": "GitHub Copilot Max",
+          "monthly": 100,
+          "discount": 0.5,
+          "multiplier": 2.0
         },
         {
           "slug": "deepseek-v4-pro",
@@ -3776,26 +3216,26 @@
         {
           "slug": "kimi-k3",
           "creator": "Moonshot AI",
-          "plan_name": "Kimi Allegro",
-          "monthly": 97.08,
-          "discount": 0.0963,
-          "multiplier": 10.38
+          "plan_name": "火山方舟 Coding Plan Pro",
+          "monthly": 27.78,
+          "discount": 0.0999,
+          "multiplier": 10.01
         },
         {
           "slug": "kimi-k2.6",
           "creator": "Moonshot AI",
-          "plan_name": "Kimi Allegro",
-          "monthly": 97.08,
-          "discount": 0.0963,
-          "multiplier": 10.38
+          "plan_name": "火山方舟 Coding Plan Pro",
+          "monthly": 27.78,
+          "discount": 0.0999,
+          "multiplier": 10.01
         },
         {
           "slug": "kimi-k2.7-code",
           "creator": "Moonshot AI",
-          "plan_name": "Kimi Allegro",
-          "monthly": 97.08,
-          "discount": 0.0963,
-          "multiplier": 10.38
+          "plan_name": "火山方舟 Coding Plan Pro",
+          "monthly": 27.78,
+          "discount": 0.0999,
+          "multiplier": 10.01
         },
         {
           "slug": "qwen3.8-max",
@@ -3814,14 +3254,6 @@
           "multiplier": 7.0
         },
         {
-          "slug": "qwen3.6-plus",
-          "creator": "Alibaba",
-          "plan_name": "OpenCode Go",
-          "monthly": 10.0,
-          "discount": 0.668,
-          "multiplier": 1.5
-        },
-        {
           "slug": "qwen3.6-27b",
           "creator": "Alibaba",
           "plan_name": "Ollama Pro",
@@ -3834,8 +3266,8 @@
           "creator": "Z.AI",
           "plan_name": "GLM Coding Plan Max",
           "monthly": 149.7,
-          "discount": 0.029,
-          "multiplier": 34.48
+          "discount": 0.0174,
+          "multiplier": 57.47
         },
         {
           "slug": "minimax-m3",
@@ -3854,14 +3286,6 @@
           "multiplier": 7.0
         },
         {
-          "slug": "hy3",
-          "creator": "Tencent",
-          "plan_name": "OpenCode Go",
-          "monthly": 10.0,
-          "discount": 0.167,
-          "multiplier": 5.99
-        },
-        {
           "slug": "qwen3.8-27b",
           "creator": "Alibaba",
           "plan_name": "Command Code GOAT",
@@ -3874,16 +3298,24 @@
           "creator": "Z.AI",
           "plan_name": "GLM Coding Plan Max",
           "monthly": 149.7,
-          "discount": 0.029,
-          "multiplier": 34.48
+          "discount": 0.0261,
+          "multiplier": 38.31
         },
         {
           "slug": "glm-5.3-flash",
           "creator": "Z.AI",
           "plan_name": "GLM Coding Plan Max",
           "monthly": 149.7,
-          "discount": 0.087,
-          "multiplier": 11.49
+          "discount": 0.07656,
+          "multiplier": 13.06
+        },
+        {
+          "slug": "claude-fable-5.1",
+          "creator": "Anthropic",
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.1204,
+          "multiplier": 8.31
         },
         {
           "slug": "qwen3.8-flash-next",
@@ -3910,14 +3342,6 @@
           "multiplier": 69.93
         },
         {
-          "slug": "muse-spark-1.3",
-          "creator": "Meta",
-          "plan_name": "OpenCode Go",
-          "monthly": 10.0,
-          "discount": 0.167,
-          "multiplier": 5.99
-        },
-        {
           "slug": "deepseek-v4-flash-vision-exp",
           "creator": "DeepSeek",
           "plan_name": "火山方舟 Coding Plan Pro",
@@ -3936,18 +3360,18 @@
         {
           "slug": "claude-opus-5.5",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "claude-sonnet-5.5",
           "creator": "Anthropic",
-          "plan_name": "Claude Ultra",
-          "monthly": 200,
-          "discount": 0.0303,
-          "multiplier": 33.0
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.0602,
+          "multiplier": 16.61
         },
         {
           "slug": "gpt-6-luna",
@@ -3976,10 +3400,10 @@
         {
           "slug": "grok-4.7",
           "creator": "xAI",
-          "plan_name": "SuperGrok Heavy",
-          "monthly": 300,
-          "discount": 0.1875,
-          "multiplier": 5.33
+          "plan_name": "GitHub Copilot Max",
+          "monthly": 100,
+          "discount": 0.5,
+          "multiplier": 2.0
         },
         {
           "slug": "deepseek-v4-flash-vision",
@@ -3988,6 +3412,14 @@
           "monthly": 27.78,
           "discount": 0.0999,
           "multiplier": 10.01
+        },
+        {
+          "slug": "claude-haiku-5.5",
+          "creator": "Anthropic",
+          "plan_name": "OpenCode Go",
+          "monthly": 10.0,
+          "discount": 0.668,
+          "multiplier": 1.5
         },
         {
           "slug": "gemini-4-argon",
@@ -4024,10 +3456,10 @@
         {
           "slug": "kimi-k3.1-pro",
           "creator": "Moonshot AI",
-          "plan_name": "Kimi Allegro",
-          "monthly": 97.08,
-          "discount": 0.0963,
-          "multiplier": 10.38
+          "plan_name": "火山方舟 Coding Plan Pro",
+          "monthly": 27.78,
+          "discount": 0.0999,
+          "multiplier": 10.01
         },
         {
           "slug": "minimax-m3.1-flash",
@@ -4044,6 +3476,14 @@
           "monthly": 97.08,
           "discount": 0.017,
           "multiplier": 58.82
+        },
+        {
+          "slug": "claude-fable-5.2",
+          "creator": "Anthropic",
+          "plan_name": "Claude Max",
+          "monthly": 100,
+          "discount": 0.1204,
+          "multiplier": 8.31
         },
         {
           "slug": "gemini-4-carbon",
@@ -4086,6 +3526,14 @@
           "multiplier": 69.93
         },
         {
+          "slug": "qwen4-max",
+          "creator": "Alibaba",
+          "plan_name": "OpenCode Go",
+          "monthly": 10.0,
+          "discount": 0.668,
+          "multiplier": 1.5
+        },
+        {
           "slug": "gemini-helium",
           "creator": "Google",
           "plan_name": "Google AI Ultra 20x",
@@ -4098,8 +3546,8 @@
           "creator": "Z.AI",
           "plan_name": "GLM Coding Plan Max",
           "monthly": 149.7,
-          "discount": 0.029,
-          "multiplier": 34.48
+          "discount": 0.0174,
+          "multiplier": 57.47
         },
         {
           "slug": "gpt-6.3-astra",
@@ -4116,6 +3564,14 @@
           "monthly": 16.5,
           "discount": 0.0151,
           "multiplier": 66.23
+        },
+        {
+          "slug": "muse-ember-1.1",
+          "creator": "Meta",
+          "plan_name": "OpenCode Go",
+          "monthly": 10.0,
+          "discount": 0.167,
+          "multiplier": 5.99
         },
         {
           "slug": "mistral-5-flash",
@@ -4139,56 +3595,44 @@
   "entries": [
     {
       "name": "ChatGPT Pro 200",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "ChatGPT Pro 200: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "ChatGPT Pro 100",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "ChatGPT Pro 100: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "ChatGPT Plus",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "ChatGPT Plus: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Claude Ultra",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Claude Ultra: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Claude Max",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Claude Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Claude Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Claude Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
@@ -4219,210 +3663,115 @@
       "url_status": null
     },
     {
-      "name": "Kimi 会员 Allegretto",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Kimi 会员 Allegretto: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "SuperGrok Heavy",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "SuperGrok Heavy: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "SuperGrok",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "SuperGrok: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
       "name": "GitHub Copilot Max",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "GitHub Copilot Max: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "GitHub Copilot Pro+",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "GitHub Copilot Pro+: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "GitHub Copilot Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "GitHub Copilot Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "GLM Coding Plan Lite",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "GLM Coding Plan Lite: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "GLM Coding Plan Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "GLM Coding Plan Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "GLM Coding Plan Max",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "GLM Coding Plan Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Hy Token Plan Lite",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Hy Token Plan Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Hy Token Plan Max",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Hy Token Plan Max: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "MiMo Token Plan Lite",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "MiMo Token Plan Lite: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "MiMo Token Plan Max",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "MiMo Token Plan Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Qwen Token Plan Lite",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Qwen Token Plan Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Qwen Token Plan Standard",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Qwen Token Plan Standard: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Qwen Token Plan Pro",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Qwen Token Plan Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "WorkBuddy 高级版",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "WorkBuddy 高级版: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "WorkBuddy 标准版",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "WorkBuddy 标准版: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "WorkBuddy 旗舰版",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "WorkBuddy 旗舰版: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Hy Token Plan Standard",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Hy Token Plan Standard: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Hy Token Plan Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Hy Token Plan Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "OpenCode Go",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "OpenCode Go: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Kimi Andante",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Kimi Andante: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
@@ -4444,66 +3793,17 @@
       "url_status": null
     },
     {
-      "name": "Cursor Pro",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Cursor Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Kimi Moderato",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Kimi Moderato: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Kimi Allegro",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Kimi Allegro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
       "name": "MiMo Token Plan Standard",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "MiMo Token Plan Standard: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "MiMo Token Plan Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "MiMo Token Plan Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Cursor Pro+",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Cursor Pro+: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
-      "url_status": null
-    },
-    {
-      "name": "Cursor Ultra",
-      "status": "warn",
-      "errors": [],
-      "warnings": [
-        "Cursor Ultra: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
@@ -4526,20 +3826,16 @@
     },
     {
       "name": "火山方舟 Coding Plan Lite",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "火山方舟 Coding Plan Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "火山方舟 Coding Plan Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "火山方舟 Coding Plan Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
@@ -4607,47 +3903,128 @@
     },
     {
       "name": "Mistral Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Mistral Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Google AI Plus",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Google AI Plus: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Google AI Pro",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Google AI Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Google AI Ultra 5x",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Google AI Ultra 5x: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
       "url_status": null
     },
     {
       "name": "Google AI Ultra 20x",
-      "status": "warn",
+      "status": "pass",
       "errors": [],
-      "warnings": [
-        "Google AI Ultra 20x: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
-      ],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Kimi Go",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Kimi Plus",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Kimi Pro",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Kimi Max",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Kimi Ultra",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Qwen Token Plan Lite",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Qwen Token Plan Essential",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Qwen Token Plan Standard",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "Qwen Token Plan Pro",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "X Subscription Plus",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "X Subscription Premium",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "X Subscription Super",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "url_status": null
+    },
+    {
+      "name": "X Subscription Ultra",
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
       "url_status": null
     }
   ]

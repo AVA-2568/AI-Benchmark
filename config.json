@@ -347,7 +347,7 @@
       "monthly": 200,
       "implied_value": 14000,
       "discount": 0.0143,
-      "source": "SemiAnalysis 2026-06 实测；chatgpt.com/pricing 2026-10-15 浏览器复核（Pro 卡片起价 $100，标注 5× 或 20× 使用配额，$200/20× 仍可选）；2026-10-15 复核一致（官方月费/档位未变）；2026-10-21 复核一致；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方定价页 Pro 档位已改为 Pro 100 / Pro 200 / Pro 500 三档（价格数字为 JS 渲染，本次抓取未读到，按档位名与既有 $100/$200 记录对齐改名），倍率沿用 SemiAnalysis 实测；Pro 500 档无可用额度依据，暂不纳入。",
+      "source": "SemiAnalysis 2026-06 实测；chatgpt.com/pricing 2026-10-15 浏览器复核（Pro 卡片起价 $100，标注 5× 或 20× 使用配额，$200/20× 仍可选）；2026-10-15 复核一致（官方月费/档位未变）；2026-10-21 复核一致；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方定价页 Pro 档位已改为 Pro 100 / Pro 200 / Pro 500 三档（价格数字为 JS 渲染，本次抓取未读到，按档位名与既有 $100/$200 记录对齐改名），倍率沿用 SemiAnalysis 实测；Pro 500 档无可用额度依据，暂不纳入。；2026-12-21 复核：Pro 三档 AED 385/800/1920 含税价折算对应 $100/$200/$500，$200 档倍率沿用 SemiAnalysis 实测；Pro 500 无额度依据仍不纳入",
       "note": "用满额度上限：$200/月 ≈ $14,000 API 等价（70x）；官方档位名 Pro 200；排除 API 端专用 nano/codex 模型",
       "url": "https://chatgpt.com/pricing",
       "exclude_match": [
@@ -363,7 +363,7 @@
       "monthly": 100,
       "implied_value": 3500,
       "discount": 0.0286,
-      "source": "SemiAnalysis 2026-06 实测；chatgpt.com/pricing 2026-10-15 浏览器复核（Pro 起价 $100 对应 5× 配额档）；2026-10-21 复核一致；2026-11-12 复核：官方定价页 Pro 档位已改为 Pro 100 / Pro 200 / Pro 500 三档，$100 档对应 Pro 100（价格数字为 JS 渲染，本次抓取未读到，按档位名对齐改名），倍率沿用 SemiAnalysis 实测。",
+      "source": "SemiAnalysis 2026-06 实测；chatgpt.com/pricing 2026-10-15 浏览器复核（Pro 起价 $100 对应 5× 配额档）；2026-10-21 复核一致；2026-11-12 复核：官方定价页 Pro 档位已改为 Pro 100 / Pro 200 / Pro 500 三档，$100 档对应 Pro 100（价格数字为 JS 渲染，本次抓取未读到，按档位名对齐改名），倍率沿用 SemiAnalysis 实测。；2026-12-21 复核：Pro 三档 AED 385/800/1920 含税价折算对应 $100/$200/$500，$100 档倍率沿用 SemiAnalysis 实测；Pro 500 无额度依据仍不纳入",
       "note": "用满额度上限：$100/月 ≈ $3,500 API 等价（35x）；官方档位名 Pro 100；排除 API 端专用 nano/codex 模型",
       "url": "https://chatgpt.com/pricing",
       "exclude_match": [
@@ -379,7 +379,7 @@
       "monthly": 20,
       "implied_value": 700,
       "discount": 0.0286,
-      "source": "SemiAnalysis 2026-06 实测；2026-08 复核：官方该月度口径仍被多方引用，无更新版数据；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "SemiAnalysis 2026-06 实测；2026-08 复核：官方该月度口径仍被多方引用，无更新版数据；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核：官方定价页（AED 区域含税价折算）Plus 仍 $20/月；同期新增 Go 档（AED 30≈$8）且 Pro 为 100/200/500 三档，Go/Pro 500 均无实测或可换算额度口径，不纳入；模型列表更新至 GPT-6.3 Astra 等，nano/codex 排除不变",
       "note": "用满额度上限：$20/月 ≈ $700 API 等价（35x）；排除 API 端专用 nano/codex 模型",
       "url": "https://chatgpt.com/pricing",
       "exclude_match": [
@@ -393,15 +393,17 @@
         "Anthropic"
       ],
       "monthly": 200,
-      "implied_value": 6600,
-      "discount": 0.0303,
-      "source": "SemiAnalysis 2026-06 实测（处于 Anthropic 2026-05-06 提额公告后的新基线）；2026-10-15 起叠加周限额机制，50% 临时提额结束、改永久 +25% 基线（周限额约 -17%）；2026-11-12 复核：按该公告比例把 implied_value 由 $8,000 重算为 $6,600（等比推算，非新实测）；官方定价页档位已由 Max 20x 更名为 Ultra（$200/月，10× Pro 用量，含 $200/月 API credits，倍率口径仍以 API 等价实测为准）。",
-      "note": "用满额度上限：$200/月 ≈ $6,600 API 等价（33x，按 2026-10 提额政策后基线重算）；官方现称 Ultra = 10× Pro 用量 + $200/月 API credits；高配额仅针对 Opus/Sonnet 旗舰，排除 API 专用轻量 Haiku 与试验 Fable",
+      "implied_value": 3300,
+      "discount": 0.0606,
+      "source": "SemiAnalysis 2026-06 实测（处于 Anthropic 2026-05-06 提额公告后的新基线）；2026-10-15 起叠加周限额机制，50% 临时提额结束、改永久 +25% 基线（周限额约 -17%）；2026-11-12 复核：按该公告比例把 implied_value 由 $8,000 重算为 $6,600（等比推算，非新实测）；官方定价页档位已由 Max 20x 更名为 Ultra（$200/月，10× Pro 用量，含 $200/月 API credits，倍率口径仍以 API 等价实测为准）。；2026-12-21 复核：官方页 Ultra = 10× Pro 周额度（无 5 小时限额）+ $200/月 API credits；按 Pro $330 × 10 等比重算 implied_value 为 $3,300（原 $6,600 系沿用更名前 20× 口径，本次纠正；等比推算，非新实测）；Fable 纳入订阅（≤周额度 50%，scale 2.0），Haiku 仍排除",
+      "note": "用满额度上限：$200/月 ≈ $3,300 API 等价（16.5x，按 2026-10 提额政策后基线 × 官方 10× Pro 周额度重算）+ $200/月 API credits（不计入倍率）；高配额针对 Opus/Sonnet 旗舰，Fable 含在订阅内但最多占周额度 50%（有效折扣 ×2），排除 API 专用轻量 Haiku",
       "url": "https://claude.com/pricing",
       "exclude_match": [
-        "claude-haiku*",
-        "claude-fable*"
-      ]
+        "claude-haiku*"
+      ],
+      "model_cost_scale": {
+        "claude-fable*": 2.0
+      }
     },
     {
       "name": "Claude Max",
@@ -411,13 +413,15 @@
       "monthly": 100,
       "implied_value": 1660,
       "discount": 0.0602,
-      "source": "SemiAnalysis 2026-06 实测（处于 Anthropic 2026-05-06 提额公告后的新基线）；2026-10-15 起叠加周限额机制；2026-11-12 复核：按 2026-10 提额政策比例把 implied_value 由 $2,000 重算为 $1,660（等比推算，非新实测）；官方定价页档位名称为 Max（$100/月，5× Pro 用量），原 Max 5x 更名。",
-      "note": "用满额度上限：$100/月 ≈ $1,660 API 等价（17x）；官方现称 Max = 5× Pro 用量；高配额仅针对 Opus/Sonnet 旗舰，排除 API 专用轻量 Haiku 与试验 Fable",
+      "source": "SemiAnalysis 2026-06 实测（处于 Anthropic 2026-05-06 提额公告后的新基线）；2026-10-15 起叠加周限额机制；2026-11-12 复核：按 2026-10 提额政策比例把 implied_value 由 $2,000 重算为 $1,660（等比推算，非新实测）；官方定价页档位名称为 Max（$100/月，5× Pro 用量），原 Max 5x 更名。；2026-12-21 复核：官方页 Max $100/月、5× Pro 周额度、含 $100/月 API credits 一致；Fable 改为订阅内含（最多占周额度 50%），移出 exclude_match 并以 model_cost_scale 2.0 修正 Fable 有效折扣；Haiku 仍排除",
+      "note": "用满额度上限：$100/月 ≈ $1,660 API 等价（17x）；官方现称 Max = 5× Pro 周额度 + $100/月 API credits（credits 不计入倍率）；高配额针对 Opus/Sonnet 旗舰，Fable 含在订阅内但最多占周额度 50%（有效折扣 ×2），排除 API 专用轻量 Haiku",
       "url": "https://claude.com/pricing",
       "exclude_match": [
-        "claude-haiku*",
-        "claude-fable*"
-      ]
+        "claude-haiku*"
+      ],
+      "model_cost_scale": {
+        "claude-fable*": 2.0
+      }
     },
     {
       "name": "Claude Pro",
@@ -427,7 +431,7 @@
       "monthly": 20,
       "implied_value": 330,
       "discount": 0.0606,
-      "source": "SemiAnalysis 2026-06 实测（处于 Anthropic 2026-05-06 提额公告后的新基线）；2026-10-15 起叠加周限额机制；2026-11-12 复核：按 2026-10 提额政策比例把 implied_value 由 $400 重算为 $330（等比推算，非新实测）；官方定价页 Pro 仍为 $20/月、1× 基准用量。",
+      "source": "SemiAnalysis 2026-06 实测（处于 Anthropic 2026-05-06 提额公告后的新基线）；2026-10-15 起叠加周限额机制；2026-11-12 复核：按 2026-10 提额政策比例把 implied_value 由 $400 重算为 $330（等比推算，非新实测）；官方定价页 Pro 仍为 $20/月、1× 基准用量。；2026-12-21 复核：官方页 Pro $20/月（年付折合 $17/月）一致；Fable 在 Pro 需额外 usage credits 付费、不属订阅额度，继续排除；Max/Ultra 自带的 $100/$200 API credits 按既有口径不计入倍率",
       "note": "用满额度上限：$20/月 ≈ $330 API 等价（17x）；高配额仅针对 Opus/Sonnet 旗舰，排除 API 专用轻量 Haiku 与试验 Fable",
       "url": "https://claude.com/pricing",
       "exclude_match": [
@@ -475,60 +479,31 @@
       "tokens": "6亿+"
     },
     {
-      "name": "Kimi 会员 Allegretto",
-      "creator_match": [
-        "Kimi",
-        "Moonshot AI"
-      ],
-      "monthly": 27.6,
-      "implied_value": 125,
-      "discount": 0.22,
-      "source": "社区实测（zhiqiang.org 2026-07）；2026-10-15 复核：社区实测数值仍为当前可引用口径；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥199/月（年付折合 ¥159/月，各档年付均约 8 折）；共享 token 池，不抵扣 API，四档均含 Kimi Code（额度约为 Andante 档 1×/4×/20×/60× 中的 20×）；新会员体系即将上线（Kimi 与 Kimi Code 权益拆分，订阅中用户不受影响，新购入口已转为预约）；官方已公示新会员体系（¥49/¥99/¥199/¥699 四档 + Kimi Code 1×/4×/20×/60× 额度），正式上线后需按新口径重算",
-      "url": "https://www.kimi.com/membership/pricing"
-    },
-    {
-      "name": "SuperGrok Heavy",
-      "creator_match": [
-        "xAI",
-        "SpaceXAI"
-      ],
-      "monthly": 300,
-      "implied_value": 1600,
-      "discount": 0.1875,
-      "source": "agentplans.fyi 2026-06 估算；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "用满额度上限",
-      "url": "https://x.ai/pricing"
-    },
-    {
-      "name": "SuperGrok",
-      "creator_match": [
-        "xAI",
-        "SpaceXAI"
-      ],
-      "monthly": 30,
-      "implied_value": 160,
-      "discount": 0.1875,
-      "source": "agentplans.fyi 2026-06 估算；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "用满额度上限",
-      "url": "https://x.ai/pricing"
-    },
-    {
       "name": "GitHub Copilot Max",
       "monthly": 100,
       "credit_value": 200,
       "discount": 0.5,
-      "source": "GitHub 官方 2026-06；2026-10-15 复核一致（月费与额度无变化）；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "GitHub 官方 2026-06；2026-10-15 复核一致（月费与额度无变化）；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核：价格/credits 不变（Pro $10/$15、Pro+ $39/$70、Max $100/$200）；官方模型清单更新：新增 Opus 5.5/4.8、Fable 5/5.1/5.2、Gemini 4 Carbon/Hydrogen/Neon/Helium 与 3.8 Flash、Grok 4.5/4.6/4.7、Kimi K3.1 Pro；GPT-5.4/5.5、Gemini 3.1 Pro 已不在支持清单，移出白名单；Gemini 4 Argon 未列入 docs 支持表仍排除；退役旧版 Opus 4.8 仅年度订阅可用，按公开清单统一纳入",
       "note": "GitHub Copilot 官方编程额度；支持 Claude Sonnet、Gemini Flash/Pro、GPT 旗舰编程模型，排除非集成与开源模型（如 Argon、Gemma、Opus、Haiku）",
       "url": "https://github.com/features/copilot/plans",
       "model_match": [
         "claude-sonnet*",
-        "gemini-3.*-flash",
-        "gemini-3.1-pro",
-        "gpt-5.4*",
-        "gpt-5.5*",
+        "claude-opus-5.5",
+        "claude-opus-4.8",
+        "claude-fable-5",
+        "claude-fable-5.1",
+        "claude-fable-5.2",
+        "gemini-3.8-flash",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium",
         "gpt-5.6*",
-        "gpt-6*"
+        "gpt-6*",
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7",
+        "kimi-k3.1-pro"
       ],
       "exclude_match": [
         "*-nano",
@@ -542,17 +517,27 @@
       "monthly": 39,
       "credit_value": 70,
       "discount": 0.557,
-      "source": "GitHub 官方 2026-06；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "GitHub 官方 2026-06；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核：价格/credits 不变（Pro $10/$15、Pro+ $39/$70、Max $100/$200）；官方模型清单更新：新增 Opus 5.5/4.8、Fable 5/5.1/5.2、Gemini 4 Carbon/Hydrogen/Neon/Helium 与 3.8 Flash、Grok 4.5/4.6/4.7、Kimi K3.1 Pro；GPT-5.4/5.5、Gemini 3.1 Pro 已不在支持清单，移出白名单；Gemini 4 Argon 未列入 docs 支持表仍排除；退役旧版 Opus 4.8 仅年度订阅可用，按公开清单统一纳入",
       "note": "GitHub Copilot 官方编程额度；支持 Claude Sonnet、Gemini Flash/Pro、GPT 旗舰编程模型，排除非集成与开源模型（如 Argon、Gemma、Opus、Haiku）",
       "url": "https://github.com/features/copilot/plans",
       "model_match": [
         "claude-sonnet*",
-        "gemini-3.*-flash",
-        "gemini-3.1-pro",
-        "gpt-5.4*",
-        "gpt-5.5*",
+        "claude-opus-5.5",
+        "claude-opus-4.8",
+        "claude-fable-5",
+        "claude-fable-5.1",
+        "claude-fable-5.2",
+        "gemini-3.8-flash",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium",
         "gpt-5.6*",
-        "gpt-6*"
+        "gpt-6*",
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7",
+        "kimi-k3.1-pro"
       ],
       "exclude_match": [
         "*-nano",
@@ -566,17 +551,27 @@
       "monthly": 10,
       "credit_value": 15,
       "discount": 0.667,
-      "source": "GitHub 官方 2026-06；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "GitHub 官方 2026-06；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核：价格/credits 不变（Pro $10/$15、Pro+ $39/$70、Max $100/$200）；官方模型清单更新：新增 Opus 5.5/4.8、Fable 5/5.1/5.2、Gemini 4 Carbon/Hydrogen/Neon/Helium 与 3.8 Flash、Grok 4.5/4.6/4.7、Kimi K3.1 Pro；GPT-5.4/5.5、Gemini 3.1 Pro 已不在支持清单，移出白名单；Gemini 4 Argon 未列入 docs 支持表仍排除；退役旧版 Opus 4.8 仅年度订阅可用，按公开清单统一纳入",
       "note": "GitHub Copilot 官方编程额度；支持 Claude Sonnet、Gemini Flash/Pro、GPT 旗舰编程模型，排除非集成与开源模型（如 Argon、Gemma、Opus、Haiku）",
       "url": "https://github.com/features/copilot/plans",
       "model_match": [
         "claude-sonnet*",
-        "gemini-3.*-flash",
-        "gemini-3.1-pro",
-        "gpt-5.4*",
-        "gpt-5.5*",
+        "claude-opus-5.5",
+        "claude-opus-4.8",
+        "claude-fable-5",
+        "claude-fable-5.1",
+        "claude-fable-5.2",
+        "gemini-3.8-flash",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium",
         "gpt-5.6*",
-        "gpt-6*"
+        "gpt-6*",
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7",
+        "kimi-k3.1-pro"
       ],
       "exclude_match": [
         "*-nano",
@@ -591,14 +586,15 @@
         "Z.AI"
       ],
       "monthly": 16.4,
-      "implied_value": 368,
-      "discount": 0.045,
+      "implied_value": 618.8,
+      "discount": 0.0265,
       "model_cost_scale": {
-        "glm-5.3-flash": 3.0
+        "glm-5.3": 1.5,
+        "glm-5.3-flash": 4.4
       },
-      "source": "智谱官方 docs.bigmodel.cn/cn/coding-plan/overview「可用额度参考」2026-10-15：GLM-5.3 按 95% 缓存命中率档周 token 区间折算月度（×52/12）× 榜单 GLM-5.3 混合价折算；区间下限=全高峰（1×抵扣）、上限=全非高峰（0.5×抵扣）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页挂牌 ¥118/月（连续包月 8 折 ¥94.4），折算 USD 16.4 一致；周 10,000 积分口径未变。",
-      "note": "¥118/月（包季 8 折 / 包年 7 折），每周 10,000 积分 ≈ 0.48~0.97 亿 token；glm-5.3-flash 抵扣系数恰为标准版 1/3 而 API 价约 1/9，有效折扣按官方系数修正 ×3.0",
-      "tokens": "≈2.1~4.2亿/月",
+      "source": "智谱官方 docs.bigmodel.cn/cn/coding-plan/overview「可用额度参考」2026-10-15：GLM-5.3 按 95% 缓存命中率档周 token 区间折算月度（×52/12）× 榜单 GLM-5.3 混合价折算；区间下限=全高峰（1×抵扣）、上限=全非高峰（0.5×抵扣）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页挂牌 ¥118/月（连续包月 8 折 ¥94.4），折算 USD 16.4 一致；周 10,000 积分口径未变。；2026-12-21 复核：官方页挂牌 ¥118/¥538/¥1078（连续包月 8 折 ¥94.4/¥430.4/¥862.4）与周积分 10,000/60,000/140,000 一致；docs 积分抵扣系数更新（GLM-5.4 4.6/1.1/16、GLM-5.3 6.9/1.7/24、GLM-5.3-Flash ≈ 标准版 1/3，另 11-24~12-24 Flash 限时 5 折不计入常规口径）；按官方「可用额度参考」GLM-5.4 95% 命中档的周 token 区间上限 ×52/12 × 榜单 GLM-5.4 混合价等比重算 implied_value，基准由 GLM-5.3 切到 GLM-5.4（等比推算，非新实测）",
+      "note": "¥118/月（包季 8 折 / 包年 7 折），每周 10,000 积分 ≈ 0.72~1.46 亿 GLM-5.4 token；GLM-5.4 抵扣系数约为 GLM-5.3 的 2/3，基准切到 GLM-5.4；glm-5.3 ×1.5、glm-5.3-flash ×4.4 分模型修正（积分系数比 ÷ API 价差）",
+      "tokens": "≈3.1~6.3亿/月",
       "url": "https://bigmodel.cn/glm-coding"
     },
     {
@@ -607,14 +603,15 @@
         "Z.AI"
       ],
       "monthly": 74.7,
-      "implied_value": 2209,
-      "discount": 0.034,
+      "implied_value": 3687.0,
+      "discount": 0.0203,
       "model_cost_scale": {
-        "glm-5.3-flash": 3.0
+        "glm-5.3": 1.5,
+        "glm-5.3-flash": 4.4
       },
-      "source": "智谱官方 docs.bigmodel.cn/cn/coding-plan/overview「可用额度参考」2026-10-15：GLM-5.3 按 95% 缓存命中率档周 token 区间折算月度（×52/12）× 榜单 GLM-5.3 混合价折算；区间下限=全高峰（1×抵扣）、上限=全非高峰（0.5×抵扣）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页挂牌 ¥538/月（连续包月 ¥430.4），折算 USD 74.7 一致；6× Lite 额度口径未变。",
-      "note": "¥538/月，每周 60,000 积分 ≈ 2.90~5.80 亿 token",
-      "tokens": "≈12.6~25.1亿/月",
+      "source": "智谱官方 docs.bigmodel.cn/cn/coding-plan/overview「可用额度参考」2026-10-15：GLM-5.3 按 95% 缓存命中率档周 token 区间折算月度（×52/12）× 榜单 GLM-5.3 混合价折算；区间下限=全高峰（1×抵扣）、上限=全非高峰（0.5×抵扣）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页挂牌 ¥538/月（连续包月 ¥430.4），折算 USD 74.7 一致；6× Lite 额度口径未变。；2026-12-21 复核：官方页挂牌 ¥118/¥538/¥1078（连续包月 8 折 ¥94.4/¥430.4/¥862.4）与周积分 10,000/60,000/140,000 一致；docs 积分抵扣系数更新（GLM-5.4 4.6/1.1/16、GLM-5.3 6.9/1.7/24、GLM-5.3-Flash ≈ 标准版 1/3，另 11-24~12-24 Flash 限时 5 折不计入常规口径）；按官方「可用额度参考」GLM-5.4 95% 命中档的周 token 区间上限 ×52/12 × 榜单 GLM-5.4 混合价等比重算 implied_value，基准由 GLM-5.3 切到 GLM-5.4（等比推算，非新实测）",
+      "note": "¥538/月，每周 60,000 积分 ≈ 4.4~8.7 亿 GLM-5.4 token（6× Lite）",
+      "tokens": "≈19.1~37.7亿/月",
       "url": "https://bigmodel.cn/glm-coding"
     },
     {
@@ -623,14 +620,15 @@
         "Z.AI"
       ],
       "monthly": 149.7,
-      "implied_value": 5150,
-      "discount": 0.029,
+      "implied_value": 8595.0,
+      "discount": 0.0174,
       "model_cost_scale": {
-        "glm-5.3-flash": 3.0
+        "glm-5.3": 1.5,
+        "glm-5.3-flash": 4.4
       },
-      "source": "智谱官方 docs.bigmodel.cn/cn/coding-plan/overview「可用额度参考」2026-10-15：GLM-5.3 按 95% 缓存命中率档周 token 区间折算月度（×52/12）× 榜单 GLM-5.3 混合价折算；区间下限=全高峰（1×抵扣）、上限=全非高峰（0.5×抵扣）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页挂牌 ¥1078/月（连续包月 ¥862.4），折算 USD 149.7 一致；14× Lite 额度口径未变。",
-      "note": "¥1078/月，每周 140,000 积分 ≈ 6.76~13.52 亿 token",
-      "tokens": "≈29.3~58.6亿/月",
+      "source": "智谱官方 docs.bigmodel.cn/cn/coding-plan/overview「可用额度参考」2026-10-15：GLM-5.3 按 95% 缓存命中率档周 token 区间折算月度（×52/12）× 榜单 GLM-5.3 混合价折算；区间下限=全高峰（1×抵扣）、上限=全非高峰（0.5×抵扣）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页挂牌 ¥1078/月（连续包月 ¥862.4），折算 USD 149.7 一致；14× Lite 额度口径未变。；2026-12-21 复核：官方页挂牌 ¥118/¥538/¥1078（连续包月 8 折 ¥94.4/¥430.4/¥862.4）与周积分 10,000/60,000/140,000 一致；docs 积分抵扣系数更新（GLM-5.4 4.6/1.1/16、GLM-5.3 6.9/1.7/24、GLM-5.3-Flash ≈ 标准版 1/3，另 11-24~12-24 Flash 限时 5 折不计入常规口径）；按官方「可用额度参考」GLM-5.4 95% 命中档的周 token 区间上限 ×52/12 × 榜单 GLM-5.4 混合价等比重算 implied_value，基准由 GLM-5.3 切到 GLM-5.4（等比推算，非新实测）",
+      "note": "¥1078/月，每周 140,000 积分 ≈ 10.1~20.3 亿 GLM-5.4 token（14× Lite）",
+      "tokens": "≈43.9~87.9亿/月",
       "url": "https://bigmodel.cn/glm-coding"
     },
     {
@@ -639,11 +637,10 @@
         "Tencent"
       ],
       "monthly": 3.9,
-      "implied_value": 4.8,
-      "discount": 0.81,
-      "source": "腾讯云官方 cloud.tencent.com/act/pro/tokenplan 2026-10-15 实测（3500 万 token/月）× 榜单 hy3 混合价折算；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥28/月 3500 万 token（约 70 轮问答）；另有 Standard ¥78/1亿、Pro ¥238/3.2亿档；仅支持 Hy 系列模型",
-      "tokens": "3500万/月",
+      "discount": 1.0,
+      "source": "2026-12-21 复核：腾讯云 Token Plan 文档（更新 2026-12-15）确认 2026-08-31 起积分制（20 积分 = 1 元面值）；Hy Token Plan 四档 ¥28/¥78/¥238/¥468 对应 560/1,560/4,760/9,360 积分/月；可用模型改为 Hy4 flash、Hy4（Hy3 2026-12-30 下线）；积分按 Hy4 刊例价（120/360/6 积分每 M token）抵扣、常规即等面值，按积分制以 discount=1.0 仅展示（不再按已下线的 Hy3 混合价折算 implied_value）；限时 5 折活动（Hy4 60/180/3 积分）期间 API 等价约 2× 月费，不纳入常规口径",
+      "note": "¥28/月 3500 万 token（约 70 轮问答）；另有 Standard ¥78/1亿、Pro ¥238/3.2亿档；仅支持 Hy 系列模型（Hy4/Hy4 flash，Hy3 2026-12-30 下线）",
+      "tokens": "560 积分/月",
       "url": "https://cloud.tencent.com/act/pro/tokenplan",
       "model_match": [
         "hy*"
@@ -655,11 +652,10 @@
         "Tencent"
       ],
       "monthly": 65.0,
-      "implied_value": 88.4,
-      "discount": 0.735,
-      "source": "腾讯云官方 2026-10-15 实测（6.5 亿 token/月）× 榜单 hy3 混合价折算；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥468/月 6.5 亿 token；仅支持 Hy 系列模型",
-      "tokens": "6.5亿/月",
+      "discount": 1.0,
+      "source": "2026-12-21 复核：腾讯云 Token Plan 文档（更新 2026-12-15）确认 2026-08-31 起积分制（20 积分 = 1 元面值）；Hy Token Plan 四档 ¥28/¥78/¥238/¥468 对应 560/1,560/4,760/9,360 积分/月；可用模型改为 Hy4 flash、Hy4（Hy3 2026-12-30 下线）；积分按 Hy4 刊例价（120/360/6 积分每 M token）抵扣、常规即等面值，按积分制以 discount=1.0 仅展示（不再按已下线的 Hy3 混合价折算 implied_value）",
+      "note": "¥468/月 6.5 亿 token；仅支持 Hy 系列模型（Hy4/Hy4 flash，Hy3 2026-12-30 下线）",
+      "tokens": "9,360 积分/月",
       "url": "https://cloud.tencent.com/act/pro/tokenplan",
       "model_match": [
         "hy*"
@@ -673,8 +669,8 @@
       "monthly": 6.0,
       "implied_value": 6.4,
       "discount": 0.94,
-      "source": "小米官方 mimo.mi.com 2026-10-15 实测（Credits 制：pro 模型未命中输入 300/命中 2.5/输出 600 Credits per token，按榜单缓存假设折算，额度全部用于 pro 模型）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页个人版月度套餐 4.1B Credits/月、$6/¥39 一致；tokens 列改用官方 Credits 口径。",
-      "note": "官方 $6/¥39 月；4.1B Credits/月 ≈ 200 轮中等任务；夜间 0.8 倍消耗、首购 88 折；V2 已于 2026-06 底下线切 V2.5，套餐价格与 Credits 耗速沿用（另有 Standard $16 / Pro $50 档）",
+      "source": "小米官方 mimo.mi.com 2026-10-15 实测（Credits 制：pro 模型未命中输入 300/命中 2.5/输出 600 Credits per token，按榜单缓存假设折算，额度全部用于 pro 模型）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页个人版月度套餐 4.1B Credits/月、$6/¥39 一致；tokens 列改用官方 Credits 口径。；2026-12-21 复核一致：官方文档（更新 2026-11-19）个人版 $6/$16/$50/$100（¥39/¥99/¥329/¥659）与 Credits 41/110/380/820 亿/月一致；支持模型现为 mimo-v2.6-pro / mimo-v2.6-flash（Pro/Max 另支持 ultraspeed），Credits 耗速系数不变",
+      "note": "官方 $6/¥39 月；4.1B Credits/月 ≈ 200 轮中等任务；夜间 0.8 倍消耗、首购 88 折；现支持 mimo-v2.6-pro / v2.6-flash（Pro/Max 另支持 ultraspeed）",
       "tokens": "41亿 Credits/月",
       "url": "https://mimo.mi.com/docs/zh-CN/price/token-plan"
     },
@@ -686,52 +682,16 @@
       "monthly": 100.0,
       "implied_value": 127,
       "discount": 0.79,
-      "source": "小米官方 mimo.mi.com 2026-10-15 实测（Credits 制：pro 模型未命中输入 300/命中 2.5/输出 600 Credits per token，按榜单缓存假设折算，额度全部用于 pro 模型）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页 82B Credits/月、$100/¥659 一致；tokens 列改用官方 Credits 口径。",
-      "note": "官方 $100/¥659 月；82B Credits/月 ≈ 12800 轮中等任务；V2 下线后套餐切至 mimo-v2.5-pro，耗速参数沿用",
+      "source": "小米官方 mimo.mi.com 2026-10-15 实测（Credits 制：pro 模型未命中输入 300/命中 2.5/输出 600 Credits per token，按榜单缓存假设折算，额度全部用于 pro 模型）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页 82B Credits/月、$100/¥659 一致；tokens 列改用官方 Credits 口径。；2026-12-21 复核一致：官方文档（更新 2026-11-19）个人版 $6/$16/$50/$100（¥39/¥99/¥329/¥659）与 Credits 41/110/380/820 亿/月一致；支持模型现为 mimo-v2.6-pro / mimo-v2.6-flash（Pro/Max 另支持 ultraspeed），Credits 耗速系数不变",
+      "note": "官方 $100/¥659 月；82B Credits/月 ≈ 12800 轮中等任务；现支持 mimo-v2.6-pro（另有 v2.6-flash）",
       "tokens": "820亿 Credits/月",
       "url": "https://mimo.mi.com/docs/zh-CN/price/token-plan"
-    },
-    {
-      "name": "Qwen Token Plan Lite",
-      "creator_match": [
-        "Alibaba"
-      ],
-      "monthly": 5.4,
-      "discount": 1.0,
-      "source": "千问 AI 平台官方 2026-08（2,500 Credits/7 天，原价 ¥60）；2026-10-15 复核：价格与 Credits 口径无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥39/月 2,500 Credits/7 天；官方未公布 Credits→token 系数（社区实测口径分歧大：通用模型约 125 万~1,000 万 token/周），夜间五折、池内含 deepseek-v4/glm-5.2",
-      "tokens": "2,500 Credits/7天",
-      "url": "https://platform.qianwenai.com/pricing/token-plan"
-    },
-    {
-      "name": "Qwen Token Plan Standard",
-      "creator_match": [
-        "Alibaba"
-      ],
-      "monthly": 19.3,
-      "discount": 1.0,
-      "source": "千问 AI 平台官方 2026-08（10,000 Credits/7 天，原价 ¥180）；2026-10-15 复核：价格与 Credits 口径无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥139/月 10,000 Credits/7 天（4× Lite）；同样无法可靠折算，按通用模型口径约 500 万~4,000 万 token/周",
-      "tokens": "10,000 Credits/7天",
-      "url": "https://platform.qianwenai.com/pricing/token-plan"
-    },
-    {
-      "name": "Qwen Token Plan Pro",
-      "creator_match": [
-        "Alibaba"
-      ],
-      "monthly": 69.3,
-      "discount": 1.0,
-      "source": "千问 AI 平台官方订阅页 2026-10-15 浏览器复核（40,000 Credits/7 天，原价 ¥600）；2026-10-15 复核：价格与 Credits 口径无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥499/月 40,000 Credits/7 天（16× Lite）；可同时支持 6~8 个 Agent 并发；同样无法可靠折算",
-      "tokens": "40,000 Credits/7天",
-      "url": "https://platform.qianwenai.com/pricing/token-plan"
     },
     {
       "name": "WorkBuddy 高级版",
       "monthly": 27.6,
       "discount": 1.0,
-      "source": "WorkBuddy 官方定价页 2026-08（¥199/月，限时实得 9,000 积分）× 社区实测 1 积分≈4,100 token 折算；2026-10-15 复核：价格与积分无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "WorkBuddy 官方定价页 2026-08（¥199/月，限时实得 9,000 积分）× 社区实测 1 积分≈4,100 token 折算；2026-10-15 复核：价格与积分无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核一致：官方定价页月付 ¥99/¥199/¥999（连续包月 7 折 ¥70/¥140/¥700）与实得积分 4,000/9,000/50,000 一致（基础 2,000/4,000/20,000 + 限时加赠 2,000/5,000/30,000）",
       "note": "腾讯 Buddy AI 订阅（连续包月 7 折 ¥140）；应用内聚合 GLM/MiniMax/Kimi 等多模型，积分制非 token 池，token 量为社区实测系数估算；应用内聚合 GLM/MiniMax/Kimi/DeepSeek/Hy 等多模型",
       "tokens": "≈3700万/月",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Pricing",
@@ -747,7 +707,7 @@
       "name": "WorkBuddy 标准版",
       "monthly": 13.8,
       "discount": 1.0,
-      "source": "WorkBuddy 官方定价页 2026-08（¥99/月，限时实得 4,000 积分）× 社区实测 1 积分≈4,100 token 折算；2026-10-15 复核：价格与积分无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "WorkBuddy 官方定价页 2026-08（¥99/月，限时实得 4,000 积分）× 社区实测 1 积分≈4,100 token 折算；2026-10-15 复核：价格与积分无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核一致：官方定价页月付 ¥99/¥199/¥999（连续包月 7 折 ¥70/¥140/¥700）与实得积分 4,000/9,000/50,000 一致（基础 2,000/4,000/20,000 + 限时加赠 2,000/5,000/30,000）",
       "note": "连续包月 7 折 ¥70；积分制，token 量为估算；应用内聚合 GLM/MiniMax/Kimi/DeepSeek/Hy 等多模型",
       "tokens": "≈1600万/月",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Pricing",
@@ -763,7 +723,7 @@
       "name": "WorkBuddy 旗舰版",
       "monthly": 138.8,
       "discount": 1.0,
-      "source": "WorkBuddy 官方定价页 2026-08（¥999/月，限时实得 50,000 积分）× 社区实测 1 积分≈4,100 token 折算；2026-10-15 复核：价格与积分无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "WorkBuddy 官方定价页 2026-08（¥999/月，限时实得 50,000 积分）× 社区实测 1 积分≈4,100 token 折算；2026-10-15 复核：价格与积分无变化；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核一致：官方定价页月付 ¥99/¥199/¥999（连续包月 7 折 ¥70/¥140/¥700）与实得积分 4,000/9,000/50,000 一致（基础 2,000/4,000/20,000 + 限时加赠 2,000/5,000/30,000）",
       "note": "连续包月 7 折 ¥700；积分制，token 量为估算；应用内聚合 GLM/MiniMax/Kimi/DeepSeek/Hy 等多模型",
       "tokens": "≈2亿/月",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Pricing",
@@ -781,11 +741,10 @@
         "Tencent"
       ],
       "monthly": 10.83,
-      "implied_value": 13.7,
-      "discount": 0.79,
-      "source": "腾讯云官方 cloud.tencent.com/document/product/1823/133811 2026-10-15：Hy Token Plan 仅含 Hy3，Lite/Standard/Pro/Max 同档系数统一；1 亿 token/月 × 榜单 hy3 混合价折算；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥78/月 1 亿 token；仅支持 Hy3/Hy4 系列，不与通用 Token Plan 的 DeepSeek/GLM/Kimi/MiniMax 模型混用；2026-08-31 起按积分计量，价格档位不变；仅支持 Hy 系列模型",
-      "tokens": "1亿/月",
+      "discount": 1.0,
+      "source": "2026-12-21 复核：腾讯云 Token Plan 文档（更新 2026-12-15）确认 2026-08-31 起积分制（20 积分 = 1 元面值）；Hy Token Plan 四档 ¥28/¥78/¥238/¥468 对应 560/1,560/4,760/9,360 积分/月；可用模型改为 Hy4 flash、Hy4（Hy3 2026-12-30 下线）；积分按 Hy4 刊例价（120/360/6 积分每 M token）抵扣、常规即等面值，按积分制以 discount=1.0 仅展示（不再按已下线的 Hy3 混合价折算 implied_value）",
+      "note": "¥78/月 1 亿 token；仅支持 Hy 系列，不与通用 Token Plan 的 DeepSeek/GLM/Kimi/MiniMax 模型混用；2026-08-31 起按积分计量，价格档位不变；仅支持 Hy 系列模型（Hy4/Hy4 flash，Hy3 2026-12-30 下线）",
+      "tokens": "1,560 积分/月",
       "url": "https://cloud.tencent.com/act/pro/tokenplan",
       "model_match": [
         "hy*"
@@ -797,11 +756,10 @@
         "Tencent"
       ],
       "monthly": 33.06,
-      "implied_value": 43.7,
-      "discount": 0.76,
-      "source": "腾讯云官方 cloud.tencent.com/act/pro/tokenplan 2026-10-15 实测（3.2 亿 token/月）× 榜单 hy3 混合价折算（系数同 Lite/Max）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥238/月 3.2 亿 token；仅支持 Hy 系列模型",
-      "tokens": "3.2亿/月",
+      "discount": 1.0,
+      "source": "2026-12-21 复核：腾讯云 Token Plan 文档（更新 2026-12-15）确认 2026-08-31 起积分制（20 积分 = 1 元面值）；Hy Token Plan 四档 ¥28/¥78/¥238/¥468 对应 560/1,560/4,760/9,360 积分/月；可用模型改为 Hy4 flash、Hy4（Hy3 2026-12-30 下线）；积分按 Hy4 刊例价（120/360/6 积分每 M token）抵扣、常规即等面值，按积分制以 discount=1.0 仅展示（不再按已下线的 Hy3 混合价折算 implied_value）",
+      "note": "¥238/月 3.2 亿 token；仅支持 Hy 系列模型（Hy4/Hy4 flash，Hy3 2026-12-30 下线）",
+      "tokens": "4,760 积分/月",
       "url": "https://cloud.tencent.com/act/pro/tokenplan",
       "model_match": [
         "hy*"
@@ -813,57 +771,54 @@
       "credit_value": 60,
       "discount": 0.167,
       "model_cost_scale": {
-        "deepseek-v4-flash-vision*": 4.0,
-        "deepseek-v4-flash-vision-exp": 4.0,
-        "deepseek-v4-flash-vision": 4.0,
-        "kimi-k3*": 4.0,
+        "deepseek-v4.1-flash": 0.6,
+        "deepseek-v4-pro": 4.0,
         "kimi-k3": 4.0,
-        "glm-5.3*": 4.0,
+        "kimi-k3.1-pro": 1.0,
+        "glm-5.3": 0.3,
+        "glm-5.3-flash": 1.0,
+        "glm-5.4": 4.0,
         "qwen3.8-max": 4.0,
-        "qwen3.8-flash*": 2.0,
-        "qwen3.7-max": 2.0,
-        "mimo-v2*": 4.0,
-        "mimo-v2.5-pro": 4.0,
-        "*-pro": 4.0,
-        "*-flash*": 2.0,
-        "*-flash": 2.0,
-        "muse-spark*": 1.0
+        "qwen4-max": 4.0,
+        "minimax-m3": 1.0,
+        "minimax-m3.1-flash": 3.0,
+        "minimax-m4": 4.0,
+        "mimo-v2.6-pro": 4.0,
+        "muse-ember-1.1": 1.0,
+        "step-5*": 1.0,
+        "claude-haiku-5.5": 4.0,
+        "gemini-4-argon": 4.0,
+        "grok-4.7": 4.0,
+        "gpt-5.6-luna": 4.0,
+        "gpt-6-luna": 4.0
       },
-      "source": "OpenCode 官方 docs 2026-10-15 模型价格表：月使用额度分档（$60/$30/$15）；2026-10-15 复核：$60/$30/$15 三档与 model_cost_scale 与官方 docs 一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "$10/月，可用于任意编程 Agent；$60 档按 6× 基准，$30 档 deepseek-v4-flash 为 3×（相对基准 ×2），$15 档 kimi-k3/qwen3.8-max/mimo-v2.5-pro/deepseek-v4-pro 为 1.5×（相对基准 ×4）；仅收录当前榜单模型",
-      "tokens": "$60/月（$60 档模型）",
+      "source": "OpenCode 官方 docs 2026-10-15 模型价格表：月使用额度分档（$60/$30/$15）；2026-10-15 复核：$60/$30/$15 三档与 model_cost_scale 与官方 docs 一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-12-21 复核：官方模型清单 API（/inference/go/v1/models）重查，模型与月限额已大改——$200 档 glm-5.3；$100 档 deepseek-v4.1-flash、hy4-flash；$60 档 glm-5.3-flash、kimi-k3.1-pro、minimax-m3、muse-ember-1.1、step-5 等；$30 档 qwen3.8-flash；$20 档 minimax-m3.1-flash 等；$15 档 glm-5.4、minimax-m4、qwen4-max、kimi-k3、mimo-v2.6-pro、deepseek-v4-pro 及新增闭源 claude-haiku-5.5、gemini-4-argon、grok-4.7、gpt-5.6-luna、gpt-6-luna；白名单与 model_cost_scale 按清单全量重建；官方新增 Go Plus $40/月（额度更高但无绝对值，不纳入）",
+      "note": "$10/月，可用于任意编程 Agent；官方按模型设月用量上限（$200/$100/$60/$30/$20/$15 六档），以 $60 档为基准 6×：scale = 60 ÷ 月限额（$200→0.3、$100→0.6、$30→2、$20→3、$15→4）；仅收录当前榜单模型（20 个）；新增 Go Plus $40/月 未公布绝对额度，不纳入",
+      "tokens": "月限额 $15~$200（按模型分档）",
       "url": "https://opencode.ai/go",
       "model_match": [
-        "deepseek-v4*",
-        "kimi-k*",
-        "glm-5*",
-        "muse-spark-1.[23]*",
-        "qwen3.*-max",
-        "qwen3.*-plus",
-        "minimax-m*",
-        "mimo-v2*",
-        "hy3",
-        "deepseek-v4.1*",
-        "qwen3.8*"
+        "deepseek-v4.1-flash",
+        "deepseek-v4-pro",
+        "kimi-k3",
+        "kimi-k3.1-pro",
+        "glm-5.3",
+        "glm-5.3-flash",
+        "glm-5.4",
+        "qwen3.8-max",
+        "qwen4-max",
+        "minimax-m3",
+        "minimax-m3.1-flash",
+        "minimax-m4",
+        "mimo-v2.6-pro",
+        "muse-ember-1.1",
+        "step-5*",
+        "claude-haiku-5.5",
+        "gemini-4-argon",
+        "grok-4.7",
+        "gpt-5.6-luna",
+        "gpt-6-luna"
       ],
-      "exclude_match": [
-        "*-27b*",
-        "*-7b*",
-        "muse-spark-1.1"
-      ]
-    },
-    {
-      "name": "Kimi Andante",
-      "creator_match": [
-        "Moonshot AI"
-      ],
-      "monthly": 6.8,
-      "implied_value": 16.8,
-      "discount": 0.405,
-      "source": "Kimi 官网会员页 2026-10-15 浏览器复核（¥49/月，含 Kimi Code 调用）；价值取 awesome-coding-plan K2.5 时点实测 ¥121；官方限额 2026-02 起按 uncached 计量（缓存命中部分不扣量）：每 5 小时 1M + 每周 4M uncached input/output；2026-10-15 复核：官方限额口径不变，但编程模型已切 K2.7 Code（K2.5 折算基准过期，implied_value 待按新价重算）；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "入门档；另有 Moderato ¥99 / Allegretto ¥199 / Allegro ¥699 档；以月付价计（年付折合约 8 折）；各档 Kimi Code 额度约为 Andante 的 1×/4×/20×/60×",
-      "tokens": "周4M uncached in/out",
-      "url": "https://www.kimi.com/membership/pricing"
+      "exclude_match": []
     },
     {
       "name": "Factory Droid Pro",
@@ -912,60 +867,6 @@
       ]
     },
     {
-      "name": "Cursor Pro",
-      "monthly": 20.0,
-      "credit_value": 20,
-      "discount": 1.0,
-      "source": "awesome-coding-plan 2026-08（$20/月含 $20 API 用量 + 无限 Auto 模型）；2026-10-15 复核一致；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "额度等价月费，倍率 1×；Ultra $200 档另有；支持 Claude Sonnet/Opus、GPT 旗舰、Gemini Pro/Flash 与 Grok 系列，排除 Gemma/Argon 等未支持模型",
-      "tokens": "$20 API 用量",
-      "url": "https://cursor.com/pricing",
-      "model_match": [
-        "claude-sonnet*",
-        "claude-opus*",
-        "gpt-5.4*",
-        "gpt-5.5*",
-        "gpt-5.6*",
-        "gpt-6*",
-        "gemini-3.1-pro",
-        "gemini-3.*-flash",
-        "grok-4.*"
-      ],
-      "exclude_match": [
-        "*-nano",
-        "*-mini",
-        "*-lite",
-        "*-codex",
-        "claude-haiku*"
-      ]
-    },
-    {
-      "name": "Kimi Moderato",
-      "creator_match": [
-        "Moonshot AI"
-      ],
-      "monthly": 13.75,
-      "implied_value": 67.2,
-      "discount": 0.2046,
-      "tokens": "周16M uncached in/out",
-      "source": "kimi.com/membership/pricing 2026-10-15 官方常规标价（¥99/月），不用限时活动价；Andante 4× 额度，各档年付约 8 折；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥99/月（中档会员）；含 Kimi Code 4× 额度，共享 token 池",
-      "url": "https://www.kimi.com/membership/pricing"
-    },
-    {
-      "name": "Kimi Allegro",
-      "creator_match": [
-        "Moonshot AI"
-      ],
-      "monthly": 97.08,
-      "implied_value": 1008.0,
-      "discount": 0.0963,
-      "tokens": "周240M uncached in/out",
-      "source": "kimi.com/membership/pricing 2026-10-15 官方常规标价（¥699/月），不用限时活动价；Andante 60× 额度；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "¥699/月（顶配旗舰）；含 Kimi Code 60× 额度、Agent Swarm 高并发集群支持",
-      "url": "https://www.kimi.com/membership/pricing"
-    },
-    {
       "name": "MiMo Token Plan Standard",
       "creator_match": [
         "Xiaomi"
@@ -974,7 +875,7 @@
       "implied_value": 17.5,
       "discount": 0.9143,
       "tokens": "110亿 Credits/月",
-      "source": "mimo.mi.com/docs/zh-CN/price/token-plan 2026-10-15 官方常规月费 6/¥99，不用限时优惠；11B Credits/月；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页 11B Credits/月、$16/¥99 一致；tokens 列改用官方 Credits 口径。",
+      "source": "mimo.mi.com/docs/zh-CN/price/token-plan 2026-10-15 官方常规月费 6/¥99，不用限时优惠；11B Credits/月；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页 11B Credits/月、$16/¥99 一致；tokens 列改用官方 Credits 口径。；2026-12-21 复核一致：官方文档（更新 2026-11-19）个人版 $6/$16/$50/$100（¥39/¥99/¥329/¥659）与 Credits 41/110/380/820 亿/月一致；支持模型现为 mimo-v2.6-pro / mimo-v2.6-flash（Pro/Max 另支持 ultraspeed），Credits 耗速系数不变",
       "note": "官方 6/¥99 月；11B Credits/月 ≈ 1600 轮中等任务",
       "url": "https://mimo.mi.com/docs/zh-CN/price/token-plan"
     },
@@ -987,65 +888,9 @@
       "implied_value": 60.5,
       "discount": 0.8264,
       "tokens": "380亿 Credits/月",
-      "source": "mimo.mi.com/docs/zh-CN/price/token-plan 2026-10-15 官方常规月费 0/¥329，不用限时优惠；38B Credits/月；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页 38B Credits/月、$50/¥329 一致；tokens 列改用官方 Credits 口径。",
+      "source": "mimo.mi.com/docs/zh-CN/price/token-plan 2026-10-15 官方常规月费 0/¥329，不用限时优惠；38B Credits/月；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕；2026-11-12 复核：官方页 38B Credits/月、$50/¥329 一致；tokens 列改用官方 Credits 口径。；2026-12-21 复核一致：官方文档（更新 2026-11-19）个人版 $6/$16/$50/$100（¥39/¥99/¥329/¥659）与 Credits 41/110/380/820 亿/月一致；支持模型现为 mimo-v2.6-pro / mimo-v2.6-flash（Pro/Max 另支持 ultraspeed），Credits 耗速系数不变",
       "note": "官方 0/¥329 月；38B Credits/月 ≈ 5600 轮中等任务",
       "url": "https://mimo.mi.com/docs/zh-CN/price/token-plan"
-    },
-    {
-      "name": "Cursor Pro+",
-      "monthly": 60.0,
-      "credit_value": 70.0,
-      "discount": 0.8571,
-      "tokens": "$70 API 用量",
-      "source": "cursor.com/pricing 2026-10-15 官方长期标准定价 0/月，含 0 第三方模型 API 用量；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "进阶档；额度折合 API 单价 ×0.857（约 1.2x 倍率）；支持 Claude Sonnet/Opus、GPT 旗舰、Gemini Pro/Flash 与 Grok 系列，排除 Gemma/Argon 等未支持模型",
-      "url": "https://cursor.com/pricing",
-      "model_match": [
-        "claude-sonnet*",
-        "claude-opus*",
-        "gpt-5.4*",
-        "gpt-5.5*",
-        "gpt-5.6*",
-        "gpt-6*",
-        "gemini-3.1-pro",
-        "gemini-3.*-flash",
-        "grok-4.*"
-      ],
-      "exclude_match": [
-        "*-nano",
-        "*-mini",
-        "*-lite",
-        "*-codex",
-        "claude-haiku*"
-      ]
-    },
-    {
-      "name": "Cursor Ultra",
-      "monthly": 200.0,
-      "credit_value": 400.0,
-      "discount": 0.5,
-      "tokens": "$400 API 用量",
-      "source": "cursor.com/pricing 2026-10-15 官方长期标准定价 00/月，含 00 第三方模型 API 用量；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
-      "note": "个人顶级档；额度折合 API 单价 ×0.50（2x 倍率），无限 Tab 预测与高优先级并发；支持 Claude Sonnet/Opus、GPT 旗舰、Gemini Pro/Flash 与 Grok 系列，排除 Gemma/Argon 等未支持模型",
-      "url": "https://cursor.com/pricing",
-      "model_match": [
-        "claude-sonnet*",
-        "claude-opus*",
-        "gpt-5.4*",
-        "gpt-5.5*",
-        "gpt-5.6*",
-        "gpt-6*",
-        "gemini-3.1-pro",
-        "gemini-3.*-flash",
-        "grok-4.*"
-      ],
-      "exclude_match": [
-        "*-nano",
-        "*-mini",
-        "*-lite",
-        "*-codex",
-        "claude-haiku*"
-      ]
     },
     {
       "name": "Windsurf Pro",
@@ -1098,7 +943,7 @@
       ],
       "exclude_match": [],
       "tokens": "每月最高 18,000 次请求",
-      "source": "volcengine.com 2026-10-15 官方常规标价 ¥40/月（按固定 7.2 折合 .56，不计限时活动首购）；每月最高 18,000 次请求，折合 API 成本约 1 折；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "volcengine.com 2026-10-15 官方常规标价 ¥40/月（按固定 7.2 折合 .56，不计限时活动首购）；每月最高 18,000 次请求，折合 API 成本约 1 折；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核：官方 Coding Plan 套餐页模型清单更新（GLM-5.4/5.3/5.3-Flash、Kimi K3.1 Pro/K2.8 Preview、DeepSeek V4.1 Flash 1214/1017/economy、DeepSeek V4 Pro/V4 Flash、Doubao Seed Evolving 等，现有 model_match 已覆盖）；页面价格动态加载未取到，18,000/90,000 次请求额度沿用 2026-10-15 记录，待官方价格页可读时复核",
       "note": "字节火山方舟 AI 编码订阅常规标价 ¥40/月；聚合 Doubao/GLM/Kimi/DeepSeek 多模型，多工具共享 API Key",
       "url": "https://www.volcengine.com"
     },
@@ -1115,7 +960,7 @@
       ],
       "exclude_match": [],
       "tokens": "每月最高 90,000 次请求",
-      "source": "volcengine.com 2026-10-15 官方常规标价 ¥200/月（折合 7.78，不计限时促销）；每月最高 90,000 次请求，Lite 的 5 倍额度；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。",
+      "source": "volcengine.com 2026-10-15 官方常规标价 ¥200/月（折合 7.78，不计限时促销）；每月最高 90,000 次请求，Lite 的 5 倍额度；2026-10-21 复核一致（核验月费/额度与模型映射最新状态）；2026-11-02 巡检一致，模型映射与倍率核验完毕。；2026-12-21 复核：官方 Coding Plan 套餐页模型清单更新（GLM-5.4/5.3/5.3-Flash、Kimi K3.1 Pro/K2.8 Preview、DeepSeek V4.1 Flash 1214/1017/economy、DeepSeek V4 Pro/V4 Flash、Doubao Seed Evolving 等，现有 model_match 已覆盖）；页面价格动态加载未取到，18,000/90,000 次请求额度沿用 2026-10-15 记录，待官方价格页可读时复核",
       "note": "字节火山方舟 AI 编码订阅常规标价 ¥200/月；5 倍 Lite 额度，多租户隔离高并发保障",
       "url": "https://www.volcengine.com"
     },
@@ -1243,7 +1088,7 @@
       "monthly": 14.99,
       "credit_value": 25.5,
       "discount": 0.5878,
-      "source": "mistral.ai/pricing 2026-11-12 核验：Pro 档 $14.99/月，官方明列含 $25.5/月 API credits（可直接抵扣 API 用量）；另有学生价 $5.99（需认证，不计入常规口径）。Team $24.99/席/月未公布 API 额度，不纳入。",
+      "source": "mistral.ai/pricing 2026-11-12 核验：Pro 档 $14.99/月，官方明列含 $25.5/月 API credits（可直接抵扣 API 用量）；另有学生价 $5.99（需认证，不计入常规口径）。Team $24.99/席/月未公布 API 额度，不纳入。；2026-12-21 复核：官方定价页个人档 $14.99/月一致（Team $24.99/席/月）；$25.5 API credits 数值本次未重提取，沿用 2026-11-12 记录",
       "note": "官方 API 额度直给型：月费买到的就是等额 API 美元，倍率 1.7×；Pro 同时含 Vibe（原 Le Chat）全功能",
       "tokens": "",
       "url": "https://mistral.ai/pricing"
@@ -1256,13 +1101,12 @@
       "monthly": 4.99,
       "credit_value": 32.5,
       "discount": 0.1535,
-      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测锚点：单日 45 次调用 4.83M token、API 账单 $2.99，恰好消耗 Ultra 5x 5 小时额度的 6%，反推 $50/5h、周额度 = 5h×4 = $200/周。据此 Pro 档周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。Plus 档无实测，按官方「Plus 2× Free、Pro 4× Free」倍数取 Pro 之半 = $32.5。2026-11-12 复核。",
+      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测锚点：单日 45 次调用 4.83M token、API 账单 $2.99，恰好消耗 Ultra 5x 5 小时额度的 6%，反推 $50/5h、周额度 = 5h×4 = $200/周。据此 Pro 档周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。Plus 档无实测，按官方「Plus 2× Free、Pro 4× Free」倍数取 Pro 之半 = $32.5。2026-11-12 复核。；2026-12-21 复核：官方订阅页列明 Google AI Plus 含 Gemini 4 Hydrogen（Gemini Omni Flash 有限额度），原白名单 gemini-4-argon / gemini-3.*-flash 更新为 gemini-4-hydrogen；价格与推算口径沿用 2026-11-12 记录（本次未取到新价格数字）",
       "note": "官方 2× Free 用量；覆盖 Gemini 4 Argon 与 Flash 系，不含 Gemini 4 Carbon；含 200 Flow Credits / 400GB 存储",
       "tokens": "",
       "url": "https://gemini.google/subscriptions/",
       "model_match": [
-        "gemini-4-argon",
-        "gemini-3.*-flash"
+        "gemini-4-hydrogen"
       ]
     },
     {
@@ -1273,7 +1117,7 @@
       "monthly": 19.99,
       "credit_value": 65,
       "discount": 0.3075,
-      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测：单日 45 次调用 4.83M token、API 账单 $2.99 恰好消耗 Ultra 5x 的 5 小时额度 6%，反推 $50/5h，周额度 = 5h×4 = $200/周。据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。2026-11-12 复核。",
+      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测：单日 45 次调用 4.83M token、API 账单 $2.99 恰好消耗 Ultra 5x 的 5 小时额度 6%，反推 $50/5h，周额度 = 5h×4 = $200/周。据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。2026-11-12 复核。；2026-12-21 复核：官方订阅页列明 Pro 含 Gemini 4 Neon、Gemini 4 Carbon（AI Mode/Antigravity）与 Gemini Omni Flash；价格/额度未取到新数字，沿用 2026-11-12 记录",
       "note": "官方 4× Free 用量；覆盖 Argon + Carbon + Pro/Flash；含 1,000 Flow Credits / 5TB 存储 / Antigravity 入门速率",
       "tokens": "",
       "url": "https://gemini.google/subscriptions/",
@@ -1289,7 +1133,7 @@
       "monthly": 99.99,
       "credit_value": 860,
       "discount": 0.1163,
-      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测：单日 45 次调用 4.83M token、API 账单 $2.99 恰好消耗 Ultra 5x 的 5 小时额度 6%，反推 $50/5h，周额度 = 5h×4 = $200/周。据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。2026-11-12 复核。",
+      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测：单日 45 次调用 4.83M token、API 账单 $2.99 恰好消耗 Ultra 5x 的 5 小时额度 6%，反推 $50/5h，周额度 = 5h×4 = $200/周。据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。2026-11-12 复核。；2026-12-21 复核：官方订阅页列明 Ultra 有多档更高额度（Gemini 4 Carbon/Neon 更高访问、Project Genie、YouTube Premium 等），模型覆盖不变；价格/额度沿用 2026-11-12 记录",
       "note": "官方 5× Pro 用量；Argon/Carbon 最高权限 + Search 内 Carbon；含 10,000 Flow Credits / 20TB 存储",
       "tokens": "",
       "url": "https://gemini.google/subscriptions/",
@@ -1305,13 +1149,182 @@
       "monthly": 199.99,
       "credit_value": 3440,
       "discount": 0.0581,
-      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测：单日 45 次调用 4.83M token、API 账单 $2.99 恰好消耗 Ultra 5x 的 5 小时额度 6%，反推 $50/5h，周额度 = 5h×4 = $200/周。据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。2026-11-12 复核。",
+      "source": "linux.do 2026-10 社区实测汇总 + O's World 逆向锚点：Google 官方承认 Gemini app 额度「按 API 定价扣减（drawn down as per API pricing）」。实测：单日 45 次调用 4.83M token、API 账单 $2.99 恰好消耗 Ultra 5x 的 5 小时额度 6%，反推 $50/5h，周额度 = 5h×4 = $200/周。据此 Pro 周 $15、Ultra 5x 周 $200、Ultra 20x 周 $800，按月 ×52/12 得 $65 / $860 / $3,440。2026-11-12 复核。；2026-12-21 复核：官方订阅页列明 Ultra 有多档更高额度（Gemini 4 Carbon/Neon 更高访问、Project Genie、YouTube Premium 等），模型覆盖不变；价格/额度沿用 2026-11-12 记录",
       "note": "官方 20× Pro 用量；与 Ultra 5x 同权益、额度 4 倍；含 25,000 Flow Credits / 20TB 存储",
       "tokens": "",
       "url": "https://gemini.google/subscriptions/",
       "exclude_match": [
         "gemma*"
       ]
+    },
+    {
+      "name": "Kimi Go",
+      "creator_match": [
+        "Kimi",
+        "Moonshot AI"
+      ],
+      "monthly": 6.8,
+      "discount": 1.0,
+      "tokens": "共享积分池（Agent 额度 1×）",
+      "note": "¥49/月；不含 Kimi Code（Plus 起可用）；共享积分池（Agent 额度 1×）；不折算",
+      "source": "kimi.com/membership/pricing + help/membership 2026-12-21 复核：新会员体系 Go/Plus/Pro/Max/Ultra 五档已上线，月付 ¥49/¥99/¥199/¥699/¥1399（年付折合 ¥39/¥79/¥159/¥559/¥1119）；旧 Andante/Moderato/Allegretto/Allegro 为 legacy 计划（老用户可续费/升级），不再新购，已删除；新套餐为共享积分池 + 滚动 5 小时限额（无周限额），官方只公布相对 Agent 额度倍数（1/2/4/14/28×）与 Credits 池机制，未公布 Credits→token 换算，按规则不折算倍率",
+      "url": "https://www.kimi.com/membership/pricing"
+    },
+    {
+      "name": "Kimi Plus",
+      "creator_match": [
+        "Kimi",
+        "Moonshot AI"
+      ],
+      "monthly": 13.75,
+      "discount": 1.0,
+      "tokens": "共享积分池（Agent 额度 2×）",
+      "note": "¥99/月；含 Kimi Code（滚动 5 小时限额、无周限额）；共享积分池（2× Agent 额度）；不折算",
+      "source": "kimi.com/membership/pricing + help/membership 2026-12-21 复核：新会员体系 Go/Plus/Pro/Max/Ultra 五档已上线，月付 ¥49/¥99/¥199/¥699/¥1399（年付折合 ¥39/¥79/¥159/¥559/¥1119）；旧 Andante/Moderato/Allegretto/Allegro 为 legacy 计划（老用户可续费/升级），不再新购，已删除；新套餐为共享积分池 + 滚动 5 小时限额（无周限额），官方只公布相对 Agent 额度倍数（1/2/4/14/28×）与 Credits 池机制，未公布 Credits→token 换算，按规则不折算倍率",
+      "url": "https://www.kimi.com/membership/pricing"
+    },
+    {
+      "name": "Kimi Pro",
+      "creator_match": [
+        "Kimi",
+        "Moonshot AI"
+      ],
+      "monthly": 27.6,
+      "discount": 1.0,
+      "tokens": "共享积分池（Agent 额度 4×）",
+      "note": "¥199/月；含 Kimi Code 与 K3.1 Pro Highspeed；共享积分池（4× Agent 额度）；不折算",
+      "source": "kimi.com/membership/pricing + help/membership 2026-12-21 复核：新会员体系 Go/Plus/Pro/Max/Ultra 五档已上线，月付 ¥49/¥99/¥199/¥699/¥1399（年付折合 ¥39/¥79/¥159/¥559/¥1119）；旧 Andante/Moderato/Allegretto/Allegro 为 legacy 计划（老用户可续费/升级），不再新购，已删除；新套餐为共享积分池 + 滚动 5 小时限额（无周限额），官方只公布相对 Agent 额度倍数（1/2/4/14/28×）与 Credits 池机制，未公布 Credits→token 换算，按规则不折算倍率",
+      "url": "https://www.kimi.com/membership/pricing"
+    },
+    {
+      "name": "Kimi Max",
+      "creator_match": [
+        "Kimi",
+        "Moonshot AI"
+      ],
+      "monthly": 97.08,
+      "discount": 1.0,
+      "tokens": "共享积分池（Agent 额度 14×）",
+      "note": "¥699/月；含 Kimi Code、K3.1 Pro Highspeed、1M 上下文；共享积分池（14× Agent 额度）；不折算",
+      "source": "kimi.com/membership/pricing + help/membership 2026-12-21 复核：新会员体系 Go/Plus/Pro/Max/Ultra 五档已上线，月付 ¥49/¥99/¥199/¥699/¥1399（年付折合 ¥39/¥79/¥159/¥559/¥1119）；旧 Andante/Moderato/Allegretto/Allegro 为 legacy 计划（老用户可续费/升级），不再新购，已删除；新套餐为共享积分池 + 滚动 5 小时限额（无周限额），官方只公布相对 Agent 额度倍数（1/2/4/14/28×）与 Credits 池机制，未公布 Credits→token 换算，按规则不折算倍率",
+      "url": "https://www.kimi.com/membership/pricing"
+    },
+    {
+      "name": "Kimi Ultra",
+      "creator_match": [
+        "Kimi",
+        "Moonshot AI"
+      ],
+      "monthly": 194.3,
+      "discount": 1.0,
+      "tokens": "共享积分池（Agent 额度 28×）",
+      "note": "¥1399/月；含全部权益与 28× Agent 额度；不折算",
+      "source": "kimi.com/membership/pricing + help/membership 2026-12-21 复核：新会员体系 Go/Plus/Pro/Max/Ultra 五档已上线，月付 ¥49/¥99/¥199/¥699/¥1399（年付折合 ¥39/¥79/¥159/¥559/¥1119）；旧 Andante/Moderato/Allegretto/Allegro 为 legacy 计划（老用户可续费/升级），不再新购，已删除；新套餐为共享积分池 + 滚动 5 小时限额（无周限额），官方只公布相对 Agent 额度倍数（1/2/4/14/28×）与 Credits 池机制，未公布 Credits→token 换算，按规则不折算倍率",
+      "url": "https://www.kimi.com/membership/pricing"
+    },
+    {
+      "name": "Qwen Token Plan Lite",
+      "creator_match": [
+        "Alibaba"
+      ],
+      "monthly": 5.4,
+      "discount": 1.0,
+      "tokens": "20,000 Credits/月",
+      "note": "¥39/月（日常价；原价见 source）；20,000 Credits/月（1× Lite）；官方未公布 Credits→token 系数不折算；池内含 qwen4-max、qwen4-35b-a3b、glm-5.4、deepseek-v4.1-flash 等",
+      "source": "千问 AI 平台官方订阅页 2026-12-21 浏览器复核：个人版改为 Lite/Essential/Standard/Pro 四档，Credits 20,000/45,000/80,000/200,000 每月；页面日常价 ¥39/¥79/¥139/¥312，原价 ¥60/¥120/¥180/¥380，新客活动价另计（Lite ¥19.5 等）；取日常价折算 USD，不计限时促销；官方未公布 Credits→token 系数，维持 discount=1.0 仅展示积分额度",
+      "url": "https://platform.qianwenai.com/pricing/token-plan"
+    },
+    {
+      "name": "Qwen Token Plan Essential",
+      "creator_match": [
+        "Alibaba"
+      ],
+      "monthly": 11.0,
+      "discount": 1.0,
+      "tokens": "45,000 Credits/月",
+      "note": "¥79/月（日常价；原价见 source）；45,000 Credits/月（2.25× Lite）；官方未公布 Credits→token 系数不折算；池内含 qwen4-max、qwen4-35b-a3b、glm-5.4、deepseek-v4.1-flash 等",
+      "source": "千问 AI 平台官方订阅页 2026-12-21 浏览器复核：个人版改为 Lite/Essential/Standard/Pro 四档，Credits 20,000/45,000/80,000/200,000 每月；页面日常价 ¥39/¥79/¥139/¥312，原价 ¥60/¥120/¥180/¥380，新客活动价另计（Lite ¥19.5 等）；取日常价折算 USD，不计限时促销；官方未公布 Credits→token 系数，维持 discount=1.0 仅展示积分额度",
+      "url": "https://platform.qianwenai.com/pricing/token-plan"
+    },
+    {
+      "name": "Qwen Token Plan Standard",
+      "creator_match": [
+        "Alibaba"
+      ],
+      "monthly": 19.3,
+      "discount": 1.0,
+      "tokens": "80,000 Credits/月",
+      "note": "¥139/月（日常价；原价见 source）；80,000 Credits/月（4× Lite）；官方未公布 Credits→token 系数不折算；池内含 qwen4-max、qwen4-35b-a3b、glm-5.4、deepseek-v4.1-flash 等",
+      "source": "千问 AI 平台官方订阅页 2026-12-21 浏览器复核：个人版改为 Lite/Essential/Standard/Pro 四档，Credits 20,000/45,000/80,000/200,000 每月；页面日常价 ¥39/¥79/¥139/¥312，原价 ¥60/¥120/¥180/¥380，新客活动价另计（Lite ¥19.5 等）；取日常价折算 USD，不计限时促销；官方未公布 Credits→token 系数，维持 discount=1.0 仅展示积分额度",
+      "url": "https://platform.qianwenai.com/pricing/token-plan"
+    },
+    {
+      "name": "Qwen Token Plan Pro",
+      "creator_match": [
+        "Alibaba"
+      ],
+      "monthly": 43.33,
+      "discount": 1.0,
+      "tokens": "200,000 Credits/月",
+      "note": "¥312/月（日常价；原价见 source）；200,000 Credits/月（10× Lite）；官方未公布 Credits→token 系数不折算；池内含 qwen4-max、qwen4-35b-a3b、glm-5.4、deepseek-v4.1-flash 等",
+      "source": "千问 AI 平台官方订阅页 2026-12-21 浏览器复核：个人版改为 Lite/Essential/Standard/Pro 四档，Credits 20,000/45,000/80,000/200,000 每月；页面日常价 ¥39/¥79/¥139/¥312，原价 ¥60/¥120/¥180/¥380，新客活动价另计（Lite ¥19.5 等）；取日常价折算 USD，不计限时促销；官方未公布 Credits→token 系数，维持 discount=1.0 仅展示积分额度",
+      "url": "https://platform.qianwenai.com/pricing/token-plan"
+    },
+    {
+      "name": "X Subscription Plus",
+      "monthly": 8,
+      "discount": 1.0,
+      "model_match": [
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7"
+      ],
+      "tokens": "周用量池 1× Plus",
+      "note": "$8/月；仅 Grok 自有模型（Grok 4.7/4.6/4.5、Composer 2.5），固定设置（Fast 关、medium effort）；不含第三方模型；周池 1×",
+      "source": "grok.com/pricing + docs.grok.com/build（2026-12-21 复核）：原 SuperGrok / SuperGrok Heavy 与 Cursor Pro/Pro+/Ultra 均已转为 legacy（不再新购），由 The X Subscription 取代——同一订阅含 Grok、Grok Build 与 X，档位 Plus $8 / Premium $30 / Super $100 / Ultra $200（周用量池 1×/4×/15×/50×）；付费档周池覆盖 GoBuild 自有模型 Grok 4.7/4.6/4.5 与 Composer 2.5；第三方模型（Claude/Gemini/GPT/SWE）不在池内，Premium 起按 API 牌价自备预付额度（无订阅折扣），Plus 仅自有模型；官方未公布绝对额度（仅倍数），四档按 discount=1.0 仅展示，不参与倍率折算",
+      "url": "https://grok.com/pricing"
+    },
+    {
+      "name": "X Subscription Premium",
+      "monthly": 30,
+      "discount": 1.0,
+      "model_match": [
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7"
+      ],
+      "tokens": "周用量池 4× Plus",
+      "note": "$30/月；Grok 自有模型周池 4× Plus；第三方模型（Claude/Gemini/GPT 等）按 API 牌价从预付额度扣、无折扣；含云 Agent/自动化/Bugbot",
+      "source": "grok.com/pricing + docs.grok.com/build（2026-12-21 复核）：原 SuperGrok / SuperGrok Heavy 与 Cursor Pro/Pro+/Ultra 均已转为 legacy（不再新购），由 The X Subscription 取代——同一订阅含 Grok、Grok Build 与 X，档位 Plus $8 / Premium $30 / Super $100 / Ultra $200（周用量池 1×/4×/15×/50×）；付费档周池覆盖 GoBuild 自有模型 Grok 4.7/4.6/4.5 与 Composer 2.5；第三方模型（Claude/Gemini/GPT/SWE）不在池内，Premium 起按 API 牌价自备预付额度（无订阅折扣），Plus 仅自有模型；官方未公布绝对额度（仅倍数），四档按 discount=1.0 仅展示，不参与倍率折算",
+      "url": "https://grok.com/pricing"
+    },
+    {
+      "name": "X Subscription Super",
+      "monthly": 100,
+      "discount": 1.0,
+      "model_match": [
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7"
+      ],
+      "tokens": "周用量池 15× Plus",
+      "note": "$100/月；周池 15× Plus；高峰优先访问模型；含云 Agent/自动化/Bugbot",
+      "source": "grok.com/pricing + docs.grok.com/build（2026-12-21 复核）：原 SuperGrok / SuperGrok Heavy 与 Cursor Pro/Pro+/Ultra 均已转为 legacy（不再新购），由 The X Subscription 取代——同一订阅含 Grok、Grok Build 与 X，档位 Plus $8 / Premium $30 / Super $100 / Ultra $200（周用量池 1×/4×/15×/50×）；付费档周池覆盖 GoBuild 自有模型 Grok 4.7/4.6/4.5 与 Composer 2.5；第三方模型（Claude/Gemini/GPT/SWE）不在池内，Premium 起按 API 牌价自备预付额度（无订阅折扣），Plus 仅自有模型；官方未公布绝对额度（仅倍数），四档按 discount=1.0 仅展示，不参与倍率折算",
+      "url": "https://grok.com/pricing"
+    },
+    {
+      "name": "X Subscription Ultra",
+      "monthly": 200,
+      "discount": 1.0,
+      "model_match": [
+        "grok-4.5",
+        "grok-4.6",
+        "grok-4.7"
+      ],
+      "tokens": "周用量池 50× Plus",
+      "note": "$200/月；周池 50× Plus；最早访问新模型与产品",
+      "source": "grok.com/pricing + docs.grok.com/build（2026-12-21 复核）：原 SuperGrok / SuperGrok Heavy 与 Cursor Pro/Pro+/Ultra 均已转为 legacy（不再新购），由 The X Subscription 取代——同一订阅含 Grok、Grok Build 与 X，档位 Plus $8 / Premium $30 / Super $100 / Ultra $200（周用量池 1×/4×/15×/50×）；付费档周池覆盖 GoBuild 自有模型 Grok 4.7/4.6/4.5 与 Composer 2.5；第三方模型（Claude/Gemini/GPT/SWE）不在池内，Premium 起按 API 牌价自备预付额度（无订阅折扣），Plus 仅自有模型；官方未公布绝对额度（仅倍数），四档按 discount=1.0 仅展示，不参与倍率折算",
+      "url": "https://grok.com/pricing"
     }
   ],
   "score_threshold": 0,

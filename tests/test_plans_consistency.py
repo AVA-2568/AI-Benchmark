@@ -131,23 +131,28 @@ def test_coverage_matrix_bidirectional_pivot():
     assert "OpenCode Go" in forward_names
     assert "火山方舟 Coding Plan Pro" in forward_names
 
-    # OpenCode Go 正向命中 muse-spark-1.3，scale 为 1.0
+    # OpenCode Go 正向命中 muse-ember-1.1（$60 档基准），scale 为 1.0
     opencode = next(p for p in matrix["forward"] if p["name"] == "OpenCode Go")
     opencode_hits = {h["slug"]: h for h in opencode["hits"]}
-    assert "muse-spark-1.3" in opencode_hits
-    assert opencode_hits["muse-spark-1.3"]["scale"] == 1.0
-    assert abs(opencode_hits["muse-spark-1.3"]["effective_discount"] - 0.167) < 1e-4
+    assert "muse-ember-1.1" in opencode_hits
+    assert opencode_hits["muse-ember-1.1"]["scale"] == 1.0
+    assert abs(opencode_hits["muse-ember-1.1"]["effective_discount"] - 0.167) < 1e-4
+    assert opencode_hits["glm-5.3"]["scale"] == 0.3   # $200 档
+    assert opencode_hits["deepseek-v4.1-flash"]["scale"] == 0.6  # $100 档
 
     # 反向透视：高亮专栏必须精准识别未覆盖模型。
-    # Google AI 订阅（有社区实测）已纳入，gemini-4-argon 转为覆盖；
-    # Meta Muse 虽有官方 token 数但无 API 换算口径，按方法论不予折算，仍算未覆盖。
+    # Google AI 订阅与 OpenCode Go 已覆盖 gemini-4-argon；
+    # Meta Muse 虽有官方 token 数但无 API 换算口径，按方法论不予折算，仍算未覆盖；
+    # claude-haiku-5.5 已被 OpenCode Go 的 $15 档覆盖。
     uncovered_slugs = {u["slug"] for u in matrix["reverse"]["uncovered"]}
-    assert "gemini-4-argon" not in uncovered_slugs      # Google AI Plus 覆盖
+    assert "gemini-4-argon" not in uncovered_slugs      # OpenCode Go / Google AI Pro 覆盖
+    assert "claude-haiku-5.5" not in uncovered_slugs    # OpenCode Go $15 档覆盖
     assert "muse-spark-1.1" in uncovered_slugs          # Muse 额度不可折算，未纳入
     assert "inkling" in uncovered_slugs
     assert "gemma-4-31b" in uncovered_slugs
-    assert "claude-haiku-5.5" in uncovered_slugs
     assert "gpt-5.4-nano" in uncovered_slugs
+    # 腾讯 Hy Token Plan 转为积分制展示（discount=1.0），不再折算折扣
+    assert "hy3" in uncovered_slugs
 
     # audit 字典完整包含 coverage 字段且原有结构毫发无损
     import datetime
@@ -167,30 +172,41 @@ def test_plans_strict_mappings():
     plans = _load()
     by_name = {p["name"]: p for p in plans}
 
-    # 1. 聚合 IDE 不得使用泛滥的 creator_match
-    for name in ["GitHub Copilot Max", "Cursor Ultra", "Windsurf Pro", "Trae Pro", "Factory Droid Pro", "Poe Premium"]:
+    # 1. 聚合 IDE / 订阅不得使用泛滥的 creator_match
+    for name in ["GitHub Copilot Max", "X Subscription Ultra", "Windsurf Pro", "Trae Pro", "Factory Droid Pro", "Poe Premium"]:
         p = by_name[name]
         assert not p.get("creator_match"), f"{name} 不应有宽泛 creator_match"
         assert p.get("model_match"), f"{name} 必须有明确 model_match 白名单"
 
-    # 2. 关键模型防冒领断言
+    # 2. 关键模型防冒领断言（2026-12-21 官方模型清单）
     from pipeline.scoring import _plan_matches
     copilot = by_name["GitHub Copilot Max"]
     assert _plan_matches(copilot, "Google", "gemini-4-argon") is False
     assert _plan_matches(copilot, "Google", "gemma-4-31b") is False
-    assert _plan_matches(copilot, "Anthropic", "claude-opus-5.5") is False
+    assert _plan_matches(copilot, "Anthropic", "claude-opus-5.5") is True
+    assert _plan_matches(copilot, "Anthropic", "claude-fable-5.2") is True
     assert _plan_matches(copilot, "Google", "gemini-3.8-flash") is True
+    assert _plan_matches(copilot, "Google", "gemini-4-hydrogen") is True
     assert _plan_matches(copilot, "Anthropic", "claude-sonnet-5.5") is True
+    assert _plan_matches(copilot, "OpenAI", "gpt-5.4") is False
+    assert _plan_matches(copilot, "OpenAI", "gpt-5.5") is False
+    assert _plan_matches(copilot, "Moonshot AI", "kimi-k3.1-pro") is True
+    assert _plan_matches(copilot, "xAI", "grok-4.7") is True
 
-    cursor = by_name["Cursor Ultra"]
-    assert _plan_matches(cursor, "Google", "gemini-4-argon") is False
-    assert _plan_matches(cursor, "Google", "gemma-4-31b") is False
-    assert _plan_matches(cursor, "Anthropic", "claude-opus-5.5") is True
+    # The X Subscription：仅覆盖 Grok 自有周池模型（4.5/4.6/4.7），第三方不享受订阅折扣
+    x_ultra = by_name["X Subscription Ultra"]
+    assert _plan_matches(x_ultra, "Google", "gemini-4-argon") is False
+    assert _plan_matches(x_ultra, "Anthropic", "claude-opus-5.5") is False
+    assert _plan_matches(x_ultra, "xAI", "grok-4.7") is True
+    assert _plan_matches(x_ultra, "xAI", "grok-4.3") is False
 
-    claude_max = by_name["Claude Ultra"]
-    assert _plan_matches(claude_max, "Anthropic", "claude-haiku-5.5") is False
-    assert _plan_matches(claude_max, "Anthropic", "claude-fable-5.2") is False
-    assert _plan_matches(claude_max, "Anthropic", "claude-opus-5.5") is True
+    claude_ultra = by_name["Claude Ultra"]
+    assert _plan_matches(claude_ultra, "Anthropic", "claude-haiku-5.5") is False
+    assert _plan_matches(claude_ultra, "Anthropic", "claude-fable-5.2") is True   # Max/Ultra 含 Fable
+    assert _plan_matches(claude_ultra, "Anthropic", "claude-opus-5.5") is True
+    assert _plan_matches(by_name["Claude Max"], "Anthropic", "claude-fable-5.2") is True
+    # Pro 档的 Fable 需额外 usage credits，不属订阅额度
+    assert _plan_matches(by_name["Claude Pro"], "Anthropic", "claude-fable-5.2") is False
 
     chatgpt = by_name["ChatGPT Pro 200"]
     assert _plan_matches(chatgpt, "OpenAI", "gpt-5.4-nano") is False
@@ -200,31 +216,46 @@ def test_plans_strict_mappings():
 
 
 def test_plans_updated_mappings_and_scale_accuracy():
-    """验证 2026-11-02 扩容后新模型与关键聚合套餐的精准映射与 scale 校准。"""
+    """验证 2026-12-21 维护后新模型与关键聚合套餐的精准映射与 scale 校准。"""
     plans = _load()
     by_name = {p["name"]: p for p in plans}
     from pipeline.scoring import _plan_matches
     from verify_plans import resolve_plan_model_scale
 
-    # 1. OpenCode Go 对 mimo-v2 系列支持并赋予 4.0 scale
+    # 1. OpenCode Go 对 mimo-v2.6-pro 赋 4.0 scale（$15 档 = 60 ÷ 15）
     opencode = by_name["OpenCode Go"]
     assert _plan_matches(opencode, "Xiaomi", "mimo-v2.6-pro") is True
     scale, eff_d, _ = resolve_plan_model_scale(opencode, "mimo-v2.6-pro")
     assert scale == 4.0
     assert abs(eff_d - round(0.167 * 4.0, 6)) < 1e-4
 
-    # 2. OpenCode Go 对 deepseek-v4-flash-vision 与 qwen3.8-flash-next 的精确 scale
-    scale_vision, _, _ = resolve_plan_model_scale(opencode, "deepseek-v4-flash-vision")
-    assert scale_vision == 4.0
-    scale_qwen_flash, _, _ = resolve_plan_model_scale(opencode, "qwen3.8-flash-next")
-    assert scale_qwen_flash == 2.0
+    # 2. OpenCode Go 按官方月限额档位重建 scale：$100→0.6、$200→0.3、$20→3.0
+    scale_v41, eff_v41, _ = resolve_plan_model_scale(opencode, "deepseek-v4.1-flash")
+    assert scale_v41 == 0.6
+    assert abs(eff_v41 - round(0.167 * 0.6, 6)) < 1e-4
+    scale_glm53, _, _ = resolve_plan_model_scale(opencode, "glm-5.3")
+    assert scale_glm53 == 0.3
+    scale_mm31, _, _ = resolve_plan_model_scale(opencode, "minimax-m3.1-flash")
+    assert scale_mm31 == 3.0
+    # 已不在 Go 模型清单的旧模型不再命中；新增闭源模型 claude-haiku-5.5 已覆盖
+    assert _plan_matches(opencode, "DeepSeek", "deepseek-v4-flash-vision") is False
+    assert _plan_matches(opencode, "Anthropic", "claude-haiku-5.5") is True
 
     # 3. Command Code GOAT 对 mimo-v2 系列支持
     goat = by_name["Command Code GOAT"]
     assert _plan_matches(goat, "Xiaomi", "mimo-v2.6-pro") is True
 
-    # 4. 聚合 IDE 严防未收录模型套利
-    for ide_name in ["GitHub Copilot Max", "Cursor Ultra", "Windsurf Pro", "Trae Pro", "Factory Droid Pro"]:
+    # 4. Claude Max/Ultra 的 Fable 分模型修正：最多占周额度 50% → scale 2.0
+    claude_ultra = by_name["Claude Ultra"]
+    sc_fable, eff_fable, _ = resolve_plan_model_scale(claude_ultra, "claude-fable-5.2")
+    assert sc_fable == 2.0
+    assert abs(eff_fable - round(0.0606 * 2.0, 6)) < 1e-4
+    # GLM Coding Plan 基准切到 GLM-5.4 后的分模型修正
+    glm_max = by_name["GLM Coding Plan Max"]
+    assert glm_max["model_cost_scale"] == {"glm-5.3": 1.5, "glm-5.3-flash": 4.4}
+
+    # 5. 聚合 IDE 严防未收录模型套利
+    for ide_name in ["GitHub Copilot Max", "X Subscription Ultra", "Windsurf Pro", "Trae Pro", "Factory Droid Pro"]:
         ide = by_name[ide_name]
         assert _plan_matches(ide, "StepFun", "step-5-preview") is False
         assert _plan_matches(ide, "NVIDIA", "nemotron-3-ultra-550b-a55b") is False

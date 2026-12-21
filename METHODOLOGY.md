@@ -44,7 +44,7 @@
 - **`credit_value`**：官方随附的 API 额度（如 GitHub Copilot——月费直接买到等额 API 美元）
 - **`implied_value`**：社区实测的订阅额度上限 API 等价（如 SemiAnalysis 2026-06 对 ChatGPT/Claude 各档跑满上限的实测）
 
-`implied_value` 的变动只有两种合法来源：一是有了新实测；二是官方公告改变了额度，按公告比例对旧实测做等比重算。**没有实测、也没有可比的官方换算口径的套餐，一律不折算**——用同价位套餐类比推算会把倍率放大或缩小数倍，比留空更糟。这类套餐要么不纳入 `plans`，要么以 `discount = 1.0` 只作信息展示，并在 README 里写清不能折算的原因。按公告比重的第二条来源必须在 `source` 里写明「等比推算，非新实测」，否则会被误读为最新实测值。档位改名（如 Claude Max 20x → Ultra、ChatGPT Pro 5x/20x → Pro 100/Pro 200）只改 `name`，`implied_value` 的实测依据不随之改变。
+`implied_value` 的变动只有两种合法来源：一是有了新实测；二是官方公告改变了额度，按公告比例对旧实测做等比重算。**没有实测、也没有可比的官方换算口径的套餐，一律不折算**——用同价位套餐类比推算会把倍率放大或缩小数倍，比留空更糟。这类套餐要么不纳入 `plans`，要么以 `discount = 1.0` 只作信息展示，并在 README 里写清不能折算的原因。按公告比重的第二条来源必须在 `source` 里写明「等比推算，非新实测」，否则会被误读为最新实测值。档位改名（如 Claude Max 20x → Ultra、ChatGPT Pro 5x/20x → Pro 100/Pro 200）只改 `name`，`implied_value` 的实测依据不随之改变。但若更名同时官方改变了额度倍数（2026-12 Claude Ultra 页面明确为 10× Pro 周额度 + $200/月 API credits，不再是旧 20×），则按新倍率等比推算并在 `source` 注明——2026-12-21 将 Ultra 的 implied_value 由 $6,600 纠正为 $3,300（$330×10，等比推算，非新实测）；$100/$200 的 API credits 与 ChatGPT Pro 的 credits 同口径，不计入倍率。
 
 套餐的纳入标准是「订阅里能不能用上这个模型」，不是「套餐给不给 API 额度」——ChatGPT / Claude 的消费者订阅本来也不给 API 字节，是靠实测折算的。因此 `credit_value` / `implied_value` 描述的是「用满这份订阅时等价的 API 花费」，与套餐是否直接发放 API 额度无关；但**能否折算取决于有没有实测或官方换算口径**，与能不能用上模型是两件事。
 
@@ -59,26 +59,26 @@
 **三类套餐**（`plans` 表）：
 
 1. **implied_value 型**：订阅额度上限的 API 等价（SemiAnalysis 实测 ChatGPT/Claude 等）
-2. **token 池型**：官方公布月 token 额度 × 榜单该厂商最强模型混合价折成 implied_value（MiniMax / GLM / 混元 / MiMo，折算口径随构建快照人工更新）。GLM 直接采用官方「可用额度参考」周 token 区间（GLM-5.3、95% 缓存命中率档；区间下限=全高峰 1×抵扣、上限=全非高峰 0.5×抵扣），×52/12 折月后再乘混合价
-3. **Credit/积分计量型**：千问 Token Plan、WorkBuddy 官方未公布可靠的 Credits→token 系数，使用 `discount = 1.0` 且无 `implied_value`，不折算 API 等价倍率；`_plan_for` 跳过这类套餐的成本折算，它们只出现在套餐购买指南。腾讯云需区分两条产品线：Hy Token Plan 仅含 Hy3，按 token 池折算；通用 Token Plan 的存量模型在同一档位内统一系数，新上架模型才可能按模型区分。OpenCode Go 虽称 Credits/额度制，但官方直接按模型分为 $60/$30/$15 三档，分别对应 6×/3×/1.5×；config 以 $60 档折扣为基准，通过 `model_cost_scale` 对 $30 档乘 2、$15 档乘 4。token 量尽量给估算：WorkBuddy 按官方实得积分 × 社区实测（1 积分 ≈ 4,100 token）；千问仅列官方积分额。StepFun Step Plan 同为 Credit 制，但官方给出了消费侧换算 $1 ≈ 7M Credits，可直接折出 API 等价（`credit_value` = Credits ÷ 7），故不归入此类；同一套餐的高峰时段扣减翻倍属用量分布问题，倍率按全时段均值口径估算。
+2. **token 池型**：官方公布月 token 额度 × 榜单该厂商最强模型混合价折成 implied_value（MiniMax / GLM / 混元 / MiMo，折算口径随构建快照人工更新）。GLM 直接采用官方「可用额度参考」周 token 区间（95% 缓存命中率档；区间下限=全高峰 1×抵扣、上限=全非高峰 0.5×抵扣），×52/12 折月后再乘混合价；2026-12-21 起官方上线 GLM-5.4 并下调其积分系数（4.6/1.1/16，为 GLM-5.3 的 2/3），折算基准由 GLM-5.3 切到 GLM-5.4（Lite 0.72~1.46 亿 tokens/周 → implied_value $618.8，等比推算）
+3. **Credit/积分计量型**：千问 Token Plan（Lite/Essential/Standard/Pro 四档，20k/45k/80k/200k Credits/月）、WorkBuddy、Poe、Kimi 新会员体系（Go/Plus/Pro/Max/Ultra，共享积分池 + 相对 Agent 额度 1/2/4/14/28×）与腾讯 Hy Token Plan 官方未公布可靠的 Credits→token 系数，使用 `discount = 1.0` 且无 `implied_value`，不折算 API 等价倍率；`_plan_for` 跳过这类套餐的成本折算，它们只出现在套餐购买指南。腾讯 Token Plan 自 2026-08-31 改积分制（20 积分 = 1 元面值，抵扣价按模型刊例 API 价）；Hy Token Plan 四档 ¥28/¥78/¥238/¥468 = 560/1,560/4,760/9,360 积分/月，模型为 Hy4 / Hy4 flash（Hy3 2026-12-30 下线），常规即面值 1:1、仅限时 5 折活动期间约 2×，故按积分制展示；通用 Token Plan 四档（780/1,980/5,980/11,980 积分）目前未收录。OpenCode Go 虽称 Credits/额度制，但官方按模型给出月用量上限（$200/$100/$60/$30/$20/$15 六档），config 以 $60 档为基准 6×（monthly $10 / credit_value $60），`model_cost_scale` = 60 ÷ 月限额（$200→0.3、$100→0.6、$30→2、$20→3、$15→4），白名单只收 20 个当前榜单模型；官方另售 Go Plus $40/月（额度更高但无绝对值，不纳入）。The X Subscription（原 SuperGrok $30 与 SuperGrok Heavy $300、Cursor Pro/Pro+/Ultra 的取代者，Plus $8 / Premium $30 / Super $100 / Ultra $200）只公布周用量池相对倍数（1×/4×/15×/50×）与自有模型名单（Grok 4.5/4.6/4.7、Composer 2.5），无绝对额度，四档 `discount = 1.0` 仅展示；第三方模型不在池内、按 API 牌价从预付额度扣（无折扣），故 Grok 自有模型由 Copilot 等聚合套餐提供折扣、其余按 API 或名义原价。token 量尽量给估算：WorkBuddy 按官方实得积分 × 社区实测（1 积分 ≈ 4,100 token）；其余仅列官方积分额。StepFun Step Plan 同为 Credit 制，但官方给出了消费侧换算 $1 ≈ 7M Credits，可直接折出 API 等价（`credit_value` = Credits ÷ 7），故不归入此类；同一套餐的高峰时段扣减翻倍属用量分布问题，倍率按全时段均值口径估算。
 
 国内套餐人民币月费按固定口径 ÷7.2 折算为 USD（与构建时汇率独立，避免历史数据漂移）。
 
 **倍率按用满额度上限估算**——轻量用户实际折扣更少；无订阅套餐的厂商（DeepSeek / Qwen / GLM 等）按 API 按量计费（倍率 1×）。`url` 为官方购买直链（展示用，构建不请求）。
 
-**分模型成本修正 `model_cost_scale`**：积分/Credits 制套餐对不同模型的抵扣密度可能不同——套餐折扣以旗舰锚点折出，对积分系数不同的衍生模型会系统性偏差。典型案例：智谱 GLM Coding Plan 的积分以 GLM-5.3 标准版标定（In 690/Cached 170/Out 2400 积分每 M token），而 glm-5.3-flash 的积分系数恰为标准版 1/3（230/56/800），但 flash 的 API 牌价约为标准版 1/9~1/10，导致直接沿用标准版折扣时 flash 的 effective 价格系统性虚低约 3 倍。config 在 plan 上以 `model_cost_scale` 给出经官方积分系数核实的乘数（如 `{"glm-5.3-flash": 3.0}`）。**乘数在套餐选择之前应用**：`_plan_for` 按修正后的实付折扣比较、选出对「这个模型」实付最优的套餐并返回带修正折扣的副本——不存在「选择用名义、实付用修正」的分离（旧语义会让 kimi-k3 选中名义 6× 但 $15 档实付 1.5× 的 OpenCode Go，比固定 4.5× 的 Kimi 会员贵 3 倍）。其他厂商（OpenAI / Anthropic / xAI / Copilot）未公布分模型配额，属不可修黑盒，维持锚点折扣。
+**分模型成本修正 `model_cost_scale`**：积分/Credits 制套餐对不同模型的抵扣密度可能不同——套餐折扣以旗舰锚点折出，对积分系数不同的衍生模型会系统性偏差。典型案例：智谱 GLM Coding Plan 自 2026-12-21 起以 GLM-5.4 为基准（官方积分系数 Input 4.6 / Cached 1.1 / Output 16 每万 token，为 GLM-5.3 的 2/3；同样积分换到的 5.4 token 是 5.3 的 1.5×）；glm-5.3 消耗系数为基准 1.5× → scale 1.5；glm-5.3-flash 系数是 5.4 的一半，但 API 混合价只有其约 1/8.8，有效折扣需 ×4.4（2026-12-21 前以 GLM-5.3 为基准时为 ×3.0）。config 在 plan 上以 `model_cost_scale` 给出经官方积分系数核实的乘数。**乘数在套餐选择之前应用**：`_plan_for` 按修正后的实付折扣比较、选出对「这个模型」实付最优的套餐并返回带修正折扣的副本——不存在「选择用名义、实付用修正」的分离（旧语义会让 kimi-k3 选中名义 6× 但 $15 档实付 1.5× 的 OpenCode Go，比固定 4.5× 的 Kimi 会员贵 3 倍）。Claude 的 Fable 于 2026-12 纳入 Max/Ultra，但官方限定「最多占周额度 50%」，等价于该模型可用的额度只有总池一半 → `model_cost_scale = {"claude-fable*": 2.0}`；Pro 档 Fable 需额外 usage credits、不属订阅额度，仍在 `exclude_match`。其他厂商（OpenAI / xAI / Copilot 等）未公布分模型配额，属不可修黑盒，维持锚点折扣。
 
 ### 套餐-模型精确白名单与排除机制（映射表）
 
 为避免套餐不包含的模型（或同厂商中未开放给该套餐的模型）错误享受套餐倍率优惠，系统对所有套餐实施**白名单（`model_match`）+ 排除黑名单（`exclude_match`）精准映射**：
 
-1. **跨厂商聚合与 AI IDE 严禁粗粒度厂商匹配**：GitHub Copilot、Cursor、Windsurf、Trae、Factory Droid、Poe、OpenCode Go、火山方舟等聚合套餐，全部移除 `creator_match`，必须以 `model_match` 显式列出实际支持的模型模式（如 Copilot 仅匹配 `claude-sonnet*`、`gemini-3.*-flash`、`gemini-3.1-pro`、`gpt-5/6` 旗舰，排除未集成/开源模型如 `gemini-4-argon`、`gemma*`、`claude-opus*`）。
-2. **第一方订阅排除非目标模型**：ChatGPT（Plus/Pro）与 Claude（Pro/Max）通过 `exclude_match` 明确排除 API 端专用微型模型（`*-nano`、`*-codex`）以及轻量/实验模型（如 `claude-haiku-5.5`、`claude-fable*`），防止跑满几十倍杠杆折算在廉价模型上产生数万分的虚高畸变。
+1. **跨厂商聚合与 AI IDE 严禁粗粒度厂商匹配**：GitHub Copilot、The X Subscription、Windsurf、Trae、Factory Droid、Poe、OpenCode Go、火山方舟等聚合套餐，全部移除 `creator_match`，必须以 `model_match` 显式列出实际支持的模型模式（如 Copilot 2026-12-21 按官方模型清单匹配 `claude-sonnet*`、`claude-opus-5.5/4.8`、`claude-fable-5/5.1/5.2`、`gemini-3.8-flash`、`gemini-4-carbon/hydrogen/neon`、`gemini-helium`、`gpt-5.6*`、`gpt-6*`、`grok-4.5/4.6/4.7`、`kimi-k3.1-pro`；已下线的 GPT-5.4/5.5、Gemini 3.1 Pro 与未列入官方 docs 支持表的 `gemini-4-argon`、`gemma*` 不匹配）。
+2. **第一方订阅排除非目标模型**：ChatGPT（Plus/Pro）与 Claude（Pro/Max/Ultra）通过 `exclude_match` 明确排除 API 端专用微型模型（`*-nano`、`*-codex`）以及轻量档（`claude-haiku*`）；Claude Pro 另排除 `claude-fable*`（需额外 usage credits 付费），Max/Ultra 的 Fable 由 `model_cost_scale` 限到周额度 50%（见上节）。
 3. **判定算法统一对齐（`_plan_matches`）**：
    - 若模型命中 `exclude_match`，一票否决；
    - 若套餐定义了 `model_match`，模型必须命中 `model_match`（定义了 `creator_match` 时还须满足厂商归属），未命中则坚决判定不匹配，严禁被 `creator_match` 旁路；
    - 若套餐未定义 `model_match`，才按 `creator_match` 判定。
-4. **未收录模型正确定价**：未收录于任何有效折扣套餐的模型（如 Google 的 Gemini 4 Argon、Gemma 4 31B、Gemini 3.5 Flash Lite，Anthropic 的 Claude Haiku 5.5、Claude Fable，OpenAI 的 Nano/Codex，Meta 的 Muse Spark 1.1，Thinking Machines 的 Inkling，Mistral 的 Mistral Large 4），在性价比榜与透视表中统一明确归为 `API 按量`（倍率 1×、Effective $/1M 等于混合价），真实反映无订阅时的实际调用成本。
+4. **未收录模型正确定价**：未收录于任何有效折扣套餐的模型（如 OpenAI 的 GPT-5.4 Nano / GPT-5.2 Codex、xAI 的 Grok Build 0.1、Meta 的 Muse 系列、Thinking Machines 的 Inkling、NVIDIA 的 Nemotron、Google 的 Gemma 4 31B、Amazon 的 Ergo），在性价比榜与透视表中统一明确归为 `API 按量`（倍率 1×、Effective $/1M 等于混合价），真实反映无订阅时的实际调用成本。仅落到 `discount = 1.0` 积分/展示型套餐的模型（如 qwen3.6-plus、qwen4-35b-a3b、hy3、grok-4.3）记为「名义原价（套餐名）」，同样不享受折扣。
 
 ### 套餐数据自动核验
 
