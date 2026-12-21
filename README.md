@@ -1,9 +1,9 @@
 # AI 前沿模型排行 LLM Leaderboard：通用 / 写作 / 性价比三榜
 
 <!--HERO_START-->
-精选 80 个主流旗舰大模型，针对三大真实需求提供三张榜单：
-- **干重活与写代码（通用榜）**：看编程、智能体、复杂逻辑与科学推理能力（当前 claude-fable-5.2 第一，85.4 分）；
-- **写文章与专业案头（文本榜）**：看创意写作、文风质感、长文阅读与日常问答（当前 claude-fable-5.2 第一，86.3 分）；
+精选 91 个主流旗舰大模型，针对三大真实需求提供三张榜单：
+- **干重活与写代码（通用榜）**：看编程、智能体、复杂逻辑与科学推理能力（当前 gpt-6.3-astra 第一，82.9 分）；
+- **写文章与专业案头（文本榜）**：看创意写作、文风质感、长文阅读与日常问答（当前 claude-fable-5.2 第一，84.0 分）；
 - **算钱包与真实花销（性价比榜）**：看折算真实订阅套餐与 API 折扣后的到手单价（订阅折算后最低约 $0.001/M）。
 <!--HERO_END-->
 
@@ -16,7 +16,7 @@
 每个点代表一个模型：横轴是实际支付价（最优订阅套餐折算后的等效价，无订阅厂商按官方按量混合价；人民币、对数刻度），纵轴是通用榜综合分。
 
 <!--FRONTIER_START-->
-当前前沿自左向右依次是 gpt-6-luna、minimax-m3.1-flash、gpt-6.1-terra、gpt-6.2-sol、gpt-6.2-astra，终点是 claude-fable-5.2。
+当前前沿自左向右依次是 gpt-6-luna、minimax-m3.1-flash、minimax-m4、gpt-6.1-terra、gpt-6.2-sol、gemini-helium，终点是 gpt-6.3-astra。
 
 ![能力-成本前沿：给定每 1M token 预算时的最优模型](results/value_frontier.svg)
 <!--FRONTIER_END-->
@@ -34,31 +34,31 @@
 
 ## 通用榜 Top 15
 
-编程、智能体、复杂工作流看这张，**只测工程能力链**，与文本榜零共享指标。权重：代码与终端 Agent 45%（FrontierCode 2.0 40%、LiveBench Coding 30%、Terminal-Bench v4.0 30%）、长程自主与自动化 25%（LiveBench Long-Horizon 40%、AutomationBench 35%、LiveBench Browser 25%）、科学与硬推理 30%（HLE Diamond 40%、CritPt v2 Hard 35%、LiveBench Reasoning 25%）。`Bottleneck` 列给出该行最低的域分——加权总分允许长板补偿短板，但真实 agent 任务是串联的，短板才决定能不能把活干完。
+编程、智能体、复杂工作流看这张，**只测工程能力链**，与文本榜零共享指标。权重：代码与终端 Agent 45%（FrontierCode 2.0 40%、LiveBench Coding 30%、Terminal-Bench v4.1 30%）、长程自主与自动化 25%（LiveBench Long-Horizon 40%、AutomationBench 35%、LiveBench Browser 25%）、科学与硬推理 30%（HLE Diamond 40%、CritPt v2 Hard 35%、FrontierPhysics 25%）。`Bottleneck` 列给出该行最低的域分——加权总分允许长板补偿短板，但真实 agent 任务是串联的，短板才决定能不能把活干完。
 
 <!--SNAPSHOT_GENERAL_START-->
-> 2026-11-22 数据（80 精选模型 -> 26 行；日期为上游抓取实际时点，stale 构建不刷新）。
-> 填补验证：FrontierCode 2.0 MAE=0.05 (>10%: 68.8%/32) ; LiveBench Coding MAE=5.43 (>10%: 19.4%/36) ; Terminal-Bench v4.0 MAE=0.08 (>10%: 72.2%/36) ; LiveBench Long-Horizon MAE=11.19 (>10%: 80.6%/36) ; AutomationBench MAE=0.09 (>10%: 58.3%/36) ; LiveBench Browser MAE=10.80 (>10%: 55.6%/36) ; HLE Diamond MAE=0.06 (>10%: 66.7%/36) ; CritPt v2 Hard MAE=0.06 (>10%: 53.1%/32) ; LiveBench Reasoning MAE=2.96 (>10%: 5.6%/36)
+> 2026-12-21 数据（91 精选模型 -> 31 行；日期为上游抓取实际时点，stale 构建不刷新）。
+> 填补验证：FrontierCode 2.0 MAE=0.04 (>10%: 55.0%/40) ; LiveBench Coding MAE=5.51 (>10%: 37.5%/32) ; Terminal-Bench v4.1 MAE=0.09 (>10%: 68.2%/44) ; LiveBench Long-Horizon MAE=9.90 (>10%: 78.1%/32) ; AutomationBench MAE=0.11 (>10%: 55.0%/40) ; LiveBench Browser MAE=13.53 (>10%: 56.2%/32) ; HLE Diamond MAE=0.05 (>10%: 61.4%/44) ; CritPt v2 Hard MAE=0.06 (>10%: 60.0%/40) ; FrontierPhysics MAE=0.04 (>10%: 80.6%/31)
 <!--SNAPSHOT_GENERAL_END-->
 
 <!--TOP15_GENERAL_START-->
 | # | Model | Creator | Vision | Score | Bottleneck | Imputed |
 |---|---|---|---|---|---|---|
-| 1 | claude-fable-5.2 | Anthropic | 👁️ | 85.4 | 80.6 | - |
-| 2 | gpt-6.2-astra | OpenAI | 👁️ | 84.1 | 78.6 | - |
-| 3 | gemini-4-neon | Google | 👁️ | 83.2 | 81.5 | - |
-| 4 | claude-opus-5.5 | Anthropic | 👁️ | 81.4 | 75.6 | - |
-| 5 | gemini-4-carbon | Google | 👁️ | 80.9 | 76.0 | - |
-| 6 | gpt-6.2-sol | OpenAI | 👁️ | 78.1 | 72.4 | - |
-| 7 | claude-sonnet-5.5 | Anthropic | 👁️ | 74.7 | 72.4 | - |
-| 8 | gpt-6.1-terra | OpenAI | 👁️ | 74.1 | 66.5 | - |
-| 9 | gemini-4-hydrogen | Google | 👁️ | 73.6 | 70.6 | - |
-| 10 | gemini-4-argon | Google | 👁️ | 68.9 | 63.4 | - |
-| 11 | kimi-k3.1-pro | Moonshot AI | 👁️ | 61.3 | 60.1 | - |
-| 12 | muse-wonder-1.0 | Meta | 👁️ | 60.8 | 57.3 | - |
-| 13 | qwen4-max | Alibaba | 👁️ | 60.8 | 56.6 | - |
-| 14 | claude-haiku-5.5 | Anthropic | 👁️ | 56.0 | 48.9 | - |
-| 15 | deepseek-v4.1-flash | DeepSeek | 👁️ | 53.3 | 45.9 | - |
+| 1 | gpt-6.3-astra | OpenAI | 👁️ | 82.9 | 78.7 | - |
+| 2 | claude-fable-5.2 | Anthropic | 👁️ | 82.7 | 74.8 | - |
+| 3 | gemini-4-neon | Google | 👁️ | 78.4 | 72.9 | - |
+| 4 | claude-opus-5.5 | Anthropic | 👁️ | 75.2 | 72.8 | - |
+| 5 | gemini-helium | Google | 👁️ | 72.9 | 67.4 | - |
+| 6 | gemini-4-carbon | Google | 👁️ | 72.8 | 71.5 | - |
+| 7 | gpt-6.2-sol | OpenAI | 👁️ | 72.0 | 71.0 | - |
+| 8 | claude-sonnet-5.5 | Anthropic | 👁️ | 69.3 | 68.1 | - |
+| 9 | gemini-4-hydrogen | Google | 👁️ | 67.0 | 63.1 | - |
+| 10 | gpt-6.1-terra | OpenAI | 👁️ | 66.7 | 63.3 | - |
+| 11 | minimax-m4 | MiniMax | 👁️ | 54.6 | 44.7 | - |
+| 12 | kimi-k3.1-pro | Moonshot AI | 👁️ | 51.5 | 42.4 | - |
+| 13 | deepseek-v4.1-flash | DeepSeek | 👁️ | 51.1 | 35.7 | - |
+| 14 | muse-wonder-1.0 | Meta | 👁️ | 50.9 | 48.0 | - |
+| 15 | mistral-5-flash | Mistral | 👁️ | 50.2 | 39.7 | - |
 <!--TOP15_GENERAL_END-->
 
 [完整排名 CSV](results/general_scored.csv)
@@ -72,28 +72,28 @@
 <!--TEXT_FRONTIER_END-->
 
 <!--SNAPSHOT_TEXT_START-->
-> 2026-11-22 数据（80 精选模型 -> 26 行；日期为上游抓取实际时点，stale 构建不刷新）。
-> 填补验证：EQ-Bench Creative Writing MAE=181.17 (>10%: 43.5%/46) ; LiveBench Design MAE=5.21 (>10%: 16.7%/36) ; AA-Briefcase MAE=130.88 (>10%: 38.9%/36) ; LiveBench Research MAE=4.89 (>10%: 8.3%/36) ; LiveBench Data Analysis MAE=6.21 (>10%: 25.0%/36) ; MLCR MAE=0.08 (>10%: 78.1%/32) ; LCR MAE=0.03 (>10%: 13.3%/30) ; Omniscience Accuracy MAE=0.13 (>10%: 68.8%/32) ; Omniscience Non-Halluc. MAE=0.22 (>10%: 84.4%/32)
+> 2026-12-21 数据（91 精选模型 -> 28 行；日期为上游抓取实际时点，stale 构建不刷新）。
+> 填补验证：AA-Briefcase MAE=122.89 (>10%: 27.3%/44) ; LiveBench Research MAE=5.55 (>10%: 15.6%/32) ; LiveBench Data Analysis MAE=4.78 (>10%: 9.4%/32)
 <!--SNAPSHOT_TEXT_END-->
 
 <!--TOP15_TEXT_START-->
 | # | Model | Creator | Vision | Score | Bottleneck | Imputed |
 |---|---|---|---|---|---|---|
-| 1 | claude-fable-5.2 | Anthropic | 👁️ | 86.3 | 72.7 | - |
-| 2 | gemini-4-neon | Google | 👁️ | 82.1 | 63.3 | - |
-| 3 | kimi-k3.1-pro | Moonshot AI | 👁️ | 82.0 | 61.8 | - |
-| 4 | gpt-6.2-astra | OpenAI | 👁️ | 81.8 | 65.6 | - |
-| 5 | claude-sonnet-5.5 | Anthropic | 👁️ | 79.7 | 60.9 | - |
-| 6 | gpt-6.2-sol | OpenAI | 👁️ | 78.8 | 62.4 | - |
-| 7 | claude-opus-5.5 | Anthropic | 👁️ | 78.1 | 64.3 | - |
-| 8 | gemini-4-carbon | Google | 👁️ | 75.2 | 51.0 | - |
-| 9 | muse-wonder-1.0 | Meta | 👁️ | 72.8 | 55.3 | - |
-| 10 | claude-haiku-5.5 | Anthropic | 👁️ | 72.6 | 53.4 | - |
-| 11 | gemini-4-hydrogen | Google | 👁️ | 72.6 | 42.2 | - |
-| 12 | gpt-6.1-terra | OpenAI | 👁️ | 72.4 | 62.2 | - |
-| 13 | grok-4.7 | xAI | 👁️ | 71.9 | 51.0 | - |
-| 14 | qwen4-max | Alibaba | 👁️ | 70.5 | 38.9 | - |
-| 15 | gemini-4-argon | Google | 👁️ | 63.8 | 43.3 | - |
+| 1 | claude-fable-5.2 | Anthropic | 👁️ | 84.0 | 66.7 | - |
+| 2 | gpt-6.3-astra | OpenAI | 👁️ | 79.9 | 56.1 | - |
+| 3 | kimi-k3.1-pro | Moonshot AI | 👁️ | 79.5 | 58.1 | - |
+| 4 | claude-sonnet-5.5 | Anthropic | 👁️ | 78.0 | 57.0 | - |
+| 5 | gemini-4-neon | Google | 👁️ | 77.7 | 63.3 | - |
+| 6 | gpt-6.2-sol | OpenAI | 👁️ | 77.1 | 57.7 | - |
+| 7 | claude-opus-5.5 | Anthropic | 👁️ | 76.1 | 62.4 | - |
+| 8 | minimax-m4 | MiniMax | 👁️ | 72.3 | 51.3 | - |
+| 9 | gpt-6.1-terra | OpenAI | 👁️ | 72.1 | 58.6 | - |
+| 10 | claude-haiku-5.5 | Anthropic | 👁️ | 71.7 | 50.8 | - |
+| 11 | ergo-1.0 | Amazon | - | 71.3 | 55.6 | - |
+| 12 | muse-wonder-1.0 | Meta | 👁️ | 70.3 | 55.3 | - |
+| 13 | mistral-5-flash | Mistral | 👁️ | 69.8 | 47.2 | - |
+| 14 | grok-4.7 | xAI | 👁️ | 69.5 | 51.0 | - |
+| 15 | gemini-4-hydrogen | Google | 👁️ | 68.9 | 42.2 | - |
 <!--TOP15_TEXT_END-->
 
 [完整排名 CSV](results/text_scored.csv)
@@ -103,28 +103,28 @@
 回答「买哪个套餐最划算」。行序跟通用榜一致——按性价比排会让便宜小模型霸榜，没有决策价值。各列含义：API $/1M 是官方按量混合价（含缓存命中假设）；套餐内 $/1M 是该厂商最优订阅折算后的等效价；倍率是每 1 元月费换到的 API 等价额度，70× 即 $1 月费约换 $70 额度；Value = 综合分 ÷ 套餐内 $/1M。套餐名就是官方购买链接，没有订阅制的厂商按 API 按量计费（1×）。
 
 <!--SNAPSHOT_VALUE_START-->
-> 2026-11-22 数据（80 精选模型 -> 26 行；日期为上游抓取实际时点，stale 构建不刷新）。
-> 填补验证：FrontierCode 2.0 MAE=0.05 (>10%: 68.8%/32) ; LiveBench Coding MAE=5.43 (>10%: 19.4%/36) ; Terminal-Bench v4.0 MAE=0.08 (>10%: 72.2%/36) ; LiveBench Long-Horizon MAE=11.19 (>10%: 80.6%/36) ; AutomationBench MAE=0.09 (>10%: 58.3%/36) ; LiveBench Browser MAE=10.80 (>10%: 55.6%/36) ; HLE Diamond MAE=0.06 (>10%: 66.7%/36) ; CritPt v2 Hard MAE=0.06 (>10%: 53.1%/32) ; LiveBench Reasoning MAE=2.96 (>10%: 5.6%/36)
+> 2026-12-21 数据（91 精选模型 -> 31 行；日期为上游抓取实际时点，stale 构建不刷新）。
+> 填补验证：FrontierCode 2.0 MAE=0.04 (>10%: 55.0%/40) ; LiveBench Coding MAE=5.51 (>10%: 37.5%/32) ; Terminal-Bench v4.1 MAE=0.09 (>10%: 68.2%/44) ; LiveBench Long-Horizon MAE=9.90 (>10%: 78.1%/32) ; AutomationBench MAE=0.11 (>10%: 55.0%/40) ; LiveBench Browser MAE=13.53 (>10%: 56.2%/32) ; HLE Diamond MAE=0.05 (>10%: 61.4%/44) ; CritPt v2 Hard MAE=0.06 (>10%: 60.0%/40) ; FrontierPhysics MAE=0.04 (>10%: 80.6%/31)
 <!--SNAPSHOT_VALUE_END-->
 
 <!--TOP15_VALUE_START-->
 | # | Model | Creator | Vision | Score | API $/1M | 套餐 | 月费 | 倍率 | 套餐内 $/1M | 套餐内 ¥/1M | Value |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | claude-fable-5.2 | Anthropic | 👁️ | 85.4 | 6.833 | API 按量 | - | 1× | 6.833 | 45.58 | 12.5 |
-| 2 | gpt-6.2-astra | OpenAI | 👁️ | 84.1 | 6.986 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.1 | 0.667 | 841.39 |
-| 3 | gemini-4-neon | Google | 👁️ | 83.2 | 2.62 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.152 | 1.014 | 547.51 |
-| 4 | claude-opus-5.5 | Anthropic | 👁️ | 81.4 | 3.493 | [Claude Ultra](https://claude.com/pricing) | $200 | 33× | 0.106 | 0.707 | 768.26 |
-| 5 | gemini-4-carbon | Google | 👁️ | 80.9 | 3.493 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.203 | 1.354 | 398.46 |
-| 6 | gpt-6.2-sol | OpenAI | 👁️ | 78.1 | 1.746 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.025 | 0.167 | 3123.89 |
-| 7 | claude-sonnet-5.5 | Anthropic | 👁️ | 74.7 | 1.746 | [Claude Ultra](https://claude.com/pricing) | $200 | 33× | 0.053 | 0.354 | 1410.27 |
-| 8 | gpt-6.1-terra | OpenAI | 👁️ | 74.1 | 0.873 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.012 | 0.08 | 6171.93 |
-| 9 | gemini-4-hydrogen | Google | 👁️ | 73.6 | 1.31 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.076 | 0.507 | 968.93 |
-| 10 | gemini-4-argon | Google | 👁️ | 68.9 | 3.493 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.203 | 1.354 | 339.23 |
-| 11 | kimi-k3.1-pro | Moonshot AI | 👁️ | 61.3 | 3.493 | [Kimi Allegro](https://www.kimi.com/membership/pricing) | $97.08 | 10.4× | 0.336 | 2.241 | 182.55 |
-| 12 | muse-wonder-1.0 | Meta | 👁️ | 60.8 | 3.493 | API 按量 | - | 1× | 3.493 | 23.3 | 17.4 |
-| 13 | qwen4-max | Alibaba | 👁️ | 60.8 | 0.86 | [Qwen Token Plan Lite](https://platform.qianwenai.com/pricing/token-plan) | $5.4 | 积分 | 0.86 | 5.737 | 70.74 |
-| 14 | claude-haiku-5.5 | Anthropic | 👁️ | 56.0 | 0.091 | API 按量 | - | 1× | 0.091 | 0.607 | 615.88 |
-| 15 | deepseek-v4.1-flash | DeepSeek | 👁️ | 53.3 | 0.21 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | 10× | 0.021 | 0.14 | 2540.08 |
+| 1 | gpt-6.3-astra | OpenAI | 👁️ | 82.9 | 6.986 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.1 | 0.67 | 828.9 |
+| 2 | claude-fable-5.2 | Anthropic | 👁️ | 82.7 | 6.833 | API 按量 | - | 1× | 6.833 | 45.773 | 12.1 |
+| 3 | gemini-4-neon | Google | 👁️ | 78.4 | 2.62 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.152 | 1.018 | 515.94 |
+| 4 | claude-opus-5.5 | Anthropic | 👁️ | 75.2 | 3.493 | [Claude Ultra](https://claude.com/pricing) | $200 | 33× | 0.106 | 0.71 | 709.17 |
+| 5 | gemini-helium | Google | 👁️ | 72.9 | 1.31 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.076 | 0.509 | 959.5 |
+| 6 | gemini-4-carbon | Google | 👁️ | 72.8 | 3.493 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.203 | 1.36 | 358.4 |
+| 7 | gpt-6.2-sol | OpenAI | 👁️ | 72.0 | 3.493 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.05 | 0.335 | 1440.4 |
+| 8 | claude-sonnet-5.5 | Anthropic | 👁️ | 69.3 | 1.746 | [Claude Ultra](https://claude.com/pricing) | $200 | 33× | 0.053 | 0.355 | 1306.68 |
+| 9 | gemini-4-hydrogen | Google | 👁️ | 67.0 | 1.31 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | 17.2× | 0.076 | 0.509 | 882.15 |
+| 10 | gpt-6.1-terra | OpenAI | 👁️ | 66.7 | 0.873 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | 70× | 0.012 | 0.08 | 5557.41 |
+| 11 | minimax-m4 | MiniMax | 👁️ | 54.6 | 0.571 | [MiniMax Max Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $16.5 | 66.3× | 0.009 | 0.06 | 6067.39 |
+| 12 | kimi-k3.1-pro | Moonshot AI | 👁️ | 51.5 | 3.493 | [Kimi Allegro](https://www.kimi.com/membership/pricing) | $97.08 | 10.4× | 0.336 | 2.251 | 153.15 |
+| 13 | deepseek-v4.1-flash | DeepSeek | 👁️ | 51.1 | 0.21 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | 10× | 0.021 | 0.141 | 2433.38 |
+| 14 | muse-wonder-1.0 | Meta | 👁️ | 50.9 | 3.493 | API 按量 | - | 1× | 3.493 | 23.399 | 14.58 |
+| 15 | mistral-5-flash | Mistral | 👁️ | 50.2 | 0.127 | [Mistral Pro](https://mistral.ai/pricing) | $14.99 | 1.7× | 0.075 | 0.502 | 669.73 |
 <!--TOP15_VALUE_END-->
 
 [完整排名 CSV](results/value_scored.csv)
@@ -155,56 +155,55 @@ Meta 反而算不了：官方公布了 Power 500M / Maximum 3B「Muse tokens/周
 <!--PLANS_GUIDE_START-->
 | # | 套餐 | 月费 | ¥/月 | 倍率 | 折扣 | ≈Token/月 | 最强模型（通用榜） | 模型分 | 套餐内 $/1M | Value |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [MiniMax Max Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $16.5 | ¥110 | 66.3× | 1.5% | 18亿+ | minimax-m3.1-flash (#17) | 48.9 | 0.002 | 28407.1 |
-| 2 | [MiniMax Ultra Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $65.1 | ¥434 | 66.3× | 1.5% | 71亿+ | minimax-m3.1-flash (#17) | 48.9 | 0.002 | 28407.1 |
-| 3 | [MiniMax Plus Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $6.8 | ¥45 | 53.7× | 1.9% | 6亿+ | minimax-m3.1-flash (#17) | 48.9 | 0.002 | 23061.7 |
-| 4 | [GLM Coding Plan Max](https://bigmodel.cn/glm-coding) | $149.7 | ¥999 | 34.4× | 2.9% | ≈29.3~58.6亿/月 | glm-5.3-flash (#20) | 43.2 | 0.003 | 13420.3 |
-| 5 | [GLM Coding Plan Pro](https://bigmodel.cn/glm-coding) | $74.7 | ¥498 | 29.6× | 3.4% | ≈12.6~25.1亿/月 | glm-5.3-flash (#20) | 43.2 | 0.004 | 11446.7 |
-| 6 | [GLM Coding Plan Lite](https://bigmodel.cn/glm-coding) | $16.4 | ¥109 | 22.4× | 4.5% | ≈2.1~4.2亿/月 | glm-5.3-flash (#20) | 43.2 | 0.005 | 8648.6 |
-| 7 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | ¥1334 | 70× | 1.4% | ≈20亿 | gpt-6.2-astra (#2) | 84.1 | 0.1 | 841.8 |
-| 8 | [Claude Ultra](https://claude.com/pricing) | $200 | ¥1334 | 33× | 3.0% | ≈19亿 | claude-opus-5.5 (#4) | 81.4 | 0.106 | 769.1 |
-| 9 | [Ollama Pro](https://ollama.com) | $20 | ¥133 | 3× | 33.3% | $60/月 API 用量 | deepseek-v4.1-flash (#15) | 53.3 | 0.07 | 761.5 |
-| 10 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | ¥1334 | 17.2× | 5.8% | ≈13亿 | gemini-4-neon (#3) | 83.2 | 0.152 | 546.6 |
-| 11 | [ChatGPT Pro 100](https://chatgpt.com/pricing) | $100 | ¥667 | 35× | 2.9% | ≈5亿 | gpt-6.2-astra (#2) | 84.1 | 0.2 | 420.9 |
-| 12 | [ChatGPT Plus](https://chatgpt.com/pricing) | $20 | ¥133 | 35× | 2.9% | ≈1亿 | gpt-6.2-astra (#2) | 84.1 | 0.2 | 420.9 |
-| 13 | [Claude Max](https://claude.com/pricing) | $100 | ¥667 | 16.6× | 6.0% | ≈5亿 | claude-opus-5.5 (#4) | 81.4 | 0.21 | 387.1 |
-| 14 | [Claude Pro](https://claude.com/pricing) | $20 | ¥133 | 16.5× | 6.1% | ≈0.9亿 | claude-opus-5.5 (#4) | 81.4 | 0.212 | 384.6 |
-| 15 | [MiMo Token Plan Max](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $100 | ¥667 | 1.3× | 79.0% | 820亿 Credits/月 | mimo-v2.6-pro (#18) | 48.4 | 0.134 | 360.4 |
-| 16 | [MiMo Token Plan Pro](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $50 | ¥334 | 1.2× | 82.6% | 380亿 Credits/月 | mimo-v2.6-pro (#18) | 48.4 | 0.14 | 344.5 |
-| 17 | [MiMo Token Plan Standard](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $16 | ¥107 | 1.1× | 91.4% | 110亿 Credits/月 | mimo-v2.6-pro (#18) | 48.4 | 0.155 | 311.4 |
-| 18 | [MiMo Token Plan Lite](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $6 | ¥40 | 1.1× | 94.0% | 41亿 Credits/月 | mimo-v2.6-pro (#18) | 48.4 | 0.16 | 302.9 |
-| 19 | [Google AI Ultra 5x](https://gemini.google/subscriptions/) | $99.99 | ¥667 | 8.6× | 11.6% | ≈3亿 | gemini-4-neon (#3) | 83.2 | 0.305 | 273.1 |
-| 20 | [SuperGrok Heavy](https://x.ai/pricing) | $300 | ¥2001 | 5.3× | 18.8% | ≈11亿 | grok-4.7 (#16) | 51.1 | 0.272 | 187.7 |
-| 21 | [SuperGrok](https://x.ai/pricing) | $30 | ¥200 | 5.3× | 18.8% | ≈1亿 | grok-4.7 (#16) | 51.1 | 0.272 | 187.7 |
-| 22 | [Kimi Allegro](https://www.kimi.com/membership/pricing) | $97.08 | ¥648 | 10.4× | 9.6% | 周240M uncached in/out | kimi-k3.1-pro (#11) | 61.3 | 0.336 | 182.2 |
-| 23 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | ¥185 | 10× | 10.0% | 每月最高 90,000 次请求 | kimi-k3.1-pro (#11) | 61.3 | 0.349 | 175.7 |
-| 24 | [火山方舟 Coding Plan Lite](https://www.volcengine.com) | $5.56 | ¥37 | 10× | 10.0% | 每月最高 18,000 次请求 | kimi-k3.1-pro (#11) | 61.3 | 0.349 | 175.5 |
-| 25 | [Mistral Pro](https://mistral.ai/pricing) | $14.99 | ¥100 | 1.7× | 58.8% | ≈0.6亿 | mistral-large-4 (#21) | 40.6 | 0.252 | 161.4 |
-| 26 | [Google AI Plus](https://gemini.google/subscriptions/) | $4.99 | ¥33 | 6.5× | 15.3% | ≈9M | gemini-4-argon (#10) | 68.9 | 0.536 | 128.5 |
-| 27 | [Command Code GOAT](https://commandcode.ai) | $10 | ¥67 | 7× | 14.3% | $70/月 API 用量 | kimi-k3.1-pro (#11) | 61.3 | 0.499 | 122.8 |
-| 28 | [R4 Coder Code Lite](https://r4.codes) | $10 | ¥67 | 6× | 16.7% | $60/月 API 用量 | kimi-k3.1-pro (#11) | 61.3 | 0.582 | 105.3 |
-| 29 | [OpenCode Go](https://opencode.ai/go) | $10 | ¥67 | 6× | 16.7% | $60/月（$60 档模型） | kimi-k3.1-pro (#11) | 61.3 | 0.583 | 105.1 |
-| 30 | [Google AI Pro](https://gemini.google/subscriptions/) | $19.99 | ¥133 | 3.3× | 30.8% | ≈0.2亿 | gemini-4-neon (#3) | 83.2 | 0.806 | 103.3 |
-| 31 | [Kimi Moderato](https://www.kimi.com/membership/pricing) | $13.75 | ¥92 | 4.9× | 20.5% | 周16M uncached in/out | kimi-k3.1-pro (#11) | 61.3 | 0.715 | 85.8 |
-| 32 | [Kimi 会员 Allegretto](https://www.kimi.com/membership/pricing) | $27.6 | ¥184 | 4.5× | 22.0% | ≈0.4亿 | kimi-k3.1-pro (#11) | 61.3 | 0.768 | 79.8 |
-| 33 | [Kimi Andante](https://www.kimi.com/membership/pricing) | $6.8 | ¥45 | 2.5× | 40.5% | 周4M uncached in/out | kimi-k3.1-pro (#11) | 61.3 | 1.415 | 43.3 |
-| 34 | [Factory Droid Pro](https://factory.ai) | $20 | ¥133 | 2.4× | 41.7% | 2000万标准token | gpt-6.2-astra (#2) | 84.1 | 2.913 | 28.9 |
-| 35 | [GitHub Copilot Max](https://github.com/features/copilot/plans) | $100 | ¥667 | 2× | 50.0% | ≈0.3亿 | gpt-6.2-astra (#2) | 84.1 | 3.493 | 24.1 |
-| 36 | [Trae Pro](https://www.trae.ai) | $10 | ¥67 | 2× | 50.0% | $20 基础用量 | gpt-6.2-astra (#2) | 84.1 | 3.493 | 24.1 |
-| 37 | [Cursor Ultra](https://cursor.com/pricing) | $200 | ¥1334 | 2× | 50.0% | $400 API 用量 | gpt-6.2-astra (#2) | 84.1 | 3.493 | 24.1 |
-| 38 | [GitHub Copilot Pro+](https://github.com/features/copilot/plans) | $39 | ¥260 | 1.8× | 55.7% | ≈0.1亿 | gpt-6.2-astra (#2) | 84.1 | 3.891 | 21.6 |
-| 39 | [Windsurf Pro](https://codeium.com/windsurf) | $15 | ¥100 | 1.7× | 60.0% | 500 prompt credits/月 | gpt-6.2-astra (#2) | 84.1 | 4.192 | 20.1 |
-| 40 | [GitHub Copilot Pro](https://github.com/features/copilot/plans) | $10 | ¥67 | 1.5× | 66.7% | ≈2M | gpt-6.2-astra (#2) | 84.1 | 4.66 | 18.0 |
-| 41 | [Cursor Pro+](https://cursor.com/pricing) | $60 | ¥400 | 1.2× | 85.7% | $70 API 用量 | gpt-6.2-astra (#2) | 84.1 | 5.988 | 14.0 |
+| 1 | [MiniMax Max Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $16.5 | ¥111 | 66.3× | 1.5% | 18亿+ | minimax-m4 (#11) | 54.6 | 0.009 | 6332.6 |
+| 2 | [MiniMax Ultra Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $65.1 | ¥436 | 66.3× | 1.5% | 71亿+ | minimax-m4 (#11) | 54.6 | 0.009 | 6332.6 |
+| 3 | [MiniMax Plus Token Plan](https://platform.minimaxi.com/subscribe/token-plan) | $6.8 | ¥46 | 53.7× | 1.9% | 6亿+ | minimax-m4 (#11) | 54.6 | 0.011 | 5141.0 |
+| 4 | [GLM Coding Plan Max](https://bigmodel.cn/glm-coding) | $149.7 | ¥1003 | 34.4× | 2.9% | ≈29.3~58.6亿/月 | glm-5.4 (#19) | 48.4 | 0.028 | 1706.5 |
+| 5 | [GLM Coding Plan Pro](https://bigmodel.cn/glm-coding) | $74.7 | ¥500 | 29.6× | 3.4% | ≈12.6~25.1亿/月 | glm-5.4 (#19) | 48.4 | 0.033 | 1455.6 |
+| 6 | [GLM Coding Plan Lite](https://bigmodel.cn/glm-coding) | $16.4 | ¥110 | 22.4× | 4.5% | ≈2.1~4.2亿/月 | glm-5.4 (#19) | 48.4 | 0.044 | 1099.8 |
+| 7 | [ChatGPT Pro 200](https://chatgpt.com/pricing) | $200 | ¥1340 | 70× | 1.4% | ≈20亿 | gpt-6.3-astra (#1) | 82.9 | 0.1 | 829.8 |
+| 8 | [Ollama Pro](https://ollama.com) | $20 | ¥134 | 3× | 33.3% | $60/月 API 用量 | deepseek-v4.1-flash (#13) | 51.1 | 0.07 | 730.1 |
+| 9 | [Claude Ultra](https://claude.com/pricing) | $200 | ¥1340 | 33× | 3.0% | ≈19亿 | claude-opus-5.5 (#4) | 75.2 | 0.106 | 710.5 |
+| 10 | [Mistral Pro](https://mistral.ai/pricing) | $14.99 | ¥100 | 1.7× | 58.8% | ≈2亿 | mistral-5-flash (#15) | 50.2 | 0.075 | 672.5 |
+| 11 | [Command Code GOAT](https://commandcode.ai) | $10 | ¥67 | 7× | 14.3% | $70/月 API 用量 | minimax-m4 (#11) | 54.6 | 0.082 | 669.2 |
+| 12 | [Google AI Ultra 20x](https://gemini.google/subscriptions/) | $199.99 | ¥1340 | 17.2× | 5.8% | ≈13亿 | gemini-4-neon (#3) | 78.4 | 0.152 | 515.0 |
+| 13 | [ChatGPT Pro 100](https://chatgpt.com/pricing) | $100 | ¥670 | 35× | 2.9% | ≈5亿 | gpt-6.3-astra (#1) | 82.9 | 0.2 | 414.9 |
+| 14 | [ChatGPT Plus](https://chatgpt.com/pricing) | $20 | ¥134 | 35× | 2.9% | ≈1亿 | gpt-6.3-astra (#1) | 82.9 | 0.2 | 414.9 |
+| 15 | [Claude Max](https://claude.com/pricing) | $100 | ¥670 | 16.6× | 6.0% | ≈5亿 | claude-opus-5.5 (#4) | 75.2 | 0.21 | 357.6 |
+| 16 | [Claude Pro](https://claude.com/pricing) | $20 | ¥134 | 16.5× | 6.1% | ≈0.9亿 | claude-opus-5.5 (#4) | 75.2 | 0.212 | 355.3 |
+| 17 | [MiMo Token Plan Max](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $100 | ¥670 | 1.3× | 79.0% | 820亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.134 | 282.9 |
+| 18 | [MiMo Token Plan Pro](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $50 | ¥335 | 1.2× | 82.6% | 380亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.14 | 270.5 |
+| 19 | [Google AI Ultra 5x](https://gemini.google/subscriptions/) | $99.99 | ¥670 | 8.6× | 11.6% | ≈3亿 | gemini-4-neon (#3) | 78.4 | 0.305 | 257.3 |
+| 20 | [MiMo Token Plan Standard](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $16 | ¥107 | 1.1× | 91.4% | 110亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.155 | 244.5 |
+| 21 | [MiMo Token Plan Lite](https://mimo.mi.com/docs/zh-CN/price/token-plan) | $6 | ¥40 | 1.1× | 94.0% | 41亿 Credits/月 | mimo-v2.6-pro (#24) | 38.0 | 0.16 | 237.8 |
+| 22 | [Kimi Allegro](https://www.kimi.com/membership/pricing) | $97.08 | ¥650 | 10.4× | 9.6% | 周240M uncached in/out | kimi-k3.1-pro (#12) | 51.5 | 0.336 | 153.1 |
+| 23 | [SuperGrok Heavy](https://x.ai/pricing) | $300 | ¥2010 | 5.3× | 18.8% | ≈11亿 | grok-4.7 (#22) | 41.3 | 0.272 | 151.7 |
+| 24 | [SuperGrok](https://x.ai/pricing) | $30 | ¥201 | 5.3× | 18.8% | ≈1亿 | grok-4.7 (#22) | 41.3 | 0.272 | 151.7 |
+| 25 | [火山方舟 Coding Plan Pro](https://www.volcengine.com) | $27.78 | ¥186 | 10× | 10.0% | 每月最高 90,000 次请求 | kimi-k3.1-pro (#12) | 51.5 | 0.349 | 147.6 |
+| 26 | [火山方舟 Coding Plan Lite](https://www.volcengine.com) | $5.56 | ¥37 | 10× | 10.0% | 每月最高 18,000 次请求 | kimi-k3.1-pro (#12) | 51.5 | 0.349 | 147.4 |
+| 27 | [OpenCode Go](https://opencode.ai/go) | $10 | ¥67 | 1.5× | 66.8% | $60/月（$60 档模型） | minimax-m4 (#11) | 54.6 | 0.381 | 143.1 |
+| 28 | [Google AI Pro](https://gemini.google/subscriptions/) | $19.99 | ¥134 | 3.3× | 30.8% | ≈0.2亿 | gemini-4-neon (#3) | 78.4 | 0.806 | 97.3 |
+| 29 | [R4 Coder Code Lite](https://r4.codes) | $10 | ¥67 | 6× | 16.7% | $60/月 API 用量 | kimi-k3.1-pro (#12) | 51.5 | 0.582 | 88.4 |
+| 30 | [Kimi Moderato](https://www.kimi.com/membership/pricing) | $13.75 | ¥92 | 4.9× | 20.5% | 周16M uncached in/out | kimi-k3.1-pro (#12) | 51.5 | 0.715 | 72.1 |
+| 31 | [Kimi 会员 Allegretto](https://www.kimi.com/membership/pricing) | $27.6 | ¥185 | 4.5× | 22.0% | ≈0.4亿 | kimi-k3.1-pro (#12) | 51.5 | 0.768 | 67.0 |
+| 32 | [Kimi Andante](https://www.kimi.com/membership/pricing) | $6.8 | ¥46 | 2.5× | 40.5% | 周4M uncached in/out | kimi-k3.1-pro (#12) | 51.5 | 1.415 | 36.4 |
+| 33 | [Factory Droid Pro](https://factory.ai) | $20 | ¥134 | 2.4× | 41.7% | 2000万标准token | gpt-6.3-astra (#1) | 82.9 | 2.913 | 28.5 |
+| 34 | [GitHub Copilot Max](https://github.com/features/copilot/plans) | $100 | ¥670 | 2× | 50.0% | ≈0.3亿 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
+| 35 | [Trae Pro](https://www.trae.ai) | $10 | ¥67 | 2× | 50.0% | $20 基础用量 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
+| 36 | [Cursor Ultra](https://cursor.com/pricing) | $200 | ¥1340 | 2× | 50.0% | $400 API 用量 | gpt-6.3-astra (#1) | 82.9 | 3.493 | 23.7 |
+| 37 | [GitHub Copilot Pro+](https://github.com/features/copilot/plans) | $39 | ¥261 | 1.8× | 55.7% | ≈0.1亿 | gpt-6.3-astra (#1) | 82.9 | 3.891 | 21.3 |
+| 38 | [Windsurf Pro](https://codeium.com/windsurf) | $15 | ¥100 | 1.7× | 60.0% | 500 prompt credits/月 | gpt-6.3-astra (#1) | 82.9 | 4.192 | 19.8 |
+| 39 | [GitHub Copilot Pro](https://github.com/features/copilot/plans) | $10 | ¥67 | 1.5× | 66.7% | ≈2M | gpt-6.3-astra (#1) | 82.9 | 4.66 | 17.8 |
+| 40 | [Cursor Pro+](https://cursor.com/pricing) | $60 | ¥402 | 1.2× | 85.7% | $70 API 用量 | gpt-6.3-astra (#1) | 82.9 | 5.988 | 13.8 |
 | | *—— 以下为积分/任务制套餐（官方未公布 Credits→token 换算，不参与倍率排序）——* | | | | | | | | | |
-| 42 | [Qwen Token Plan Lite](https://platform.qianwenai.com/pricing/token-plan) | $5.4 | ¥36 | - | - | 2,500 Credits/7天 | qwen4-max (#13) | 60.8 | 0.86 | 70.7 |
-| 43 | [WorkBuddy 标准版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $13.8 | ¥92 | - | - | ≈1600万/月 | kimi-k3.1-pro (#11) | 61.3 | 3.493 | 17.5 |
-| 44 | [Qwen Token Plan Standard](https://platform.qianwenai.com/pricing/token-plan) | $19.3 | ¥129 | - | - | 10,000 Credits/7天 | qwen4-max (#13) | 60.8 | 0.86 | 70.7 |
-| 45 | [Poe Premium](https://poe.com) | $19.99 | ¥133 | - | - | 660,000 计算积分/月 | gpt-6.2-astra (#2) | 84.1 | 6.986 | 12.0 |
-| 46 | [Cursor Pro](https://cursor.com/pricing) | $20 | ¥133 | - | - | $20 API 用量 | gpt-6.2-astra (#2) | 84.1 | 6.986 | 12.0 |
-| 47 | [WorkBuddy 高级版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $27.6 | ¥184 | - | - | ≈3700万/月 | kimi-k3.1-pro (#11) | 61.3 | 3.493 | 17.5 |
-| 48 | [Qwen Token Plan Pro](https://platform.qianwenai.com/pricing/token-plan) | $69.3 | ¥462 | - | - | 40,000 Credits/7天 | qwen4-max (#13) | 60.8 | 0.86 | 70.7 |
-| 49 | [WorkBuddy 旗舰版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $138.8 | ¥926 | - | - | ≈2亿/月 | kimi-k3.1-pro (#11) | 61.3 | 3.493 | 17.5 |
+| 41 | [Qwen Token Plan Lite](https://platform.qianwenai.com/pricing/token-plan) | $5.4 | ¥36 | - | - | 2,500 Credits/7天 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 42 | [WorkBuddy 标准版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $13.8 | ¥92 | - | - | ≈1600万/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
+| 43 | [Qwen Token Plan Standard](https://platform.qianwenai.com/pricing/token-plan) | $19.3 | ¥129 | - | - | 10,000 Credits/7天 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 44 | [Poe Premium](https://poe.com) | $19.99 | ¥134 | - | - | 660,000 计算积分/月 | gpt-6.3-astra (#1) | 82.9 | 6.986 | 11.9 |
+| 45 | [Cursor Pro](https://cursor.com/pricing) | $20 | ¥134 | - | - | $20 API 用量 | gpt-6.3-astra (#1) | 82.9 | 6.986 | 11.9 |
+| 46 | [WorkBuddy 高级版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $27.6 | ¥185 | - | - | ≈3700万/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
+| 47 | [Qwen Token Plan Pro](https://platform.qianwenai.com/pricing/token-plan) | $69.3 | ¥464 | - | - | 40,000 Credits/7天 | qwen4-max (#16) | 49.1 | 0.86 | 57.1 |
+| 48 | [WorkBuddy 旗舰版](https://www.workbuddy.cn/docs/workbuddy/Pricing) | $138.8 | ¥930 | - | - | ≈2亿/月 | minimax-m4 (#11) | 54.6 | 0.571 | 95.6 |
 <!--PLANS_GUIDE_END-->
 
 ---
@@ -216,7 +215,7 @@ Meta 反而算不了：官方公布了 Power 500M / Maximum 3B「Muse tokens/周
 | [LiveBench](https://livebench.ai) | 编码 / 长程工程 / 浏览器 Agent / 推理 / 数据分析 / 研究 / 设计 | Abacus.AI + 学界 | ✅ 半年刷新 |
 | [LiveBench 2.0 Long-Horizon](https://livebench.ai) | 长程复杂工程 agent（替代已停更的 DeepSWE） | LiveBench 官方 | ✅ 实测无污染 |
 | [EQ-Bench](https://eqbench.com) | 创意写作 | 独立（LLM-judge） | ⚠️ 主观维度 |
-| [Artificial Analysis](https://artificialanalysis.ai) | 前沿代码难题 (FrontierCode 2.0) / 真实终端操作 (Terminal-Bench v4.0) / 企业业务自动化 (AutomationBench) / 博士级科学 (HLE Diamond) / 科研批判 (CritPt v2 Hard) / 专业案头 (Briefcase) / 长上下文与事实抗伪 (LCR / MLCR / Omniscience) | 独立评测机构 | ✅ 第三方统一跑分 |
+| [Artificial Analysis](https://artificialanalysis.ai) | 前沿代码难题 (FrontierCode 2.0) / 真实终端操作 (Terminal-Bench v4.1) / 企业业务自动化 (AutomationBench) / 博士级科学 (HLE Diamond) / 科研批判 (CritPt v2 Hard) / 前沿物理 (FrontierPhysics) / 专业案头 (Briefcase) / 长上下文与事实抗伪 (LCR / MLCR / Omniscience) | 独立评测机构 | ✅ 第三方统一跑分 |
 | [Frankfurter](https://frankfurter.dev) | USD→CNY 汇率（ECB 官方） | 开源 | — |
 
 ## 权重与打分

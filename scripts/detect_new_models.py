@@ -93,6 +93,9 @@ def _norm_candidates(slug):
     nobase = re.sub(r"[-.]0$", "", nobase)
 
     bases = {s, base, nobase}
+    # 版本号中间的 .0 分量（mistral-5-0-flash ↔ mistral-5-flash）
+    for b in list(bases):
+        bases.add(re.sub(r"(?<=\d)[.-]0(?=[.-][a-z])", "", b))
 
     # 针对类似 nemotron-super-vl-3.5 vs nemotron-3-5-super-vl 的版本位置调换
     swapped = set()
@@ -255,7 +258,7 @@ STRIP_SUFFIXES = (
 )
 
 # AA Creator 名 -> registry 惯用名
-CREATOR_FIXUPS = {"Z AI": "Z.AI", "Kimi": "Moonshot AI", "SpaceXAI": "xAI"}
+CREATOR_FIXUPS = {"Z AI": "Z.AI", "Z.ai": "Z.AI", "Kimi": "Moonshot AI", "SpaceXAI": "xAI"}
 
 # 无 AA 数据时的 creator 前缀推断（长前缀优先，匹配不上则 Unknown）
 PREFIX_CREATORS = {

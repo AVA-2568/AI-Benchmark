@@ -3,7 +3,7 @@
     "code_agent": [
       "FrontierCode 2.0",
       "LiveBench Coding",
-      "Terminal-Bench v4.0"
+      "Terminal-Bench v4.1"
     ],
     "long_horizon_automation": [
       "LiveBench Long-Horizon",
@@ -13,7 +13,7 @@
     "hard_reasoning": [
       "HLE Diamond",
       "CritPt v2 Hard",
-      "LiveBench Reasoning"
+      "FrontierPhysics"
     ],
     "creative_writing": [
       "EQ-Bench Creative Writing",
@@ -36,13 +36,13 @@
   "imputation_pool": [
     "FrontierCode 2.0",
     "LiveBench Coding",
-    "Terminal-Bench v4.0",
+    "Terminal-Bench v4.1",
     "LiveBench Long-Horizon",
     "AutomationBench",
     "LiveBench Browser",
     "HLE Diamond",
     "CritPt v2 Hard",
-    "LiveBench Reasoning",
+    "FrontierPhysics",
     "EQ-Bench Creative Writing",
     "LiveBench Design",
     "AA-Briefcase",
@@ -62,7 +62,7 @@
       0,
       100
     ],
-    "Terminal-Bench v4.0": [
+    "Terminal-Bench v4.1": [
       0,
       1
     ],
@@ -86,9 +86,9 @@
       0,
       0.8
     ],
-    "LiveBench Reasoning": [
+    "FrontierPhysics": [
       0,
-      100
+      0.3
     ],
     "EQ-Bench Creative Writing": [
       1400,
@@ -146,7 +146,7 @@
               "sub_weight": 0.3
             },
             {
-              "name": "Terminal-Bench v4.0",
+              "name": "Terminal-Bench v4.1",
               "sub_weight": 0.3
             }
           ]
@@ -182,7 +182,7 @@
               "sub_weight": 0.35
             },
             {
-              "name": "LiveBench Reasoning",
+              "name": "FrontierPhysics",
               "sub_weight": 0.25
             }
           ]
@@ -275,7 +275,7 @@
               "sub_weight": 0.3
             },
             {
-              "name": "Terminal-Bench v4.0",
+              "name": "Terminal-Bench v4.1",
               "sub_weight": 0.3
             }
           ]
@@ -311,7 +311,7 @@
               "sub_weight": 0.35
             },
             {
-              "name": "LiveBench Reasoning",
+              "name": "FrontierPhysics",
               "sub_weight": 0.25
             }
           ]

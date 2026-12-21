@@ -87,7 +87,7 @@ def test_run_sentinel_disappeared_column():
     # one sentinel field entirely None -> below FIELD_RATE_MIN
     rows = [_sentinel_row(f"M{i}") for i in range(900)]
     for r in rows:
-        r["model"]["terminalBench40"] = None
+        r["model"]["terminalBench41"] = None
     with pytest.raises(AssertionError, match="字段哨兵触发"):
         parse_aa.run_sentinel(rows)
 
@@ -153,6 +153,7 @@ def test_new_score_fields_are_pulled():
     cols, _ = parse_aa.build_cols([{"label": "A", "model": {"scores": {}}}])
     names = {c[0] for c in cols}
     for col in ("FrontierCode 2.0", "HLE Diamond", "CritPt v2 Hard",
+                "FrontierPhysics", "Terminal-Bench v4.1",
                 "MLCR", "Terminal-Bench Science"):
         assert col in names
 
@@ -219,7 +220,7 @@ def test_field_rates_scores_dict():
     new_scores = {
         "gdpval-aa-normalized": 1200.0,
         "terminalbench-hard": 0.5,
-        "terminalbench-4-0": 0.6,
+        "terminalbench-4-1": 0.6,
         "scicode": 0.7,
         "artificial-analysis-long-context-reasoning": 0.8,
         "ifbench": 0.6,

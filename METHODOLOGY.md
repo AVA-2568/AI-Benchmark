@@ -6,14 +6,14 @@
 
 ### 模型池：主流旗舰精选
 
-榜单严格执行**高真值准入门槛治理**，只收录国际 + 国内主流在售前沿旗舰（当前 75 个当季核心模型，拒绝过度回归推断，实测真值率达 95%+），全量下架已弃用或实测缺失率 >50% 的历史退役条目。模型池定义在 [`scripts/model_registry.json`](scripts/model_registry.json)：
+榜单严格执行**高真值准入门槛治理**，只收录国际 + 国内主流在售前沿旗舰（当前 91 个当季核心模型，拒绝过度回归推断；通用榜 30/31 行全实测），全量下架已弃用或实测缺失率 >50% 的历史退役条目。模型池定义在 [`scripts/model_registry.json`](scripts/model_registry.json)：
 
-- **国际**：OpenAI（GPT-6/5.6/5.5/5.4/5.2）、Anthropic（Claude Fable 5 / Opus 5 / Opus 4.x / Sonnet）、Google（Gemini 3.x）、xAI（Grok 4.x/Build）、Meta（Muse Spark）、Thinking Machines（Inkling）
-- **国内**：DeepSeek（V4）、Kimi（K3/K2.6/K2.7）、Qwen（3.8/3.7/3.6）、GLM（5.3/5.2）、MiniMax（M3）、Xiaomi（MiMo）、Tencent（Hy）
+- **国际**：OpenAI（GPT-6.x / 6 / 5.x）、Anthropic（Claude Fable 5.x / Opus 5.x / Opus 4.x / Sonnet / Haiku）、Google（Gemini 4.x / 3.x）、xAI（Grok 4.x）、Meta（Muse Wonder / Ember / Spark）、Thinking Machines（Inkling 2）、Mistral（Large 4 / 5 Flash / 5 Nano）、Amazon（Ergo）、NVIDIA（Nemotron）
+- **国内**：DeepSeek（V4 / V4.1）、Kimi（K3.x / K2.x）、Qwen（Qwen4 / 3.8 / 3.7 / 3.6）、GLM（5.4 / 5.3 / 5.2）、MiniMax（M4 / M3.x）、Xiaomi（MiMo）、Tencent（Hy）、StepFun（Step 5）
 
-**为什么是精选而非全量**：AA 的 1000+ 模型里 90% 是重复变体（同一模型不同推理档）、长尾小厂、已弃用条目。精选池让覆盖率更高（18 个池指标的真值覆盖 31–46/75：LiveBench 系 31/75、AA 系 33–38/75、EQ-Bench 46/75）、填补更少、分数更「实」。停更的 DeepSWE 已淘汰，长程工程位置由 LiveBench 2.0 Long-Horizon 实测承担。
+**为什么是精选而非全量**：AA 的 1000+ 模型里 90% 是重复变体（同一模型不同推理档）、长尾小厂、已弃用条目。精选池让覆盖率更高（18 个池指标的真值覆盖 26–49/91：LiveBench 系 32/91、AA 系 26–44/91、EQ-Bench 49/91）、填补更少、分数更「实」。停更的 DeepSWE 已淘汰，长程工程位置由 LiveBench 2.0 Long-Horizon 实测承担。
 
-> 覆盖率数字随上游 release 变动。2026-11 起 LiveBench 只开放最新 release（34 个模型）且 v1 补充口径下线，因此 LB 系覆盖从 70/73 降到 31/75；落榜模型不是被删，而是**未达上榜门槛**（见「上榜门槛：每个领域最多缺 1 个基准值」）。
+> 覆盖率数字随上游 release 变动。2026-11 起 LiveBench 只开放最新 release（当前 34 个模型）且 v1 补充口径下线，LB 系覆盖从 70/73 降到 32/91；落榜模型不是被删，而是**未达上榜门槛**（见「上榜门槛：每个领域最多缺 1 个基准值」）。2026-12 上游 AA 又移除了 `gpt-6-2-astra`、`glm-5-3` 等 12 个旧 slug，对应模型 AA 指标全空后同样因门槛落榜。
 
 ### 数据源（3 个评测源 + 汇率 + 模态元数据，全部公开可抓）
 
@@ -21,7 +21,7 @@
 |---|---|---|---|
 | LiveBench 2.0 | Coding / Long-Horizon / Browser / Reasoning / Data Analysis / Research / Design | Abacus.AI + 学界 | `data/<release>/table.csv`（**只取最新 release**；一行一模型、无 effort 后缀，行带 `release` 标记） |
 | EQ-Bench | Creative Writing Elo | 独立 | `creative_writing.js` 内嵌 CSV |
-| Artificial Analysis | FrontierCode 2.0 / Terminal-Bench v4.0 / AA-Briefcase / AutomationBench / LCR / MLCR / Omniscience Accuracy / HLE Diamond / CritPt v2 Hard + 官方牌价 | 独立评测机构 | RSC 流（三级解析链，兼容 initialRows 与 scores 体系） |
+| Artificial Analysis | FrontierCode 2.0 / Terminal-Bench v4.1 / AA-Briefcase / AutomationBench / LCR / MLCR / Omniscience Accuracy / HLE Diamond / CritPt v2 Hard / FrontierPhysics + 官方牌价 | 独立评测机构 | RSC 流（三级解析链，兼容 initialRows 与 scores 体系） |
 | Frankfurter | USD→CNY 汇率（ECB 官方） | 开源 | v2 rates API（备源 open.er-api.com） |
 | OpenRouter | 视觉模态元数据（`vision` 字段） | 开源聚合 | `/api/v1/models`（仅元数据，不参与评分） |
 
@@ -122,7 +122,7 @@ FAIL（算术硬伤 / 档位额度反降 / 字段缺失）使脚本 exit 1。离
 
 ### 上榜门槛：每个领域最多缺 1 个基准值
 
-每个领域由 2–3 个基准值构成（如通用榜「代码与终端 Agent」= FrontierCode 2.0 + LiveBench Coding + Terminal-Bench v4.0，来自 AA 与 LiveBench 两个源）。数据缺口的容忍度按**领域内缺失的基准值个数**计算，而不是按数据源个数：
+每个领域由 2–3 个基准值构成（如通用榜「代码与终端 Agent」= FrontierCode 2.0 + LiveBench Coding + Terminal-Bench v4.1，来自 AA 与 LiveBench 两个源）。数据缺口的容忍度按**领域内缺失的基准值个数**计算，而不是按数据源个数：
 
 - **域内缺 1 个** → 可回测：由同域其他基准的岭回归填补，仍上榜。前提是该域有 ≥ 3 个指标——2 指标域缺的那个**不填补**，直接不参与评分（见 [ADR-0011](docs/adr/0011-short-domain-no-imputation.md)）。
 - **域内缺 2 个**（或单基准域缺这唯一一个）→ 该行不上榜。纸面证据不足时，补出来的是「猜」不是「测」。
@@ -130,7 +130,7 @@ FAIL（算术硬伤 / 档位额度反降 / 字段缺失）使脚本 exit 1。离
 
 > ADR-0007 曾允许「域内缺 2 个但缺口指标域内 R² ≥ 0.85」放行，实测本季从未生效（池内最高 R² 为 CritPt v2 Hard 0.776 < 0.85，有/无放宽均为 26 行），2026-11-13 已连同配置、代码、测试一并移除，门槛回到 ADR-0006 的无例外语义。见 [ADR-0006](docs/adr/0006-per-domain-missing-cap.md)、[ADR-0007](docs/adr/0007-r2-gated-domain-gate-relax.md)。
 
-当前效果（重铸后）：75 个池模型中 **26 个达标**（三榜均 26 行）；通用榜 **26/26 行全实测**。文本榜 26 行里 EQ-Bench 有实测的只有 9 行，其余 17 行该指标留空、不参与评分，由同域的 LiveBench Design 单独承担「创意写作与文档表现」域（2 指标域不填补，见 [ADR-0011](docs/adr/0011-short-domain-no-imputation.md)）。与重铸前相比，通用榜 Top5 首尾分差 7.4 → 9.2、全榜标准差 15.5 → 20.1，两榜排名 Spearman 0.928 → 0.884。门槛的作用是把证据不足的模型挡在榜外，而不是靠填补把行数撑满。
+当前效果（2026-12 维护后）：91 个池模型中 **31 个达标**（通用榜 / 性价比榜 31 行，文本榜 28 行）；通用榜 30/31 行全实测（仅 `minimax-m3.1-flash` 缺 FrontierPhysics 一项，由域内回归填补）。文本榜 28 行里 EQ-Bench 有实测的只有 8 行，其余 20 行该指标留空、不参与评分，由同域的 LiveBench Design 单独承担「创意写作与文档表现」域（2 指标域不填补，见 [ADR-0011](docs/adr/0011-short-domain-no-imputation.md)）。与 2026-11 重铸时相比，通用榜 Top5 首尾分差 9.2 → 10.0、全榜标准差 20.1 → 17.88，两榜排名 Spearman 0.884 → 0.785。门槛的作用是把证据不足的模型挡在榜外，而不是靠填补把行数撑满。
 
 
 ### 两榜重铸：零共享指标的能力链（ADR-0009）
@@ -141,9 +141,11 @@ FAIL（算术硬伤 / 档位额度反降 / 字段缺失）使脚本 exit 1。离
 - **文本榜 = 内容生产能力链**：4 个域、9 个指标，AA + LiveBench + EQ-Bench。
 - 两榜**零共享评分指标**，各自独立打分；不引用任何上游综合分（AA Intelligence Index / LiveBench 总榜），也不拿一张榜的结论去定义另一张。任何指标入池、替换或权重调整都必须同时在两榜数据上验证，不以单一榜单的结论为准。
 
-**为什么换掉三个基准**：旧指标在头部已饱和——以本季 26 个上榜模型计，Terminal-Bench v4.0 的 Top10 标准差只有 4.4 分、HLE 7.2 分、Omniscience Index 9.1 分，而填补 MAE 分别达 6.4 / 3.9 / 17.5 分，头部名次实际落在噪声里。AA 已拉取但未入池的同构难版在头部区分度显著更高：FrontierCode 2.0（Top10 sd 16.3）、HLE Diamond（16.1）、Omniscience Accuracy（13.8）。三者是**替换**而非叠加，池指标数保持 18、不构成重复计权；其中 Omniscience Accuracy 与 Omniscience Non-Halluc. 的 r 仅 -0.066，是真正独立的一维。
+**为什么换掉三个基准**：旧指标在头部已饱和——以 2026-11 重铸时的 26 个上榜模型计，Terminal-Bench v4.0 的 Top10 标准差只有 4.4 分、HLE 7.2 分、Omniscience Index 9.1 分，而填补 MAE 分别达 6.4 / 3.9 / 17.5 分，头部名次实际落在噪声里。AA 已拉取但未入池的同构难版在头部区分度显著更高：FrontierCode 2.0（Top10 sd 16.3）、HLE Diamond（16.1）、Omniscience Accuracy（13.8）。三者是**替换**而非叠加，池指标数保持 18、不构成重复计权；其中 Omniscience Accuracy 与 Omniscience Non-Halluc. 的 r 仅 -0.066，是真正独立的一维。
 
 > 已知妥协：FrontierCode 2.0 与 LiveBench Long-Horizon 的 r=0.944，二者分属「代码与终端 Agent」与「长程自主与自动化」两域，存在同源重复计权。保留是因为前者测难题代码上限、后者测长程工程耐力，且长程域权重仅 25%。ADR-0008 否决的是「已有 LB Long-Horizon 时再叠加 FrontierCode 2.0」，与本处的分域共存不是同一情形。
+
+> 2026-12 维护：`LiveBench Reasoning` 因同样原因（31 行口径 Top10 sd 仅 0.73 分）被 AA 新基准 `FrontierPhysics` 替换（Top10 sd 19.1 分，与同域 HLE Diamond / CritPt 相关 0.849 / 0.741，低于现有 HLE–CritPt 的 0.933）；`Terminal-Bench v4.0` 随上游升级换为 v4.1（覆盖 66% → 83%，通用榜 31 行由 7 个填补降为 0）。见 [ADR-0013](docs/adr/0013-maintenance-2026-12-benchmark-swaps.md)。
 
 #### 通用榜 General（工程能力链，3 域）
 
@@ -151,13 +153,13 @@ FAIL（算术硬伤 / 档位额度反降 / 字段缺失）使脚本 exit 1。离
 |---|---|---|---|
 | **代码与终端 Agent** (45%) | FrontierCode 2.0 | 40% | AA |
 | | LiveBench Coding | 30% | LiveBench |
-| | Terminal-Bench v4.0 | 30% | AA |
+| | Terminal-Bench v4.1 | 30% | AA |
 | **长程自主与自动化** (25%) | LiveBench Long-Horizon | 40% | LiveBench |
 | | AutomationBench | 35% | AA |
 | | LiveBench Browser | 25% | LiveBench |
 | **科学与硬推理** (30%) | HLE Diamond | 40% | AA |
 | | CritPt v2 Hard | 35% | AA |
-| | LiveBench Reasoning | 25% | LiveBench |
+| | FrontierPhysics | 25% | AA |
 
 #### 文本榜 Text（内容生产能力链，4 域）
 
@@ -173,9 +175,9 @@ FAIL（算术硬伤 / 档位额度反降 / 字段缺失）使脚本 exit 1。离
 | **事实与抗幻觉** (15%) | Omniscience Accuracy | 55% | AA |
 | | Omniscience Non-Halluc. | 45% | AA |
 
-权重按「该指标在头部模型上能否拉开分差 × 信噪比」配置，而不是按语义重要性平均分配：MLCR 的 Top10 sd 达 20.1 而 LCR 仅 2.1，故 70/30；EQ-Bench 实测时 sd 28 而 LiveBench Design 仅 8，故 65/35。
+权重按「该指标在头部模型上能否拉开分差 × 信噪比」配置，而不是按语义重要性平均分配：MLCR 的归一化 Top10 sd 达 8.8 而 LCR 仅 1.6，故 70/30；EQ-Bench 实测时 sd 23 而 LiveBench Design 仅 2.2，故 65/35。
 
-**短板列**：`Bottleneck` / `Bottleneck Domain` 输出每行最低的域分及所属域。加权总分允许长板补偿短板，但真实 agent / 案头任务是串联的，短板才决定能不能把活干完。当前头部模型的短板普遍落在「长程自主与自动化」域，这在单一综合分里完全看不见。
+**短板列**：`Bottleneck` / `Bottleneck Domain` 输出每行最低的域分及所属域。加权总分允许长板补偿短板，但真实 agent / 案头任务是串联的，短板才决定能不能把活干完。当前通用榜 31 行里 23 行短板落在「科学与硬推理」、8 行落在「代码与终端 Agent」，这在单一综合分里完全看不见。
 
 全局权重之和均为 1.00；性价比榜与通用榜同指标、同权重、同名次。
 
@@ -219,7 +221,7 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 
 - 锚点是**固定的理论范围**（不是样本动态 min/max），定义在 `config.json` 的 `metric_scales`
 - 结果范围 0–100，代表「原始值在理论范围中的位置」，即**真实能力分**而非**名次分**
-- 保留绝对难度信息：Terminal-Bench v4.0 池内最高 0.672（基准难）就是 67 分，HLE 最高 0.614 就是 61 分，两者不会被同等拍成 100
+- 保留绝对难度信息：Terminal-Bench v4.1 池内最高 0.682（基准难）就是 68 分，HLE Diamond 最高 0.802 就是 89 分，两者不会被同等拍成 100
 - 加新模型不影响已有模型的分数（锚点固定，不随样本漂移）
 - **越界裁剪**：原始值超出锚点范围时裁剪到 0–100（如 EQ-Bench Elo 超过 2200 上限不再产生 >100 的异常分）
 
@@ -228,15 +230,17 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 
 | 指标 | 锚点 [lo, hi] | 说明 |
 |---|---|---|
-| LiveBench 2.0 各分类（Coding / Long-Horizon / Browser / Reasoning / Data Analysis / Research / Design） | [0, 100] | 官方 0–100 百分比 |
-| LCR / AutomationBench / Omniscience Non-Halluc. / Terminal-Bench v4.0 | [0, 1] | 0–1 比例，×100 映射到 0–100 分 |
-| CritPt v2 Hard / HLE Diamond | [0, 0.8] | 按本季实测上界取锚；锚在 1.0 会把头部压进 80 分以下 |
-| MLCR / FrontierCode 2.0 | [0, 0.5] | 按本季实测上界取锚 |
-| Omniscience Accuracy | [0, 0.8] | 事实准确率，本季池内最高 0.791 |
-| EQ-Bench Creative Writing | [1400, 2200] | Elo 实际分布约 1438~2105 |
-| AA-Briefcase | [400, 1700] | Elo 实际分布约 459~1662（AA v4.3 重锚后） |
+| LiveBench 2.0 各分类（Coding / Long-Horizon / Browser / Data Analysis / Research / Design） | [0, 100] | 官方 0–100 百分比 |
+| LCR / AutomationBench / Omniscience Non-Halluc. / Terminal-Bench v4.1 | [0, 1] | 0–1 比例，×100 映射到 0–100 分 |
+| CritPt v2 Hard | [0, 0.8] | 按本季实测上界取锚（最高 0.765）；锚在 1.0 会把头部压进 80 分以下 |
+| HLE Diamond / Omniscience Accuracy | [0, 0.9] | 按本季实测上界取锚（HLE 最高 0.802、Accuracy 最高 0.791） |
+| MLCR | [0, 0.5] | 按本季实测上界取锚（最高 0.439） |
+| FrontierCode 2.0 | [0, 0.6] | 按本季实测上界取锚（最高 0.488） |
+| FrontierPhysics | [0, 0.3] | 按本季实测上界取锚（最高 0.263） |
+| EQ-Bench Creative Writing | [1400, 2200] | Elo 实际分布约 1280~2170 |
+| AA-Briefcase | [350, 2000] | Elo 实际分布约 378~1813（AA v4.3 重锚后） |
 
-> 与旧版 min-max 的区别：min-max 用「样本最高=100、最低=0」动态锚点，把名次差当能力差（离群值敏感、样本小不稳定、二次归一化抹掉难度）；固定锚点保留绝对难度与稳定性。难题类指标（FrontierCode 2.0 / HLE Diamond / MLCR / CritPt v2 Hard）按本季实测上界而非理论满分取锚：锚在理论 1.0 会把头部压进 80 分以下、损失区分度，也反映不出题目本身的难度。
+> 与旧版 min-max 的区别：min-max 用「样本最高=100、最低=0」动态锚点，把名次差当能力差（离群值敏感、样本小不稳定、二次归一化抹掉难度）；固定锚点保留绝对难度与稳定性。难题类指标（FrontierCode 2.0 / HLE Diamond / MLCR / CritPt v2 Hard / FrontierPhysics）按本季实测上界而非理论满分取锚：锚在理论 1.0 会把头部压进 80 分以下、损失区分度，也反映不出题目本身的难度。
 
 ## 特征标准化（岭回归输入）
 
@@ -258,15 +262,15 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 填补在 7 个互不相交的领域分组上进行，**严格禁止跨领域特征污染**（如禁止用文学写作分预测终端代码能力）。各领域池成员在 `config.json` `domain_groups` 中声明；`validate_config` 强制每个池指标恰属一域（重叠声明或漏声明都会构建失败，避免静默退化）。
 
 
-| 域 | 所属榜 | 成员（真值覆盖 n/75） | 说明 |
+| 域 | 所属榜 | 成员（真值覆盖 n/91） | 说明 |
 |---|---|---|---|
-| `code_agent` | 通用 | FrontierCode 2.0 (33) / LiveBench Coding (31) / Terminal-Bench v4.0 (38) | 代码与终端 Agent |
-| `long_horizon_automation` | 通用 | LiveBench Long-Horizon (31) / AutomationBench (38) / LiveBench Browser (31) | 长程自主与自动化 |
-| `hard_reasoning` | 通用 | HLE Diamond (38) / CritPt v2 Hard (33) / LiveBench Reasoning (31) | 科学与硬推理 |
-| `creative_writing` | 文本 | EQ-Bench Creative Writing (46) / LiveBench Design (31) | 创意写作与文档表现 |
-| `professional_work` | 文本 | AA-Briefcase (38) / LiveBench Research (31) / LiveBench Data Analysis (31) | 专业案头与深度研究 |
-| `long_context` | 文本 | MLCR (33) / LCR (37) | 长上下文检索（英文 + 多语言） |
-| `factuality` | 文本 | Omniscience Accuracy (33) / Omniscience Non-Halluc. (33) | 事实与抗幻觉 |
+| `code_agent` | 通用 | FrontierCode 2.0 (40) / LiveBench Coding (32) / Terminal-Bench v4.1 (44) | 代码与终端 Agent |
+| `long_horizon_automation` | 通用 | LiveBench Long-Horizon (32) / AutomationBench (40) / LiveBench Browser (32) | 长程自主与自动化 |
+| `hard_reasoning` | 通用 | HLE Diamond (44) / CritPt v2 Hard (40) / FrontierPhysics (31) | 科学与硬推理 |
+| `creative_writing` | 文本 | EQ-Bench Creative Writing (49) / LiveBench Design (32) | 创意写作与文档表现 |
+| `professional_work` | 文本 | AA-Briefcase (44) / LiveBench Research (32) / LiveBench Data Analysis (32) | 专业案头与深度研究 |
+| `long_context` | 文本 | MLCR (37) / LCR (26) | 长上下文检索（英文 + 多语言） |
+| `factuality` | 文本 | Omniscience Accuracy (40) / Omniscience Non-Halluc. (40) | 事实与抗幻觉 |
 
 每个域只服务一个榜，域内成员与该榜 `categories` 的指标完全一致——回归特征不可能借到另一张榜的指标。`validate_config` 强制每个池指标恰属一域。
 
@@ -279,7 +283,7 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 1. **初始化**：缺失值用该领域内的基准均值填充；
 2. **每轮分域迭代**：提取领域内真实值样本训练独立标准化 Scaler 与岭回归 → 预测缺失值 → 裁剪到 P95；
 3. **物理层级单调性与防刷分天花板约束（Hierarchy Envelope）**：
-   - 现实中，高阶前沿指标（如 `Terminal-Bench v4.0` 终端交互、`HLE` 博士考场）的难度必然高于基础指标（如 `LiveBench Coding`、`LiveBench Reasoning`）；
+   - 现实中，高阶前沿指标（如 `Terminal-Bench v4.1` 终端交互、`HLE Diamond` 博士考场）的难度必然高于基础指标（如 `LiveBench Coding`）；
    - 算法内置领域层级链（`domain_hierarchies`），强制执行单调性约束：**高层级预测分严格不得脱离底层基础能力分**（防止未公布高难指标的普通模型被盲目抬高虚高分）；
    - 重铸后所有域均不设链（`domain_hierarchies` 为空）：新指标的实证难度阶梯尚未建立，按「宁可无约束，不设错约束」清空全部层级链。历史教训：`humanities_mind` 曾设 `CritPt→Theory of Mind` 链，方向与数据相反（ToM 均值 78 是基础项、CritPt 均值 0.15 是高难项），导致无 ToM 真值的模型被压到 4~5 分，已删除（ToM 指标本身也已随 LiveBench 2.0 升级退出池）；
 4. **阻尼更新**：`cur = 0.5 * cur + 0.5 * pred`，迭代直至收敛（量程容差 0.5%）。
@@ -309,7 +313,7 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 
 ## 留一验证
 
-每次评分运行后，自动对每个指标做留一交叉验证（假装修饰一个真实值，用其余样本训练岭回归预测，报告 MAE 与 >10% 误差比例）。结果按榜单拆分写入 `results/validation_general.json` / `results/validation_text.json` / `results/validation_value.json`（性价比榜与通用榜同指标，数值相同）。
+每次评分运行后，自动对每个指标做留一交叉验证（假装修饰一个真实值，用其余样本训练岭回归预测，报告 MAE 与 >10% 误差比例）。结果按榜单拆分写入 `results/validation_general.json` / `results/validation_text.json` / `results/validation_value.json`（性价比榜与通用榜同指标，数值相同）。2 指标短域不做填补、也不做 LOO，因此 `validation_text.json` 只含 `professional_work` 域的 3 个指标。
 
 **乐观偏差（须知）**：当前 LOO 在迭代填补写满 `cur` 之后运行，其他指标的已填补值会进入特征，故 MAE 略偏乐观（低估真实填补误差）。解读时按上界参考。
 
@@ -318,7 +322,7 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 
 用全量训练集拟合后，计算每个指标的训练集 R²（z-score 空间），由 `ImputationEngine.r2_log()` 在每次构建时输出到控制台。R² 越高，该指标的缺失值预测越可信。ADR-0007 曾把它用作上榜门槛的放宽依据，实测从未生效（本季最高仅 0.776 < 0.85），该条款已废止；R² 现在**只作诊断，不影响上榜判定**。判断填补可信度请以 `results/validation_*.json` 的留一验证 MAE 为准，数字随上游变动，不在本文档写死。
 
-这份诊断也印证了短域规则：3 指标域的 R² 普遍在 0.63–0.88（FrontierCode 0.84、HLE Diamond 0.88、AA-Briefcase 0.85），而 2 指标域低到近乎为零——EQ-Bench Creative Writing **0.036**、Omniscience Accuracy / Non-Halluc. 均 **0.001**、LCR 0.193。跨指标预测在这些域上不成立，填补本就无从谈起。见 [ADR-0011](docs/adr/0011-short-domain-no-imputation.md)。
+这份诊断也印证了短域规则：3 指标域的 R² 普遍在 0.67–0.93（FrontierCode 0.895、HLE Diamond 0.925、AA-Briefcase 0.811、FrontierPhysics 0.769、Terminal-Bench v4.1 0.777、AutomationBench 0.672），而 2 指标域低到近乎为零——EQ-Bench Creative Writing **0.069**、Omniscience Accuracy / Non-Halluc. 均 **0.013**、LCR 0.227。跨指标预测在这些域上不成立，填补本就无从谈起。见 [ADR-0011](docs/adr/0011-short-domain-no-imputation.md)。
 
 ## 能力-成本前沿图
 
@@ -336,4 +340,4 @@ AA 解析沿用三级降级链（RSC 流 → `__next_f.push` → `__NEXT_DATA__`
 3. **权重可自定义**：权重设计反映「编程 + 智能体 + 日常对话」的平衡，可通过 `config.json` 调整
 4. **模型池需维护**：主流旗舰模型池与别名映射在 `model_registry.json`，新增模型需同步
 5. **特征独立性**：填补仅用评分指标交叉预测，不含任何合成综合分，避免循环论证
-6. **文本榜写作指标覆盖最薄**：EQ-Bench 上游长期滞后于 AA，26 行里只有 9 行有实测。按 ADR-0011 这些缺值不再填补——「创意写作与文档表现」域在其余 17 行由 LiveBench Design 单独承担，看该域得分时须知它只有一个维度。eqbench 源现有 146 个模型，缺的那 17 个在其中确实不存在（不是别名漏配）；LiveBench 2.0 只有 7 类、无写作项，AA 的 37 个评分列亦无写作项，因此暂时没有可替换源。
+6. **文本榜写作指标覆盖最薄**：EQ-Bench 上游长期滞后于 AA，28 行里只有 8 行有实测。按 ADR-0011 这些缺值不再填补——「创意写作与文档表现」域在其余 20 行由 LiveBench Design 单独承担，看该域得分时须知它只有一个维度。eqbench 源现有 149 个模型，缺的那 20 个在其中确实不存在（不是别名漏配）；LiveBench 2.0 只有 7 类、无写作项，AA 的评分列亦无写作项，因此暂时没有可替换源。

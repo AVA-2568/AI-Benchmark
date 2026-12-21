@@ -145,7 +145,7 @@ PARSERS = [
 # 数据哨兵阈值（模块级常量，供单测断言）
 MIN_ROWS = 400
 SENTINEL_FIELDS = [
-    "gdpvalNormalized", "terminalbenchHard", "terminalBench40", "scicode",
+    "gdpvalNormalized", "terminalbenchHard", "terminalBench41", "scicode",
     "lcr", "omniscience", "ifbench", "hle", "briefcase",
     "omniscienceAccuracy", "omniscienceNonHallucination",
 ]
@@ -156,7 +156,8 @@ FIELD_RATE_MIN = 0.05   # 单字段非空率下限（=0 说明该列已从页面
 SENTINEL_MAPPING = {
     "gdpvalNormalized": [("model", "scores", "gdpval-aa-normalized"), ("model", "gdpvalNormalized")],
     "terminalbenchHard": [("model", "scores", "terminalbench-hard"), ("model", "terminalbenchHard")],
-    "terminalBench40": [("model", "scores", "terminalbench-4-0"), ("model", "terminalBench40")],
+    # 2026-12 上游把 Terminal-Bench 4.0 升级为 4.1（4.0 字段覆盖率由 82% 掉到 66%，4.1 为 83%）
+    "terminalBench41": [("model", "scores", "terminalbench-4-1"), ("model", "terminalBench41")],
     "scicode": [("model", "scores", "scicode"), ("model", "scicode")],
     "lcr": [("model", "scores", "artificial-analysis-long-context-reasoning"), ("model", "lcr")],
     "omniscience": [("model", "omniscience"), ("model", "scores", "omniscience")],
@@ -170,11 +171,17 @@ SENTINEL_MAPPING = {
 
 # AA 新增评分字段：(输出列名, model.scores 下的 key)。
 # 2026-11 巡检发现源里已有 15 个未被固定清单覆盖的基准，全部在此登记；
+# 2026-12 巡检新增 Terminal-Bench v4.1 / FrontierPhysics（进池）与
+# TinkerBench / Atlas Finance / AA CalendarBench（先拉取，未进池）。
 # 不登记就会重演「AA 上了新基准、我们永远拉不到」的静默丢数据。
 NEW_SCORE_FIELDS = [
     ("FrontierCode 2.0", "frontiercode-2-0"),
     ("FrontierCode", "frontiercode"),
     ("HLE Diamond", "hle-diamond"),
+    ("FrontierPhysics", "frontierphysics"),
+    ("Terminal-Bench v4.1", "terminalbench-4-1"),
+    # v4.0 已被 v4.1 替换出池；仍从源拉取仅作历史对照（上游覆盖 66% 且不再更新）
+    ("Terminal-Bench v4.0", "terminalbench-4-0"),
     ("Terminal-Bench Science", "terminal-bench-science"),
     ("CritPt v2 Hard", "critpt-v2-hard"),
     ("MLCR", "mlcr-aa"),
@@ -187,6 +194,9 @@ NEW_SCORE_FIELDS = [
     ("Code2Video", "code2video-aa"),
     ("HealthBench", "healthbench"),
     ("HealthBench Professional", "healthbench-professional"),
+    ("TinkerBench", "tinkerbench-aa"),
+    ("Atlas Finance", "atlas-finance-aa"),
+    ("AA CalendarBench", "aa-calendarbench"),
 ]
 
 
@@ -317,7 +327,6 @@ def build_cols(rows):
         ("AA-Briefcase", ("model", "scores", "aa-briefcase"), ("model", "briefcase", "elo"), ("model", "briefcase")),
         ("Terminal-Bench Hard", ("model", "scores", "terminalbench-hard"), ("model", "terminalbenchHard")),
         ("Terminal-Bench v2.1", ("model", "scores", "terminalbench-2-1"), ("model", ("terminalBench21", "terminalbenchV21"))),
-        ("Terminal-Bench v4.0", ("model", "scores", "terminalbench-4-0"), ("model", "terminalBench40")),
         ("tau2-Bench Telecom", ("model", "scores", "tau2-bench"), ("model", "tau2")),
         ("tau3-Banking", ("model", "scores", "tau3-banking"), ("model", "tauBanking")),
         ("LCR", ("model", "scores", "artificial-analysis-long-context-reasoning"), ("model", "lcr")),

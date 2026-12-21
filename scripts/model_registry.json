@@ -490,13 +490,13 @@
       "slug": "deepseek-v4.1-flash",
       "creator": "DeepSeek",
       "aa": [
-        "deepseek-v4-1-flash",
-        "deepseek-v4-1-flash-1017"
+        "deepseek-v4-1-flash"
       ],
       "livebench": [
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-max",
-        "deepseek-v4.1-flash-1017"
+        "deepseek-v4.1-flash-1017",
+        "deepseek-v4.1-flash-1214"
       ],
       "eqbench": "deepseek-v4.1-flash",
       "vision": true,
@@ -759,7 +759,7 @@
       "creator": "Google",
       "aa": "gemini-4-carbon",
       "livebench": "gemini-4-carbon",
-      "eqbench": null,
+      "eqbench": "gemini-4-carbon",
       "vision": true,
       "auto_added": "2026-11-11",
       "openrouter": "google/gemini-4-carbon"
@@ -813,6 +813,113 @@
       "vision": true,
       "auto_added": "2026-11-22",
       "openrouter": "qwen/qwen4-max"
+    },
+    {
+      "slug": "gemini-helium",
+      "creator": "Google",
+      "aa": "gemini-helium",
+      "livebench": "gemini-helium",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "google/gemini-helium"
+    },
+    {
+      "slug": "glm-5.4",
+      "creator": "Z.AI",
+      "aa": "glm-5-4",
+      "livebench": "glm-5.4",
+      "eqbench": "glm-5.4",
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "z-ai/glm-5.4"
+    },
+    {
+      "slug": "gpt-6.3-astra",
+      "creator": "OpenAI",
+      "aa": "gpt-6-3-astra",
+      "livebench": "gpt-6.3-astra",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "openai/gpt-6.3-astra"
+    },
+    {
+      "slug": "inkling-2-mini",
+      "creator": "Thinking Machines",
+      "aa": "inkling-2-mini",
+      "livebench": "inkling-2-mini",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "thinkingmachines/inkling-2-mini"
+    },
+    {
+      "slug": "inkling-2-small",
+      "creator": "Thinking Machines",
+      "aa": "inkling-2-small",
+      "livebench": "inkling-2-small",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "thinkingmachines/inkling-2-small"
+    },
+    {
+      "slug": "minimax-m4",
+      "creator": "MiniMax",
+      "aa": "minimax-m4",
+      "livebench": "minimax-m4",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "minimax/minimax-m4"
+    },
+    {
+      "slug": "muse-ember-1.1",
+      "creator": "Meta",
+      "aa": "muse-ember-1-1",
+      "livebench": "muse-ember-1.1",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "meta/muse-ember-1.1"
+    },
+    {
+      "slug": "qwen4-35b-a3b",
+      "creator": "Alibaba",
+      "aa": "qwen4-35b-a3b",
+      "livebench": "qwen4-35b-a3b",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "qwen/qwen4-35b-a3b"
+    },
+    {
+      "slug": "mistral-5-flash",
+      "creator": "Mistral",
+      "aa": "mistral-5-0-flash",
+      "livebench": "mistral-5-flash",
+      "eqbench": null,
+      "vision": true,
+      "openrouter": "mistralai/mistral-5-flash"
+    },
+    {
+      "slug": "mistral-5-nano",
+      "creator": "Mistral",
+      "aa": "mistral-5-0-nano",
+      "livebench": "mistral-5-nano",
+      "eqbench": null,
+      "vision": true,
+      "openrouter": "mistralai/mistral-5-nano"
+    },
+    {
+      "slug": "ergo-1.0",
+      "creator": "Amazon",
+      "aa": "amazon-ergo",
+      "livebench": "ergo-1.0",
+      "eqbench": "Amazon-FMR/Ergo",
+      "vision": false,
+      "openrouter": "amazon/ergo-1.0"
     }
   ]
 }

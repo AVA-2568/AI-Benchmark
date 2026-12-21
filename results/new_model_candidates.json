@@ -1,23 +1,10 @@
 {
   "new_models": {
-    "livebench.csv": [
-      "smaug-nemotron-3.5-nvfp4"
-    ]
+    "livebench.csv": []
   },
   "missing_aliases": {
     "aa": [],
     "eqbench": [],
     "livebench": []
-  },
-  "deferred": [
-    {
-      "name": "smaug-nemotron-3.5-nvfp4",
-      "slug": "smaug-nemotron-3.5",
-      "reason": "insufficient_confirmation",
-      "sources": {
-        "livebench": true,
-        "aa": false
-      }
-    }
-  ]
+  }
 }

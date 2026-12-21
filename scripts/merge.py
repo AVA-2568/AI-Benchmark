@@ -6,7 +6,7 @@
 多个匹配时取分数最高者。缺失值留空，交由评分阶段的岭回归填补。
 
 数据源：
-- AA (scripts/aa_providers.csv)         -> FrontierCode 2.0 / Terminal-Bench v4.0 / AutomationBench / LCR / MLCR / Omniscience Accuracy / HLE Diamond / CritPt v2 Hard / Briefcase / 成本列
+- AA (scripts/aa_providers.csv)         -> FrontierCode 2.0 / Terminal-Bench v4.1 / AutomationBench / LCR / MLCR / Omniscience Accuracy / HLE Diamond / CritPt v2 Hard / FrontierPhysics / Briefcase / 成本列
     （同一 Model Slug 有多 Provider 行时：分数各行一致，定价取官方行，
     见 _pick_aa_row；视觉变体是独立 slug，不会混入）
 - LiveBench (scripts/.cache/livebench.csv) -> Coding / Long-Horizon / Browser / Data Analysis / Reasoning / Research / Design
@@ -157,9 +157,9 @@ _TIER_RE = re.compile(r"\(([^()]*)\)")
 # non-reasoning 行常常只有定价与老基准，池指标全空，按档位盲选会取到空行。
 # 必须与 build_merged 的 cols 中的 AA 项一致（tests/test_merge.py 有断言）。
 AA_METRICS = (
-    "FrontierCode 2.0", "Terminal-Bench v4.0", "AutomationBench", "LCR", "MLCR",
+    "FrontierCode 2.0", "Terminal-Bench v4.1", "AutomationBench", "LCR", "MLCR",
     "Omniscience Accuracy", "Omniscience Non-Halluc.", "HLE Diamond",
-    "CritPt v2 Hard", "AA-Briefcase",
+    "CritPt v2 Hard", "AA-Briefcase", "FrontierPhysics",
 )
 
 
@@ -264,9 +264,9 @@ def build_merged():
 
     # 指标名（与 config.json imputation_pool 一致）
     cols = [
-        "FrontierCode 2.0", "LiveBench Coding", "Terminal-Bench v4.0",
+        "FrontierCode 2.0", "LiveBench Coding", "Terminal-Bench v4.1",
         "LiveBench Long-Horizon", "AutomationBench", "LiveBench Browser",
-        "HLE Diamond", "CritPt v2 Hard", "LiveBench Reasoning",
+        "HLE Diamond", "CritPt v2 Hard", "FrontierPhysics",
         "EQ-Bench Creative Writing", "LiveBench Design",
         "AA-Briefcase", "LiveBench Research", "LiveBench Data Analysis",
         "MLCR", "LCR", "Omniscience Accuracy", "Omniscience Non-Halluc.",
@@ -286,7 +286,6 @@ def build_merged():
             row["LiveBench Long-Horizon"] = _num(lb_row.get("Long-Horizon"))
             row["LiveBench Browser"] = _num(lb_row.get("Browser"))
             row["LiveBench Data Analysis"] = _num(lb_row.get("Data Analysis"))
-            row["LiveBench Reasoning"] = _num(lb_row.get("Reasoning"))
             row["LiveBench Research"] = _num(lb_row.get("Research"))
             row["LiveBench Design"] = _num(lb_row.get("Design"))
 
@@ -301,7 +300,7 @@ def build_merged():
         if aa_row:
             aa_matched += 1
             row["FrontierCode 2.0"] = _num(aa_row.get("FrontierCode 2.0"))
-            row["Terminal-Bench v4.0"] = _num(aa_row.get("Terminal-Bench v4.0"))
+            row["Terminal-Bench v4.1"] = _num(aa_row.get("Terminal-Bench v4.1"))
             row["AutomationBench"] = _num(aa_row.get("AutomationBench"))
             row["LCR"] = _num(aa_row.get("LCR"))
             row["MLCR"] = _num(aa_row.get("MLCR"))
@@ -309,6 +308,7 @@ def build_merged():
             row["Omniscience Non-Halluc."] = _num(aa_row.get("Omniscience Non-Halluc."))
             row["HLE Diamond"] = _num(aa_row.get("HLE Diamond"))
             row["CritPt v2 Hard"] = _num(aa_row.get("CritPt v2 Hard"))
+            row["FrontierPhysics"] = _num(aa_row.get("FrontierPhysics"))
             if aa_row.get("AA-Briefcase"):
                 row["AA-Briefcase"] = _num(aa_row.get("AA-Briefcase"))
             # 成本列（性价比榜用）
