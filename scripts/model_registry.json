@@ -903,6 +903,16 @@
       "vision": true,
       "auto_added": "2026-12-16",
       "openrouter": "meta/muse-ember-1.1"
+    },
+    {
+      "slug": "gemini-helium",
+      "creator": "Google",
+      "aa": "gemini-helium",
+      "livebench": "gemini-helium",
+      "eqbench": null,
+      "vision": true,
+      "auto_added": "2026-12-21",
+      "openrouter": "google/gemini-helium"
     }
   ]
 }

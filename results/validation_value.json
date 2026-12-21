@@ -1,47 +1,47 @@
 {
   "FrontierCode 2.0": {
-    "mae": 0.0463,
-    "pct_over10": 63.2,
-    "n": 38
+    "mae": 0.0326,
+    "pct_over10": 46.2,
+    "n": 39
   },
   "LiveBench Coding": {
-    "mae": 5.1716,
-    "pct_over10": 22.2,
-    "n": 45
+    "mae": 5.3932,
+    "pct_over10": 32.3,
+    "n": 31
   },
   "Terminal-Bench v4.0": {
-    "mae": 0.0841,
-    "pct_over10": 69.7,
+    "mae": 0.0872,
+    "pct_over10": 66.7,
     "n": 33
   },
   "LiveBench Long-Horizon": {
-    "mae": 10.6471,
-    "pct_over10": 75.6,
-    "n": 45
+    "mae": 10.0164,
+    "pct_over10": 77.4,
+    "n": 31
   },
   "AutomationBench": {
-    "mae": 0.1078,
-    "pct_over10": 54.8,
-    "n": 42
+    "mae": 0.1046,
+    "pct_over10": 51.3,
+    "n": 39
   },
   "LiveBench Browser": {
-    "mae": 11.8108,
-    "pct_over10": 53.3,
-    "n": 45
+    "mae": 13.7373,
+    "pct_over10": 54.8,
+    "n": 31
   },
   "HLE Diamond": {
-    "mae": 0.0558,
-    "pct_over10": 61.9,
-    "n": 42
+    "mae": 0.057,
+    "pct_over10": 65.1,
+    "n": 43
   },
   "CritPt v2 Hard": {
-    "mae": 0.0506,
-    "pct_over10": 47.4,
-    "n": 38
+    "mae": 0.0507,
+    "pct_over10": 48.7,
+    "n": 39
   },
   "LiveBench Reasoning": {
-    "mae": 2.754,
-    "pct_over10": 4.4,
-    "n": 45
+    "mae": 2.8202,
+    "pct_over10": 0.0,
+    "n": 31
   }
 }

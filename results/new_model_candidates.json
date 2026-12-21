@@ -1,7 +1,8 @@
 {
   "new_models": {
     "livebench.csv": [
-      "smaug-nemotron-3.5-nvfp4"
+      "mistral-5-flash",
+      "mistral-5-nano"
     ]
   },
   "missing_aliases": {
@@ -13,8 +14,17 @@
   },
   "deferred": [
     {
-      "name": "smaug-nemotron-3.5-nvfp4",
-      "slug": "smaug-nemotron-3.5",
+      "name": "mistral-5-flash",
+      "slug": "mistral-5-flash",
+      "reason": "insufficient_confirmation",
+      "sources": {
+        "livebench": true,
+        "aa": false
+      }
+    },
+    {
+      "name": "mistral-5-nano",
+      "slug": "mistral-5-nano",
       "reason": "insufficient_confirmation",
       "sources": {
         "livebench": true,
