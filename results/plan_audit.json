@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-14T16:29:38.521005+00:00",
+  "run_date": "2026-12-21T08:01:33.829952+00:00",
   "max_age_days": 21,
   "online": true,
   "summary": {
@@ -10,17 +10,17 @@
   },
   "coverage": {
     "summary": {
-      "total_models": 85,
-      "covered_count": 67,
-      "uncovered_count": 18,
-      "coverage_rate": 0.7882
+      "total_models": 89,
+      "covered_count": 69,
+      "uncovered_count": 20,
+      "coverage_rate": 0.7753
     },
     "forward": [
       {
         "name": "GitHub Copilot Max",
         "monthly": 100,
         "discount": 0.5,
-        "hit_count": 20,
+        "hit_count": 21,
         "hits": [
           {
             "slug": "claude-sonnet-5",
@@ -176,6 +176,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 0.5,
@@ -188,7 +196,7 @@
         "name": "GitHub Copilot Pro+",
         "monthly": 39,
         "discount": 0.557,
-        "hit_count": 20,
+        "hit_count": 21,
         "hits": [
           {
             "slug": "claude-sonnet-5",
@@ -344,6 +352,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.557,
+            "multiplier": 1.8,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 0.557,
@@ -356,7 +372,7 @@
         "name": "GitHub Copilot Pro",
         "monthly": 10,
         "discount": 0.667,
-        "hit_count": 20,
+        "hit_count": 21,
         "hits": [
           {
             "slug": "claude-sonnet-5",
@@ -512,6 +528,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.667,
+            "multiplier": 1.5,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 0.667,
@@ -556,7 +580,7 @@
         "name": "WorkBuddy 高级版",
         "monthly": 27.6,
         "discount": 1.0,
-        "hit_count": 17,
+        "hit_count": 18,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -689,6 +713,14 @@
           {
             "slug": "minimax-m4",
             "creator": "MiniMax",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
             "scale": 1.0,
             "effective_discount": 1.0,
             "multiplier": 1.0,
@@ -700,7 +732,7 @@
         "name": "WorkBuddy 标准版",
         "monthly": 13.8,
         "discount": 1.0,
-        "hit_count": 17,
+        "hit_count": 18,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -833,6 +865,14 @@
           {
             "slug": "minimax-m4",
             "creator": "MiniMax",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
             "scale": 1.0,
             "effective_discount": 1.0,
             "multiplier": 1.0,
@@ -844,7 +884,7 @@
         "name": "WorkBuddy 旗舰版",
         "monthly": 138.8,
         "discount": 1.0,
-        "hit_count": 17,
+        "hit_count": 18,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -977,6 +1017,14 @@
           {
             "slug": "minimax-m4",
             "creator": "MiniMax",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
             "scale": 1.0,
             "effective_discount": 1.0,
             "multiplier": 1.0,
@@ -1020,7 +1068,7 @@
         "name": "OpenCode Go",
         "monthly": 10.0,
         "discount": 0.167,
-        "hit_count": 25,
+        "hit_count": 26,
         "hits": [
           {
             "slug": "muse-spark-1.2",
@@ -1221,6 +1269,14 @@
             "effective_discount": 0.668,
             "multiplier": 1.5,
             "fallback": true
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
+            "scale": 2.0,
+            "effective_discount": 0.334,
+            "multiplier": 2.99,
+            "fallback": false
           }
         ]
       },
@@ -1228,7 +1284,7 @@
         "name": "Factory Droid Pro",
         "monthly": 20.0,
         "discount": 0.417,
-        "hit_count": 21,
+        "hit_count": 22,
         "hits": [
           {
             "slug": "claude-opus-5",
@@ -1392,6 +1448,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.417,
+            "multiplier": 2.4,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 0.417,
@@ -1404,7 +1468,7 @@
         "name": "Trae Pro",
         "monthly": 10.0,
         "discount": 0.5,
-        "hit_count": 15,
+        "hit_count": 16,
         "hits": [
           {
             "slug": "claude-sonnet-5",
@@ -1520,6 +1584,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 0.5,
@@ -1532,7 +1604,7 @@
         "name": "Cursor Pro",
         "monthly": 20.0,
         "discount": 1.0,
-        "hit_count": 30,
+        "hit_count": 31,
         "hits": [
           {
             "slug": "claude-opus-5",
@@ -1768,6 +1840,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 1.0,
@@ -1780,7 +1860,7 @@
         "name": "Cursor Pro+",
         "monthly": 60.0,
         "discount": 0.8571,
-        "hit_count": 30,
+        "hit_count": 31,
         "hits": [
           {
             "slug": "claude-opus-5",
@@ -2016,6 +2096,14 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.8571,
+            "multiplier": 1.17,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 0.8571,
@@ -2028,7 +2116,7 @@
         "name": "Cursor Ultra",
         "monthly": 200.0,
         "discount": 0.5,
-        "hit_count": 30,
+        "hit_count": 31,
         "hits": [
           {
             "slug": "claude-opus-5",
@@ -2269,6 +2357,14 @@
             "effective_discount": 0.5,
             "multiplier": 2.0,
             "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.5,
+            "multiplier": 2.0,
+            "fallback": false
           }
         ]
       },
@@ -2276,7 +2372,7 @@
         "name": "Windsurf Pro",
         "monthly": 15.0,
         "discount": 0.6,
-        "hit_count": 15,
+        "hit_count": 16,
         "hits": [
           {
             "slug": "claude-sonnet-5",
@@ -2397,6 +2493,14 @@
             "effective_discount": 0.6,
             "multiplier": 1.67,
             "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 0.6,
+            "multiplier": 1.67,
+            "fallback": false
           }
         ]
       },
@@ -2404,7 +2508,7 @@
         "name": "Ollama Pro",
         "monthly": 20.0,
         "discount": 0.3333,
-        "hit_count": 7,
+        "hit_count": 8,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -2461,6 +2565,14 @@
             "effective_discount": 0.3333,
             "multiplier": 3.0,
             "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
+            "scale": 1.0,
+            "effective_discount": 0.3333,
+            "multiplier": 3.0,
+            "fallback": false
           }
         ]
       },
@@ -2468,7 +2580,7 @@
         "name": "火山方舟 Coding Plan Lite",
         "monthly": 5.56,
         "discount": 0.1,
-        "hit_count": 13,
+        "hit_count": 14,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -2569,6 +2681,14 @@
           {
             "slug": "glm-5.4",
             "creator": "Z.AI",
+            "scale": 1.0,
+            "effective_discount": 0.1,
+            "multiplier": 10.0,
+            "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
             "scale": 1.0,
             "effective_discount": 0.1,
             "multiplier": 10.0,
@@ -2580,7 +2700,7 @@
         "name": "火山方舟 Coding Plan Pro",
         "monthly": 27.78,
         "discount": 0.0999,
-        "hit_count": 13,
+        "hit_count": 14,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -2685,6 +2805,14 @@
             "effective_discount": 0.0999,
             "multiplier": 10.01,
             "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
+            "scale": 1.0,
+            "effective_discount": 0.0999,
+            "multiplier": 10.01,
+            "fallback": false
           }
         ]
       },
@@ -2692,7 +2820,7 @@
         "name": "Command Code GOAT",
         "monthly": 10.0,
         "discount": 0.1429,
-        "hit_count": 22,
+        "hit_count": 23,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -2869,6 +2997,14 @@
             "effective_discount": 0.1429,
             "multiplier": 7.0,
             "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
+            "scale": 1.0,
+            "effective_discount": 0.1429,
+            "multiplier": 7.0,
+            "fallback": false
           }
         ]
       },
@@ -2876,7 +3012,7 @@
         "name": "R4 Coder Code Lite",
         "monthly": 10.0,
         "discount": 0.1667,
-        "hit_count": 13,
+        "hit_count": 14,
         "hits": [
           {
             "slug": "deepseek-v4-pro",
@@ -2981,6 +3117,14 @@
             "effective_discount": 0.1667,
             "multiplier": 6.0,
             "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
+            "scale": 1.0,
+            "effective_discount": 0.1667,
+            "multiplier": 6.0,
+            "fallback": false
           }
         ]
       },
@@ -2988,7 +3132,7 @@
         "name": "Poe Premium",
         "monthly": 19.99,
         "discount": 1.0,
-        "hit_count": 35,
+        "hit_count": 37,
         "hits": [
           {
             "slug": "claude-opus-5",
@@ -3264,6 +3408,22 @@
           },
           {
             "slug": "gpt-6.2-sol",
+            "creator": "OpenAI",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "deepseek-v4.1-flash-1214",
+            "creator": "DeepSeek",
+            "scale": 1.0,
+            "effective_discount": 1.0,
+            "multiplier": 1.0,
+            "fallback": false
+          },
+          {
+            "slug": "gpt-6.3-astra",
             "creator": "OpenAI",
             "scale": 1.0,
             "effective_discount": 1.0,
@@ -3464,6 +3624,22 @@
           "creator": "Alibaba",
           "status": "名义原价 (Qwen Token Plan Lite)",
           "plan_name": "Qwen Token Plan Lite",
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "ergo-1.0",
+          "creator": "Amazon",
+          "status": "API 按量",
+          "plan_name": null,
+          "discount": 1.0,
+          "multiplier": 1.0
+        },
+        {
+          "slug": "muse-ember-1.1",
+          "creator": "Meta",
+          "status": "API 按量",
+          "plan_name": null,
           "discount": 1.0,
           "multiplier": 1.0
         }
@@ -4004,6 +4180,22 @@
           "monthly": 16.5,
           "discount": 0.0151,
           "multiplier": 66.23
+        },
+        {
+          "slug": "deepseek-v4.1-flash-1214",
+          "creator": "DeepSeek",
+          "plan_name": "火山方舟 Coding Plan Pro",
+          "monthly": 27.78,
+          "discount": 0.0999,
+          "multiplier": 10.01
+        },
+        {
+          "slug": "gpt-6.3-astra",
+          "creator": "OpenAI",
+          "plan_name": "ChatGPT Pro 200",
+          "monthly": 200,
+          "discount": 0.0143,
+          "multiplier": 69.93
         }
       ]
     }
@@ -4014,7 +4206,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "ChatGPT Pro 200: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "ChatGPT Pro 200: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4023,7 +4215,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "ChatGPT Pro 100: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "ChatGPT Pro 100: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4032,7 +4224,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "ChatGPT Plus: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "ChatGPT Plus: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4041,7 +4233,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Claude Ultra: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Claude Ultra: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4050,7 +4242,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Claude Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Claude Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4059,7 +4251,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Claude Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Claude Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4068,7 +4260,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiniMax Max Token Plan: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "MiniMax Max Token Plan: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4077,7 +4269,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiniMax Ultra Token Plan: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "MiniMax Ultra Token Plan: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4086,7 +4278,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiniMax Plus Token Plan: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "MiniMax Plus Token Plan: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4095,7 +4287,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi 会员 Allegretto: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Kimi 会员 Allegretto: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4104,7 +4296,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "SuperGrok Heavy: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "SuperGrok Heavy: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4113,7 +4305,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "SuperGrok: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "SuperGrok: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4122,7 +4314,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GitHub Copilot Max: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "GitHub Copilot Max: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4131,7 +4323,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GitHub Copilot Pro+: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "GitHub Copilot Pro+: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4140,7 +4332,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GitHub Copilot Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "GitHub Copilot Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4149,25 +4341,27 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GLM Coding Plan Lite: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "GLM Coding Plan Lite: 最近核验日期 2026-11-12 距今 39 天（>21），待复核",
+        "GLM Coding Plan Lite: 官方页不可达（URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>）"
       ],
-      "url_status": 200
+      "url_status": null
     },
     {
       "name": "GLM Coding Plan Pro",
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GLM Coding Plan Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "GLM Coding Plan Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核",
+        "GLM Coding Plan Pro: 官方页不可达（URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>）"
       ],
-      "url_status": 200
+      "url_status": null
     },
     {
       "name": "GLM Coding Plan Max",
       "status": "warn",
       "errors": [],
       "warnings": [
-        "GLM Coding Plan Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "GLM Coding Plan Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4176,7 +4370,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Hy Token Plan Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4185,7 +4379,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Max: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Hy Token Plan Max: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4194,7 +4388,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Lite: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "MiMo Token Plan Lite: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4203,7 +4397,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "MiMo Token Plan Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4212,7 +4406,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Qwen Token Plan Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Qwen Token Plan Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4221,7 +4415,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Qwen Token Plan Standard: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Qwen Token Plan Standard: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4230,7 +4424,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Qwen Token Plan Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Qwen Token Plan Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4239,7 +4433,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "WorkBuddy 高级版: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "WorkBuddy 高级版: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4248,7 +4442,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "WorkBuddy 标准版: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "WorkBuddy 标准版: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4257,7 +4451,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "WorkBuddy 旗舰版: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "WorkBuddy 旗舰版: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4266,7 +4460,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Standard: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Hy Token Plan Standard: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4275,7 +4469,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Hy Token Plan Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Hy Token Plan Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4284,7 +4478,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "OpenCode Go: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "OpenCode Go: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4293,7 +4487,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi Andante: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Kimi Andante: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4302,7 +4496,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Factory Droid Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Factory Droid Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4311,7 +4505,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Trae Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Trae Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4320,7 +4514,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Cursor Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Cursor Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4329,7 +4523,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi Moderato: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Kimi Moderato: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4338,7 +4532,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Kimi Allegro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Kimi Allegro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4347,7 +4541,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Standard: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "MiMo Token Plan Standard: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4356,7 +4550,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "MiMo Token Plan Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "MiMo Token Plan Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4365,7 +4559,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Cursor Pro+: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Cursor Pro+: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4374,7 +4568,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Cursor Ultra: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Cursor Ultra: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4383,7 +4577,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Windsurf Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Windsurf Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4392,7 +4586,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Ollama Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Ollama Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4401,7 +4595,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "火山方舟 Coding Plan Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "火山方舟 Coding Plan Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4410,7 +4604,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "火山方舟 Coding Plan Pro: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "火山方舟 Coding Plan Pro: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4419,7 +4613,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Command Code GOAT: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Command Code GOAT: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4428,7 +4622,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "R4 Coder Code Lite: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "R4 Coder Code Lite: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4437,7 +4631,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Poe Premium: 最近核验日期 2026-11-02 距今 42 天（>21），待复核"
+        "Poe Premium: 最近核验日期 2026-11-02 距今 49 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4446,7 +4640,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Mini: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Step Plan Mini: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4455,7 +4649,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Plus: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Step Plan Plus: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4464,7 +4658,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Step Plan Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4473,7 +4667,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Step Plan Max: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Step Plan Max: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4482,7 +4676,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Mistral Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Mistral Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4491,7 +4685,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Plus: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Google AI Plus: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4500,7 +4694,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Pro: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Google AI Pro: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4509,7 +4703,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Ultra 5x: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Google AI Ultra 5x: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     },
@@ -4518,7 +4712,7 @@
       "status": "warn",
       "errors": [],
       "warnings": [
-        "Google AI Ultra 20x: 最近核验日期 2026-11-12 距今 32 天（>21），待复核"
+        "Google AI Ultra 20x: 最近核验日期 2026-11-12 距今 39 天（>21），待复核"
       ],
       "url_status": 200
     }
