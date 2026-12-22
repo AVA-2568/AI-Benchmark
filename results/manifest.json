@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-12-21T11:18:12.564399+00:00",
-  "data_date": "2026-12-21",
+  "run_date": "2026-12-22T09:02:37.721578+00:00",
+  "data_date": "2026-12-22",
   "source_url": "https://artificialanalysis.ai/leaderboards/providers",
   "parser": "RSC stream",
-  "input_sha256": "1962e4d92440b1739a58e0304ac8849046efcc5f195bd29900262c18d507dea6",
+  "input_sha256": "79cbf43520b70b3ae4e93f0259e1b51888aa10931a393fa041a36690ad3cbf05",
   "config_sha256": "27f26868f01d27871cc544379840bf61defa0fc9a6fb58f94346dce0bebacbf4",
   "algorithm_version": "b577facb6035",
-  "models": 91,
+  "models": 93,
   "stale": false,
-  "offline": true
+  "offline": false
 }

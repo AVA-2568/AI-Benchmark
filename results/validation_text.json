@@ -1,17 +1,17 @@
 {
   "AA-Briefcase": {
-    "mae": 122.8879,
-    "pct_over10": 27.3,
+    "mae": 109.0067,
+    "pct_over10": 22.7,
     "n": 44
   },
   "LiveBench Research": {
-    "mae": 5.5466,
-    "pct_over10": 15.6,
-    "n": 32
+    "mae": 5.6046,
+    "pct_over10": 14.7,
+    "n": 34
   },
   "LiveBench Data Analysis": {
-    "mae": 4.7792,
-    "pct_over10": 9.4,
-    "n": 32
+    "mae": 3.9062,
+    "pct_over10": 14.7,
+    "n": 34
   }
 }
